@@ -17,3 +17,12 @@ class Dataset:
             
         data_set = Dataset(training, validation, test)
         return data_set
+    
+    @staticmethod
+    def get_X_y_sets(dataset, X_column_name):
+        X = dataset[X_column_name]
+        y = dataset['label']
+        
+        return X, y
+    
+    
