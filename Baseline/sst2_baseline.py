@@ -1,0 +1,50 @@
+from sklearn.linear_model import LogisticRegression
+from sklearn.metrics import accuracy_score
+
+from Baseline.vectorizer import Vectorizer
+from dataset import Dataset
+
+
+class SST2_Baseline:
+    """
+    Baseline model for SST-2 sentiment classification.
+
+    This model implements a classic machine learning pipeline using:
+    - TF-IDF for feature extraction
+    - Logistic Regression as the classification model
+
+    Workflow:
+        1. Raw text input is transformed into TF-IDF feature vectors using the Vectorizer.
+        2. A Logistic Regression model is trained on these feature vectors.
+        3. The trained model is used to predict sentiment labels.
+
+    This baseline serves as a simple and interpretable reference for comparison
+    with more advanced models such as BERT and RoBERTa.
+    """
+    def __init__(self, dataset: Dataset, name="sst2"):
+        self.baseline_model = LogisticRegression()
+        self.vectorizer = Vectorizer()
+        self.dataset = dataset
+        self.name = name
+        self.X_column_name = "sentence" if name == "sst2" else "text"  # determine X column name based on dataset name
+
+    def train(self):
+        print(f"Training {self.name} ...")
+        X, y = Dataset.get_X_y_sets(self.dataset.training, self.X_column_name)
+        X_vectorized = self.vectorizer.fit_and_transform(X)
+        self.baseline_model.fit(X_vectorized, y)
+
+    def validation(self):
+        print(f"Validating {self.name} ...")
+        X, y = Dataset.get_X_y_sets(self.dataset.validation, self.X_column_name)
+        X_vectorized = self.vectorizer.transform(X)
+        val_preds = self.baseline_model.predict(X_vectorized)
+        val_acc = accuracy_score(y, val_preds)
+        return val_acc
+
+    def test(self):
+        print(f"testing {self.name} ...")
+        X, y = Dataset.get_X_y_sets(self.dataset.test, self.X_column_name)  # notice: y is all -1, hugging face doesn't give us the real y label
+        X_vectorized = self.vectorizer.transform(X)
+        test_preds = self.baseline_model.predict(X_vectorized)
+        return test_preds
