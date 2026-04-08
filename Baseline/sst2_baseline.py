@@ -4,6 +4,8 @@ from sklearn.metrics import accuracy_score
 from Baseline.vectorizer import Vectorizer
 from dataset import Dataset
 
+import pickle
+
 
 class SST2_Baseline:
     """
@@ -28,11 +30,20 @@ class SST2_Baseline:
         self.name = name
         self.X_column_name = "sentence" if name == "sst2" else "text"  # determine X column name based on dataset name
 
+    def save_model(self, path="Models/sst2_baseline.pkl"):
+        with open(path, 'wb') as f:
+            pickle.dump({
+                "model": self.baseline_model,
+                "vectorizer": self.vectorizer,
+            }, f)
+
     def train(self):
         print(f"Training {self.name} ...")
         X, y = Dataset.get_X_y_sets(self.dataset.training, self.X_column_name)
         X_vectorized = self.vectorizer.fit_and_transform(X)
         self.baseline_model.fit(X_vectorized, y)
+
+        self.save_model()
 
     def validation(self):
         print(f"Validating {self.name} ...")
