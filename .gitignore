@@ -1,1 +1,11 @@
+bert_sst2/
+bert_sst2_best/
+roberta_sst2/
+roberta_sst2_best/
+bert_lora_sst2/
+bert_lora_sst2_best/
+roberta_lora_sst2/
+roberta_lora_sst2_best/
 __pycache__/
+*.pyc
+.ipynb_checkpoints/
