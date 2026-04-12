@@ -1,12 +1,12 @@
+import pickle
 from enum import Enum
-
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import accuracy_score
 
 from Baseline.vectorizer import Vectorizer
 from dataset import Dataset
+from shared_functions import report_metrics, report_prediction
 
-import pickle
 
 class Baseline_Model_Name(Enum):
     SST2 = "sst2"
@@ -61,7 +61,18 @@ class Baseline:
 
     def test(self):
         print(f"Testing Baseline model for {self.name} ...")
-        X, y = Dataset.get_X_y_sets(self.dataset.test, self.X_column_name)  # notice: y is all -1, hugging face doesn't give us the real y label
+        X, y = Dataset.get_X_y_sets(self.dataset.test, self.X_column_name)
         X_vectorized = self.vectorizer.transform(X)
         test_preds = self.baseline_model.predict(X_vectorized)
-        return test_preds
+        
+        report_metrics(f'baseline_{self.name}_metrics', y, test_preds)
+        report_prediction(f'baseline_{self.name}_predictions', self.dataset.test, test_preds)
+
+        
+    def save_model(self, path="Models/sst2_baseline.pkl"):
+        with open(path, 'wb') as f:
+            pickle.dump({
+                "model": self.baseline_model,
+                "vectorizer": self.vectorizer,
+            }, f)
+        

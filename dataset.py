@@ -2,7 +2,7 @@ from datasets import load_dataset;
 import pandas as pd
 from sklearn.model_selection import train_test_split
 
-from constants import Constants
+from constants import RANDOM_VALUE
 
 class Dataset:
     def __init__(self, training_set, validation_set, test_set):
@@ -30,9 +30,9 @@ class Dataset:
         
         train_val_combined = pd.concat([training, validation], ignore_index=True)    
                 
-        train_val, test = train_test_split(train_val_combined, test_size=0.15, random_state=Constants.RANDOM_VALUE, stratify=train_val_combined['label'])
+        train_val, test = train_test_split(train_val_combined, test_size=0.15, random_state=RANDOM_VALUE, stratify=train_val_combined['label'])
 
-        training, validation = train_test_split(train_val,  test_size=0.2, random_state=Constants.RANDOM_VALUE, stratify=train_val['label'])
+        training, validation = train_test_split(train_val,  test_size=0.2, random_state=RANDOM_VALUE, stratify=train_val['label'])
         
         data_set = Dataset(training, validation, test)
         return data_set
