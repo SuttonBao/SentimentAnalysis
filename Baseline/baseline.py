@@ -7,7 +7,6 @@ from Baseline.vectorizer import Vectorizer
 from dataset import Dataset
 from shared_functions import report_metrics, report_prediction
 
-
 class Baseline_Model_Name(Enum):
     SST2 = "sst2"
     DAIR_AI = "dair-ai"
@@ -67,12 +66,3 @@ class Baseline:
         
         report_metrics(f'baseline_{self.name}_metrics', y, test_preds)
         report_prediction(f'baseline_{self.name}_predictions', self.dataset.test, test_preds)
-
-        
-    def save_model(self, path="Models/sst2_baseline.pkl"):
-        with open(path, 'wb') as f:
-            pickle.dump({
-                "model": self.baseline_model,
-                "vectorizer": self.vectorizer,
-            }, f)
-        
