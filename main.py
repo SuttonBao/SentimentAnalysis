@@ -2,6 +2,8 @@ import sys
 from Baseline.baseline import Baseline, Baseline_Model_Name
 from Lexicon.NRC import NRC
 from Lexicon.VADER import VADER
+from Models.bert_model import BertModel, BertLoraModel
+from Models.roberta_model import RobertaModel, RobertaLoraModel
 from constants import DATASET_NAME_DAIR_AI, DATASET_NAME_SST2
 from dataset import Dataset
 from shared_functions import report_metrics, report_prediction
@@ -34,16 +36,36 @@ def lexicon_analysis(dair_ai_dataset: Dataset, sst2_dataset: Dataset):
     report_prediction('lexicon_NRC_predictions', dair_ai_dataset.test, dair_ai_predicted_labels)
 
 
+def sst2_models(sst2_dataset: Dataset):
+    bert = BertModel(sst2_dataset)
+    bert.train()
+    bert.validation()
+    bert.test()
+
+    roberta = RobertaModel(sst2_dataset)
+    roberta.train()
+    roberta.validation()
+    roberta.test()
+
+    bert_lora = BertLoraModel(sst2_dataset)
+    bert_lora.train()
+    bert_lora.validation()
+    bert_lora.test()
+
+    roberta_lora = RobertaLoraModel(sst2_dataset)
+    roberta_lora.train()
+    roberta_lora.validation()
+    roberta_lora.test()
+
+
 def main():
     dair_ai_dataset = Dataset.download_dataset(DATASET_NAME_DAIR_AI)
     sst2_dataset = Dataset.download_sst2_dataset(DATASET_NAME_SST2)
 
-
     baseline(dair_ai_dataset, sst2_dataset)
     # lexicon_analysis(dair_ai_dataset, sst2_dataset)
+    sst2_models(sst2_dataset)
 
-  
-    
     return 0
 
 if __name__ == "__main__":
