@@ -1,0 +1,200 @@
+import pickle
+import numpy as np
+import torch
+from torch.utils.data import Dataset as TorchDataset
+from transformers import (
+    BertTokenizer, BertForSequenceClassification,
+    TrainingArguments, Trainer
+)
+from peft import get_peft_model, LoraConfig, TaskType
+from sklearn.metrics import accuracy_score, f1_score
+
+from dataset import Dataset
+from shared_functions import report_metrics, report_prediction
+
+
+class SST2TorchDataset(TorchDataset):
+    """Converts text + labels into tensors for BERT/RoBERTa training."""
+    def __init__(self, texts, labels, tokenizer, max_len=128):
+        self.encodings = tokenizer(
+            list(texts), truncation=True, padding=True, max_length=max_len
+        )
+        self.labels = list(labels)
+
+    def __len__(self):
+        return len(self.labels)
+
+    def __getitem__(self, idx):
+        item = {k: torch.tensor(v[idx]) for k, v in self.encodings.items()}
+        item['labels'] = torch.tensor(self.labels[idx])
+        return item
+
+
+def compute_metrics(eval_pred):
+    logits, labels = eval_pred
+    preds = np.argmax(logits, axis=1)
+    return {
+        'accuracy': accuracy_score(labels, preds),
+        'f1': f1_score(labels, preds, average='macro'),
+    }
+
+
+def make_training_args(output_dir):
+    return TrainingArguments(
+        output_dir=output_dir,
+        num_train_epochs=3,
+        per_device_train_batch_size=16,
+        per_device_eval_batch_size=32,
+        warmup_steps=100,
+        weight_decay=0.01,
+        eval_strategy='epoch',
+        save_strategy='epoch',
+        load_best_model_at_end=True,
+        metric_for_best_model='f1',
+        logging_steps=50,
+        report_to='none',
+    )
+
+
+class BertModel:
+    """
+    Fine-tuned BERT model for SST-2 sentiment classification.
+
+    Uses standard out-of-the-box fine-tuning with HuggingFace Trainer.
+    The trained model and tokenizer are saved to disk after training.
+
+    Workflow:
+        1. Tokenize SST-2 sentences using BertTokenizer.
+        2. Fine-tune bert-base-uncased on the training set.
+        3. Evaluate on validation and test sets.
+        4. Save model to ./Models/bert_sst2_best/ and pickle metadata.
+    """
+    MODEL_NAME = 'bert-base-uncased'
+    SAVE_DIR = './Models/bert_sst2_best'
+    PKL_PATH = './Models/bert_sst2.pkl'
+
+    def __init__(self, dataset: Dataset):
+        self.dataset = dataset
+        self.tokenizer = BertTokenizer.from_pretrained(self.MODEL_NAME)
+        self.model = None
+        self.trainer = None
+
+        X_train, y_train = Dataset.get_X_y_sets(dataset.training, 'sentence')
+        X_val, y_val     = Dataset.get_X_y_sets(dataset.validation, 'sentence')
+        X_test, y_test   = Dataset.get_X_y_sets(dataset.test, 'sentence')
+
+        self.train_data = SST2TorchDataset(X_train, y_train, self.tokenizer)
+        self.val_data   = SST2TorchDataset(X_val,   y_val,   self.tokenizer)
+        self.test_data  = SST2TorchDataset(X_test,  y_test,  self.tokenizer)
+
+    def save_model(self):
+        self.model.save_pretrained(self.SAVE_DIR)
+        self.tokenizer.save_pretrained(self.SAVE_DIR)
+        with open(self.PKL_PATH, 'wb') as f:
+            pickle.dump({'model_dir': self.SAVE_DIR}, f)
+
+    def train(self):
+        print('Training BERT (fine-tuned) ...')
+        self.model = BertForSequenceClassification.from_pretrained(
+            self.MODEL_NAME, num_labels=2
+        )
+        self.trainer = Trainer(
+            model=self.model,
+            args=make_training_args('./Models/bert_sst2_checkpoints'),
+            train_dataset=self.train_data,
+            eval_dataset=self.val_data,
+            compute_metrics=compute_metrics,
+        )
+        self.trainer.train()
+        self.save_model()
+
+    def validation(self):
+        print('Validating BERT (fine-tuned) ...')
+        output = self.trainer.predict(self.val_data)
+        preds = np.argmax(output.predictions, axis=1)
+        return accuracy_score(self.val_data.labels, preds)
+
+    def test(self):
+        print('Testing BERT (fine-tuned) ...')
+        output = self.trainer.predict(self.test_data)
+        preds = np.argmax(output.predictions, axis=1)
+
+        report_metrics('bert_sst2_metrics', self.test_data.labels, preds)
+        report_prediction('bert_sst2_predictions', self.dataset.test.copy(), preds)
+
+
+class BertLoraModel:
+    """
+    BERT + LoRA fine-tuned model for SST-2 sentiment classification.
+
+    Uses Parameter-Efficient Fine-Tuning (PEFT) with LoRA adapters,
+    training only ~0.3% of parameters instead of the full model.
+    This is an extended fine-tuning method beyond standard fine-tuning.
+
+    Workflow:
+        1. Load bert-base-uncased and wrap with LoRA config.
+        2. Fine-tune only the LoRA adapter weights.
+        3. Save adapter weights to ./Models/bert_lora_sst2_best/.
+    """
+    MODEL_NAME = 'bert-base-uncased'
+    SAVE_DIR = './Models/bert_lora_sst2_best'
+    PKL_PATH = './Models/bert_lora_sst2.pkl'
+
+    def __init__(self, dataset: Dataset):
+        self.dataset = dataset
+        self.tokenizer = BertTokenizer.from_pretrained(self.MODEL_NAME)
+        self.model = None
+        self.trainer = None
+
+        X_train, y_train = Dataset.get_X_y_sets(dataset.training, 'sentence')
+        X_val, y_val     = Dataset.get_X_y_sets(dataset.validation, 'sentence')
+        X_test, y_test   = Dataset.get_X_y_sets(dataset.test, 'sentence')
+
+        self.train_data = SST2TorchDataset(X_train, y_train, self.tokenizer)
+        self.val_data   = SST2TorchDataset(X_val,   y_val,   self.tokenizer)
+        self.test_data  = SST2TorchDataset(X_test,  y_test,  self.tokenizer)
+
+    def save_model(self):
+        self.model.save_pretrained(self.SAVE_DIR)
+        self.tokenizer.save_pretrained(self.SAVE_DIR)
+        with open(self.PKL_PATH, 'wb') as f:
+            pickle.dump({'model_dir': self.SAVE_DIR}, f)
+
+    def train(self):
+        print('Training BERT + LoRA ...')
+        base = BertForSequenceClassification.from_pretrained(
+            self.MODEL_NAME, num_labels=2
+        )
+        lora_config = LoraConfig(
+            task_type=TaskType.SEQ_CLS,
+            r=8,
+            lora_alpha=32,
+            lora_dropout=0.1,
+            target_modules=['query', 'value'],
+        )
+        self.model = get_peft_model(base, lora_config)
+        self.model.print_trainable_parameters()
+
+        self.trainer = Trainer(
+            model=self.model,
+            args=make_training_args('./Models/bert_lora_sst2_checkpoints'),
+            train_dataset=self.train_data,
+            eval_dataset=self.val_data,
+            compute_metrics=compute_metrics,
+        )
+        self.trainer.train()
+        self.save_model()
+
+    def validation(self):
+        print('Validating BERT + LoRA ...')
+        output = self.trainer.predict(self.val_data)
+        preds = np.argmax(output.predictions, axis=1)
+        return accuracy_score(self.val_data.labels, preds)
+
+    def test(self):
+        print('Testing BERT + LoRA ...')
+        output = self.trainer.predict(self.test_data)
+        preds = np.argmax(output.predictions, axis=1)
+
+        report_metrics('bert_lora_sst2_metrics', self.test_data.labels, preds)
+        report_prediction('bert_lora_sst2_predictions', self.dataset.test.copy(), preds)
