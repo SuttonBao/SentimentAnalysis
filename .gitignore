@@ -9,64 +9,6 @@ roberta_lora_sst2_best/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
-
-
-
-# Python
-__pycache__/
-*.pyc
-
-# IDE
 .vscode/
-
-# Python
-__pycache__/
-*.pyc
-
-# IDE
-.vscode/
-
-# Checkpoints
-models_DairAI/*/checkpoint-*/
-
-# Training state
-trainer_state.json
-
-
-# Large files and models ignore
-models_DairAI/*/*.bin
-models_DairAI/*/*.safetensors
-models_DairAI/*/training_args.bin
-models_DairAI/*/*.pt
-models_DairAI/*/*.pth
-models_DairAI/*/*.pkl
-!models_DairAI/
-!models_DairAI/*/
-!models_DairAI/*/metrics.json
-
-# HuggingFace cache
-.cache/
-
-# Checkpoints
-models_DairAI/*/checkpoint-*/
-
-# Training state
-trainer_state.json
-
-
-# Large files and models ignore
-models_DairAI/*/*.bin
-models_DairAI/*/*.safetensors
-models_DairAI/*/training_args.bin
-models_DairAI/*/*.pt
-models_DairAI/*/*.pth
-models_DairAI/*/*.pkl
-!models_DairAI/
-!models_DairAI/*/
-!models_DairAI/*/metrics.json
-
-# HuggingFace cache
-.cache/
-
-# Hugging Face upload tool
-src/upload_model.py
+models_DairAI
+src/

@@ -198,3 +198,67 @@ class BertLoraModel:
 
         report_metrics('bert_lora_sst2_metrics', self.test_data.labels, preds)
         report_prediction('bert_lora_sst2_predictions', self.dataset.test.copy(), preds)
+
+class BertDairAIModel:
+    """
+    Fine-tuned BERT model for Dair-AI classification.
+
+    It uses the Dair-AI dataset format:
+    - text column: "text"
+    - label count: 6
+    """
+
+    MODEL_NAME = 'bert-base-uncased'
+    SAVE_DIR = './Models/bert_dairai_best'
+    PKL_PATH = './Models/bert_dairai.pkl'
+
+    def __init__(self, dataset: Dataset):
+        self.dataset = dataset
+        self.tokenizer = BertTokenizer.from_pretrained(self.MODEL_NAME)
+        self.model = None
+        self.trainer = None
+
+        # Dair-AI uses the "text" column instead of "sentence".
+        X_train, y_train = Dataset.get_X_y_sets(dataset.training, 'text')
+        X_val, y_val     = Dataset.get_X_y_sets(dataset.validation, 'text')
+        X_test, y_test   = Dataset.get_X_y_sets(dataset.test, 'text')
+
+        self.train_data = SST2TorchDataset(X_train, y_train, self.tokenizer)
+        self.val_data   = SST2TorchDataset(X_val,   y_val,   self.tokenizer)
+        self.test_data  = SST2TorchDataset(X_test,  y_test,  self.tokenizer)
+
+    def save_model(self):
+        self.model.save_pretrained(self.SAVE_DIR)
+        self.tokenizer.save_pretrained(self.SAVE_DIR)
+        with open(self.PKL_PATH, 'wb') as f:
+            pickle.dump({'model_dir': self.SAVE_DIR}, f)
+
+    def train(self):
+        print('Training BERT on Dair-AI ...')
+        self.model = BertForSequenceClassification.from_pretrained(
+            self.MODEL_NAME,
+            num_labels=6
+        )
+        self.trainer = Trainer(
+            model=self.model,
+            args=make_training_args('./Models/bert_dairai_checkpoints'),
+            train_dataset=self.train_data,
+            eval_dataset=self.val_data,
+            compute_metrics=compute_metrics,
+        )
+        self.trainer.train()
+        self.save_model()
+
+    def validation(self):
+        print('Validating BERT on Dair-AI ...')
+        output = self.trainer.predict(self.val_data)
+        preds = np.argmax(output.predictions, axis=1)
+        return accuracy_score(self.val_data.labels, preds)
+
+    def test(self):
+        print('Testing BERT on Dair-AI ...')
+        output = self.trainer.predict(self.test_data)
+        preds = np.argmax(output.predictions, axis=1)
+
+        report_metrics('bert_dairai_metrics', self.test_data.labels, preds)
+        report_prediction('bert_dairai_predictions', self.dataset.test.copy(), preds)
