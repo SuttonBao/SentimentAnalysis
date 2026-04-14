@@ -12,3 +12,7 @@ __pycache__/
 .vscode/
 models_DairAI
 src/
+Models/bert_dairai_best
+Models/bert_dairai_checkpoints
+roberta_dairai_best
+roberta_dairai_checkpoints

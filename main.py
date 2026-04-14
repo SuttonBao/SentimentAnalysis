@@ -76,9 +76,9 @@ def main():
     dair_ai_dataset = Dataset.download_dataset(DATASET_NAME_DAIR_AI)
     sst2_dataset = Dataset.download_sst2_dataset(DATASET_NAME_SST2)
 
-    baseline(dair_ai_dataset, sst2_dataset)
+    # baseline(dair_ai_dataset, sst2_dataset)
     # lexicon_analysis(dair_ai_dataset, sst2_dataset)
-    sst2_models(sst2_dataset)
+    # sst2_models(sst2_dataset)
     dair_ai_models(dair_ai_dataset)
 
     return 0
