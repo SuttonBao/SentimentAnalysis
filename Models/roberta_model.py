@@ -55,6 +55,24 @@ def make_training_args(output_dir):
         report_to='none',
     )
 
+# for Dair-AI finetuned models
+def make_tuning_training_args(output_dir, learning_rate, num_train_epochs, weight_decay):
+    return TrainingArguments(
+        output_dir=output_dir,
+        num_train_epochs=num_train_epochs,
+        per_device_train_batch_size=16,
+        per_device_eval_batch_size=32,
+        learning_rate=learning_rate,
+        warmup_steps=100,
+        weight_decay=weight_decay,
+        eval_strategy='epoch',
+        save_strategy='epoch',
+        load_best_model_at_end=True,
+        metric_for_best_model='f1',
+        logging_steps=50,
+        report_to='none',
+    )
+
 
 class RobertaModel:
     """
@@ -233,19 +251,27 @@ class RobertaDairAIModel:
         with open(self.PKL_PATH, 'wb') as f:
             pickle.dump({'model_dir': self.SAVE_DIR}, f)
 
-    def train(self):
-        print('Training RoBERTa on Dair-AI ...')
+    def train(self, learning_rate=5e-5, num_train_epochs=5, weight_decay=0.01):    # after tests, best learning rate is 5e-5, best weight decay is 0,01
+        print(f'Training RoBERTa on Dair-AI ... lr={learning_rate}, epochs={num_train_epochs}, wd={weight_decay}')
+
         self.model = RobertaForSequenceClassification.from_pretrained(
             self.MODEL_NAME,
             num_labels=6
         )
+
         self.trainer = Trainer(
             model=self.model,
-            args=make_training_args('./Models/roberta_dairai_checkpoints'),
+            args=make_tuning_training_args(
+                './Models/roberta_dairai_checkpoints',
+                learning_rate=learning_rate,
+                num_train_epochs=num_train_epochs,
+                weight_decay=weight_decay
+            ),
             train_dataset=self.train_data,
             eval_dataset=self.val_data,
             compute_metrics=compute_metrics,
         )
+
         self.trainer.train()
         self.save_model()
 

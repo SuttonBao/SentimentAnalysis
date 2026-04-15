@@ -76,12 +76,12 @@ def dair_ai_models(dair_ai_dataset: Dataset):
     Run fine-tuned BERT and RoBERTa on the Dair-AI dataset.
     """
     bert_dairai = BertDairAIModel(dair_ai_dataset)
-    bert_dairai.train()
+    bert_dairai.train(learning_rate=5e-5, num_train_epochs=5, weight_decay=0.01)
     bert_dairai.validation()
     bert_dairai.test()
 
     roberta_dairai = RobertaDairAIModel(dair_ai_dataset)
-    roberta_dairai.train()
+    roberta_dairai.train(learning_rate=5e-5, num_train_epochs=5, weight_decay=0.01)
     roberta_dairai.validation()
     roberta_dairai.test()
 
@@ -94,7 +94,7 @@ def main():
     # lexicon_analysis(dair_ai_dataset, sst2_dataset)
     # sst2_models(sst2_dataset)
     dair_ai_pretrained_models(dair_ai_dataset)
-    # dair_ai_models(dair_ai_dataset)
+    dair_ai_models(dair_ai_dataset)
 
     return 0
 
