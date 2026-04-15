@@ -2,8 +2,8 @@ import sys
 from Baseline.baseline import Baseline, Baseline_Model_Name
 from Lexicon.NRC import NRC
 from Lexicon.VADER import VADER
-from Models.bert_model import BertModel, BertLoraModel, BertDairAIModel
-from Models.roberta_model import RobertaModel, RobertaLoraModel, RobertaDairAIModel
+from Models.bert_model import BertModel, BertLoraModel, BertDairAIModel, BertDairAIPretrainedModel
+from Models.roberta_model import RobertaModel, RobertaLoraModel, RobertaDairAIModel, RobertaDairAIPretrainedModel
 from constants import DATASET_NAME_DAIR_AI, DATASET_NAME_SST2
 from dataset import Dataset
 from shared_functions import report_metrics, report_prediction
@@ -57,6 +57,20 @@ def sst2_models(sst2_dataset: Dataset):
     roberta_lora.validation()
     roberta_lora.test()
 
+def dair_ai_pretrained_models(dair_ai_dataset: Dataset):
+    """
+    Run pre-trained BERT and RoBERTa on the Dair-AI dataset.
+    """
+    bert_dairai_pretrained = BertDairAIPretrainedModel(dair_ai_dataset)
+    bert_dairai_pretrained.train()
+    bert_dairai_pretrained.validation()
+    bert_dairai_pretrained.test()
+
+    roberta_dairai_pretrained = RobertaDairAIPretrainedModel(dair_ai_dataset)
+    roberta_dairai_pretrained.train()
+    roberta_dairai_pretrained.validation()
+    roberta_dairai_pretrained.test()
+
 def dair_ai_models(dair_ai_dataset: Dataset):
     """
     Run fine-tuned BERT and RoBERTa on the Dair-AI dataset.
@@ -79,7 +93,8 @@ def main():
     # baseline(dair_ai_dataset, sst2_dataset)
     # lexicon_analysis(dair_ai_dataset, sst2_dataset)
     # sst2_models(sst2_dataset)
-    dair_ai_models(dair_ai_dataset)
+    dair_ai_pretrained_models(dair_ai_dataset)
+    # dair_ai_models(dair_ai_dataset)
 
     return 0
 
