@@ -55,6 +55,24 @@ def make_training_args(output_dir):
         report_to='none',
     )
 
+# for Dair-AI finetuned models
+def make_tuning_training_args(output_dir, learning_rate, num_train_epochs, weight_decay):
+    return TrainingArguments(
+        output_dir=output_dir,
+        num_train_epochs=num_train_epochs,
+        per_device_train_batch_size=16,
+        per_device_eval_batch_size=32,
+        learning_rate=learning_rate,
+        warmup_steps=100,
+        weight_decay=weight_decay,
+        eval_strategy='epoch',
+        save_strategy='epoch',
+        load_best_model_at_end=True,
+        metric_for_best_model='f1',
+        logging_steps=50,
+        report_to='none',
+    )
+
 
 class RobertaModel:
     """
@@ -198,3 +216,142 @@ class RobertaLoraModel:
 
         report_metrics('roberta_lora_sst2_metrics', self.test_data.labels, preds)
         report_prediction('roberta_lora_sst2_predictions', self.dataset.test.copy(), preds)
+
+class RobertaDairAIModel:
+    """
+    Fine-tuned RoBERTa model for Dair-AI classification.
+
+    It uses the Dair-AI dataset format:
+    - text column: "text"
+    - label count: 6
+    """
+
+    MODEL_NAME = 'roberta-base'
+    SAVE_DIR = './Models/roberta_dairai_best'
+    PKL_PATH = './Models/roberta_dairai.pkl'
+
+    def __init__(self, dataset: Dataset):
+        self.dataset = dataset
+        self.tokenizer = RobertaTokenizer.from_pretrained(self.MODEL_NAME)
+        self.model = None
+        self.trainer = None
+
+        # Dair-AI uses the "text" column instead of "sentence".
+        X_train, y_train = Dataset.get_X_y_sets(dataset.training, 'text')
+        X_val, y_val     = Dataset.get_X_y_sets(dataset.validation, 'text')
+        X_test, y_test   = Dataset.get_X_y_sets(dataset.test, 'text')
+
+        self.train_data = SST2TorchDataset(X_train, y_train, self.tokenizer)
+        self.val_data   = SST2TorchDataset(X_val,   y_val,   self.tokenizer)
+        self.test_data  = SST2TorchDataset(X_test,  y_test,  self.tokenizer)
+
+    def save_model(self):
+        self.model.save_pretrained(self.SAVE_DIR)
+        self.tokenizer.save_pretrained(self.SAVE_DIR)
+        with open(self.PKL_PATH, 'wb') as f:
+            pickle.dump({'model_dir': self.SAVE_DIR}, f)
+
+    def train(self, learning_rate=5e-5, num_train_epochs=5, weight_decay=0.01):    # after tests, best learning rate is 5e-5, best weight decay is 0,01
+        print(f'Training RoBERTa on Dair-AI ... lr={learning_rate}, epochs={num_train_epochs}, wd={weight_decay}')
+
+        self.model = RobertaForSequenceClassification.from_pretrained(
+            self.MODEL_NAME,
+            num_labels=6
+        )
+
+        self.trainer = Trainer(
+            model=self.model,
+            args=make_tuning_training_args(
+                './Models/roberta_dairai_checkpoints',
+                learning_rate=learning_rate,
+                num_train_epochs=num_train_epochs,
+                weight_decay=weight_decay
+            ),
+            train_dataset=self.train_data,
+            eval_dataset=self.val_data,
+            compute_metrics=compute_metrics,
+        )
+
+        self.trainer.train()
+        self.save_model()
+
+    def validation(self):
+        print('Validating RoBERTa on Dair-AI ...')
+        output = self.trainer.predict(self.val_data)
+        preds = np.argmax(output.predictions, axis=1)
+        return accuracy_score(self.val_data.labels, preds)
+
+    def test(self):
+        print('Testing RoBERTa on Dair-AI ...')
+        output = self.trainer.predict(self.test_data)
+        preds = np.argmax(output.predictions, axis=1)
+
+        report_metrics('roberta_dairai_metrics', self.test_data.labels, preds)
+        report_prediction('roberta_dairai_predictions', self.dataset.test.copy(), preds)
+
+class RobertaDairAIPretrainedModel:
+    """
+    Pre-trained RoBERTa model for Dair-AI classification.
+
+    This model freezes the RoBERTa backbone and only trains the
+    classification head on the Dair-AI dataset.
+    """
+
+    MODEL_NAME = 'roberta-base'
+    SAVE_DIR = './Models/roberta_dairai_pretrained_best'
+    PKL_PATH = './Models/roberta_dairai_pretrained.pkl'
+
+    def __init__(self, dataset: Dataset):
+        self.dataset = dataset
+        self.tokenizer = RobertaTokenizer.from_pretrained(self.MODEL_NAME)
+        self.model = None
+        self.trainer = None
+
+        X_train, y_train = Dataset.get_X_y_sets(dataset.training, 'text')
+        X_val, y_val     = Dataset.get_X_y_sets(dataset.validation, 'text')
+        X_test, y_test   = Dataset.get_X_y_sets(dataset.test, 'text')
+
+        self.train_data = SST2TorchDataset(X_train, y_train, self.tokenizer)
+        self.val_data   = SST2TorchDataset(X_val,   y_val,   self.tokenizer)
+        self.test_data  = SST2TorchDataset(X_test,  y_test,  self.tokenizer)
+
+    def save_model(self):
+        self.model.save_pretrained(self.SAVE_DIR)
+        self.tokenizer.save_pretrained(self.SAVE_DIR)
+        with open(self.PKL_PATH, 'wb') as f:
+            pickle.dump({'model_dir': self.SAVE_DIR}, f)
+
+    def train(self):
+        print('Training pre-trained RoBERTa on Dair-AI ...')
+        self.model = RobertaForSequenceClassification.from_pretrained(
+            self.MODEL_NAME,
+            num_labels=6
+        )
+
+        # Freeze the RoBERTa backbone.
+        for param in self.model.roberta.parameters():
+            param.requires_grad = False
+
+        self.trainer = Trainer(
+            model=self.model,
+            args=make_training_args('./Models/roberta_dairai_pretrained_checkpoints'),
+            train_dataset=self.train_data,
+            eval_dataset=self.val_data,
+            compute_metrics=compute_metrics,
+        )
+        self.trainer.train()
+        self.save_model()
+
+    def validation(self):
+        print('Validating pre-trained (frozen) RoBERTa on Dair-AI ...')
+        output = self.trainer.predict(self.val_data)
+        preds = np.argmax(output.predictions, axis=1)
+        return accuracy_score(self.val_data.labels, preds)
+
+    def test(self):
+        print('Testing pre-trained (frozen) RoBERTa on Dair-AI ...')
+        output = self.trainer.predict(self.test_data)
+        preds = np.argmax(output.predictions, axis=1)
+
+        report_metrics('roberta_dairai_pretrained_metrics', self.test_data.labels, preds)
+        report_prediction('roberta_dairai_pretrained_predictions', self.dataset.test.copy(), preds)

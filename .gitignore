@@ -9,3 +9,14 @@ roberta_lora_sst2_best/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+.vscode/
+models_DairAI
+src/
+Models/bert_dairai_pretrained_best
+Models/bert_dairai_pretrained_checkpoints
+Models/bert_dairai_best
+Models/bert_dairai_checkpoints
+Models/roberta_dairai_best
+Models/roberta_dairai_checkpoints
+Models/roberta_dairai_pretrained_best
+Models/roberta_dairai_pretrained_checkpoints
