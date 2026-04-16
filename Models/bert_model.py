@@ -56,6 +56,49 @@ def make_training_args(output_dir):
     )
 
 
+class BertPretrainedModel:
+    """
+    Pre-trained BERT base model used as-is (no fine-tuning on SST-2).
+
+    Loads bert-base-uncased with a randomly initialised classification head.
+    This serves as a baseline to show the performance gap before fine-tuning.
+    Expected accuracy is ~50% (random) since the classifier head is untrained.
+    """
+    MODEL_NAME = 'bert-base-uncased'
+
+    def __init__(self, dataset: Dataset):
+        self.dataset = dataset
+        self.tokenizer = BertTokenizer.from_pretrained(self.MODEL_NAME)
+        self.model = BertForSequenceClassification.from_pretrained(self.MODEL_NAME, num_labels=2)
+        self.model.eval()
+
+        self.val_texts, self.val_labels   = Dataset.get_X_y_sets(dataset.validation, 'sentence')
+        self.test_texts, self.test_labels = Dataset.get_X_y_sets(dataset.test, 'sentence')
+
+    def _predict(self, texts):
+        preds = []
+        for text in texts:
+            inputs = self.tokenizer(text, return_tensors='pt', truncation=True, max_length=128)
+            with torch.no_grad():
+                logits = self.model(**inputs).logits
+            preds.append(torch.argmax(logits).item())
+        return preds
+
+    def train(self):
+        print('Pre-trained BERT (no fine-tuning): no training required.')
+
+    def validation(self):
+        print('Validating Pre-trained BERT ...')
+        preds = self._predict(self.val_texts)
+        return accuracy_score(self.val_labels, preds)
+
+    def test(self):
+        print('Testing Pre-trained BERT ...')
+        preds = self._predict(self.test_texts)
+        report_metrics('bert_pretrained_metrics', self.test_labels, preds)
+        report_prediction('bert_pretrained_predictions', self.dataset.test.copy(), preds)
+
+
 class BertModel:
     """
     Fine-tuned BERT model for SST-2 sentiment classification.
@@ -86,6 +129,17 @@ class BertModel:
         self.train_data = SST2TorchDataset(X_train, y_train, self.tokenizer)
         self.val_data   = SST2TorchDataset(X_val,   y_val,   self.tokenizer)
         self.test_data  = SST2TorchDataset(X_test,  y_test,  self.tokenizer)
+
+    @classmethod
+    def load_model(cls):
+        """Load a previously trained model from disk (no retraining needed)."""
+        tokenizer = BertTokenizer.from_pretrained(cls.SAVE_DIR)
+        model = BertForSequenceClassification.from_pretrained(cls.SAVE_DIR)
+        instance = object.__new__(cls)
+        instance.tokenizer = tokenizer
+        instance.model = model
+        instance.trainer = None
+        return instance
 
     def save_model(self):
         self.model.save_pretrained(self.SAVE_DIR)
@@ -153,6 +207,19 @@ class BertLoraModel:
         self.train_data = SST2TorchDataset(X_train, y_train, self.tokenizer)
         self.val_data   = SST2TorchDataset(X_val,   y_val,   self.tokenizer)
         self.test_data  = SST2TorchDataset(X_test,  y_test,  self.tokenizer)
+
+    @classmethod
+    def load_model(cls):
+        """Load a previously trained LoRA model from disk (no retraining needed)."""
+        from peft import PeftModel
+        tokenizer = BertTokenizer.from_pretrained(cls.SAVE_DIR)
+        base = BertForSequenceClassification.from_pretrained('bert-base-uncased', num_labels=2)
+        model = PeftModel.from_pretrained(base, cls.SAVE_DIR)
+        instance = object.__new__(cls)
+        instance.tokenizer = tokenizer
+        instance.model = model
+        instance.trainer = None
+        return instance
 
     def save_model(self):
         self.model.save_pretrained(self.SAVE_DIR)
