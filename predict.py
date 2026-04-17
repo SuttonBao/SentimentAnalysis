@@ -1,27 +1,85 @@
 import os
 import sys
 from pathlib import Path
+import pickle
+from Baseline.vectorizer import Vectorizer
+from Lexicon.VADER import VADER
+from Lexicon.NRC import NRC
 
+import torch
 from huggingface_hub import snapshot_download
 from transformers import AutoModelForSequenceClassification, AutoTokenizer
-import torch
+from peft import AutoPeftModelForSequenceClassification
+
+baseline_model_names = [
+    "sst2_baseline",
+    "dair-ai_baseline",
+]
+
+lexicon_model_names = [
+    "vader",
+    "nrc",
+]
 
 HR_REPOs = [
-    "TonnyWu/SentimentAnalysis_roberta_dairai_pretrained_best",
-    "TonnyWu/SentimentAnalysis_roberta_dairai_best",
-    "TonnyWu/SentimentAnalysis_bert_dairai_pretrained_best",
-    "TonnyWu/SentimentAnalysis_bert_dairai_best",
+    "TonnyWu/bert_sst2_best",
+    # "TonnyWu/bert_lora_sst2_best",
+    "TonnyWu/roberta_sst2_best",
+    # "TonnyWu/roberta_lora_sst2_best",
+    "TonnyWu/roberta_dairai_pretrained_best",
+    "TonnyWu/roberta_dairai_best",
+    "TonnyWu/bert_dairai_pretrained_best",
+    "TonnyWu/bert_dairai_best",
 ]
 
 HF_MODELS_DIR = Path("./HF_Models")
 MODELS_DIR = Path("./Models")
 HF_TOKEN = os.getenv("HF_TOKEN")
 LOADED_MODELS = {}
+LOADED_BASELINES = {}
+LOADED_LEXICONS = {}
 
 def repo_local_dir(repo_id: str) -> tuple[Path, Path]:
     """Return the local Models path and fallback HF_Models path for a given repo."""
     repo_name = repo_id.split("/")[-1]
     return MODELS_DIR / repo_name, HF_MODELS_DIR / repo_name
+
+def baseline_model_path(model_name: str) -> Path:
+    """Return the local pickle path for a trained baseline model."""
+    return MODELS_DIR / f"{model_name}.pkl"
+
+def load_baseline_model(model_name: str):
+    """Load a trained baseline model and vectorizer from ./Models."""
+    if model_name in LOADED_BASELINES:
+        return LOADED_BASELINES[model_name]
+
+    model_path = baseline_model_path(model_name)
+    if not model_path.exists():
+        raise FileNotFoundError(f"Baseline model not found: {model_path}")
+
+    with model_path.open("rb") as f:
+        saved = pickle.load(f)
+
+    baseline_model = saved["model"]
+    vectorizer = saved["vectorizer"]
+    LOADED_BASELINES[model_name] = (baseline_model, vectorizer)
+    return baseline_model, vectorizer
+
+
+def load_lexicon_model(model_name: str):
+    """Load and cache a lexicon-based model."""
+    if model_name in LOADED_LEXICONS:
+        return LOADED_LEXICONS[model_name]
+
+    if model_name == "vader":
+        model = VADER()
+    elif model_name == "nrc":
+        model = NRC()
+    else:
+        raise ValueError(f"Unknown lexicon model: {model_name}")
+
+    LOADED_LEXICONS[model_name] = model
+    return model
 
 def download_model(repo_id: str) -> Path:
     """Download the Hugging Face repo into ./HF_Models and return the local path."""
@@ -42,9 +100,16 @@ def download_model(repo_id: str) -> Path:
             "vocab.json",
             "merges.txt",
             "vocab.txt",
+            "adapter_model.safetensors",
+            "adapter_config.json",
         ],
     )
     return hf_local_dir
+
+
+def is_lora_model_dir(local_path: Path) -> bool:
+    """Return True if the local directory looks like a PEFT/LoRA adapter model."""
+    return (local_path / "adapter_config.json").exists() or (local_path / "adapter_model.safetensors").exists()
 
 
 def load_model(repo_id: str):
@@ -70,18 +135,26 @@ def load_model(repo_id: str):
         local_files_only=True,
         use_fast=True,
     )
-    model = AutoModelForSequenceClassification.from_pretrained(
-        str(local_path),
-        local_files_only=True,
-    )
+
+    if is_lora_model_dir(local_path):
+        model = AutoPeftModelForSequenceClassification.from_pretrained(
+            str(local_path),
+            local_files_only=True,
+        )
+    else:
+        model = AutoModelForSequenceClassification.from_pretrained(
+            str(local_path),
+            local_files_only=True,
+        )
 
     LOADED_MODELS[repo_id] = (tokenizer, model)
     return tokenizer, model
 
 
-def predict_sentence(sentence: str, repo_id: str):
-    """Load a model and run single-sentence prediction."""
-    tokenizer, model = load_model(repo_id)
+def predict_sentence(sentence: str, model_name: str):
+    """Load a transformer model and run single-sentence prediction."""
+    tokenizer, model = load_model(model_name)
+
     model.eval()
 
     inputs = tokenizer(
@@ -100,10 +173,30 @@ def predict_sentence(sentence: str, repo_id: str):
     return pred_id, logits.squeeze(0).tolist()
 
 
-def get_label_map(repo_id: str):
-    """Return a label mapping based on the model repository name."""
-    repo_lower = repo_id.lower()
-    if "dairai" in repo_lower:
+def predict_baseline_sentence(sentence: str, model_name: str):
+    """Load a baseline model and run single-sentence prediction."""
+    baseline_model, vectorizer = load_baseline_model(model_name)
+    features = vectorizer.transform([sentence])
+    pred_id = int(baseline_model.predict(features)[0])
+    return pred_id
+
+
+def predict_lexicon_sentence(sentence: str, model_name: str):
+    """Run single-sentence prediction with a lexicon model."""
+    model = load_lexicon_model(model_name)
+
+    if model_name == "vader":
+        return int(model.analyse_sentiment_of_a_sentence(sentence))
+    elif model_name == "nrc":
+        return int(model.analyse_emotion_of_a_sentence(sentence))
+    else:
+        raise ValueError(f"Unknown lexicon model: {model_name}")
+
+
+def get_label_map(model_name: str):
+    """Return a label mapping based on the model or repository name."""
+    name_lower = model_name.lower()
+    if name_lower == "nrc" or "dairai" in name_lower or "dair-ai" in name_lower:
         return {
             0: "sadness",
             1: "joy",
@@ -118,10 +211,16 @@ def get_label_map(repo_id: str):
     }
 
 
-def predict_label(sentence: str, repo_id: str) -> str:
-    """Predict the label name for a single sentence."""
-    pred_id, _ = predict_sentence(sentence, repo_id)
-    label_map = get_label_map(repo_id)
+def predict_label(sentence: str, model_name: str) -> str:
+    """Predict the label name for a single sentence using either a baseline or HF model."""
+    if model_name in baseline_model_names:
+        pred_id = predict_baseline_sentence(sentence, model_name)
+    elif model_name in lexicon_model_names:
+        pred_id = predict_lexicon_sentence(sentence, model_name)
+    else:
+        pred_id, _ = predict_sentence(sentence, model_name)
+
+    label_map = get_label_map(model_name)
     return label_map.get(pred_id, str(pred_id))
 
 
@@ -131,6 +230,10 @@ def predict_file(input_path: str) -> Path:
     output_file = input_file.with_name(f"{input_file.stem}_predictions.txt")
 
     # preload all models once
+    for model_name in baseline_model_names:
+        load_baseline_model(model_name)
+    for model_name in lexicon_model_names:
+        load_lexicon_model(model_name)
     for repo_id in HR_REPOs:
         load_model(repo_id)
 
@@ -142,6 +245,16 @@ def predict_file(input_path: str) -> Path:
 
             print(f"\nPredicting: {sentence}")
             fout.write(f"{sentence}\n")
+            for model_name in baseline_model_names:
+                label = predict_label(sentence, model_name)
+                print(f"{model_name}: {label}")
+                fout.write(f"{model_name}: {label}\n")
+
+            for model_name in lexicon_model_names:
+                label = predict_label(sentence, model_name)
+                print(f"{model_name}: {label}")
+                fout.write(f"{model_name}: {label}\n")
+
             for repo_id in HR_REPOs:
                 label = predict_label(sentence, repo_id)
                 model_name = repo_id.split("/")[-1]
@@ -166,6 +279,14 @@ if __name__ == "__main__":
             output_file = predict_file(str(input_path))
             print(f"\nPredictions written to: {output_file}")
         else:
+            for model_name in baseline_model_names:
+                label = predict_label(user_input, model_name)
+                print(f"{model_name}: {label}")
+            
+            for model_name in lexicon_model_names:
+                label = predict_label(user_input, model_name)
+                print(f"{model_name}: {label}")
+            
             for repo_id in HR_REPOs:
                 model_name = repo_id.split("/")[-1]
                 label = predict_label(user_input, repo_id)
