@@ -20,3 +20,8 @@ Models/roberta_dairai_best
 Models/roberta_dairai_checkpoints
 Models/roberta_dairai_pretrained_best
 Models/roberta_dairai_pretrained_checkpoints
+.DS_Store
+# predict
+HF_Models/
+input.txt
+input_predictions.txt
