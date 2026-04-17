@@ -157,6 +157,7 @@ class RobertaLoraModel:
     MODEL_NAME = 'roberta-base'
     SAVE_DIR = './Models/roberta_lora_sst2_best'
     PKL_PATH = './Models/roberta_lora_sst2.pkl'
+    BASE_SAVE_DIR = './Models/roberta_base_sst2'
 
     def __init__(self, dataset: Dataset):
         self.dataset = dataset
@@ -176,13 +177,20 @@ class RobertaLoraModel:
         self.model.save_pretrained(self.SAVE_DIR)
         self.tokenizer.save_pretrained(self.SAVE_DIR)
         with open(self.PKL_PATH, 'wb') as f:
-            pickle.dump({'model_dir': self.SAVE_DIR}, f)
+            pickle.dump({
+                'model_dir': self.SAVE_DIR,
+                'based_model_dir': self.BASE_SAVE_DIR
+            }, f)
 
     def train(self):
         print('Training RoBERTa + LoRA ...')
         base = RobertaForSequenceClassification.from_pretrained(
             self.MODEL_NAME, num_labels=2
         )
+        # save base model
+        base.save_pretrained(self.BASE_SAVE_DIR)
+        self.tokenizer.save_pretrained(self.BASE_SAVE_DIR)
+
         lora_config = LoraConfig(
             task_type=TaskType.SEQ_CLS,
             r=8,
