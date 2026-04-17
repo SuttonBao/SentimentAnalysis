@@ -1,4 +1,5 @@
 import csv
+import os
 
 import pandas as pd
 from sklearn.metrics import accuracy_score, f1_score, precision_score, recall_score
@@ -27,3 +28,25 @@ def report_metrics(filename, true_labels, predicted_labels):
         writer.writerow(['Precision:', round(precision, 4)])
         writer.writerow(['Recall:', round(recall, 4)])
         writer.writerow(['F1:', round(f1, 4)])
+    
+
+def generate_comparison_table(metrics, result_file_name):
+    data_rows = []
+
+    for item in metrics:
+        file_path = os.path.join('Results', item['file_name'])
+        
+        if os.path.exists(file_path):
+            df = pd.read_csv(file_path, header=None, names=['Metric', 'Value'])
+            
+            df['Metric'] = df['Metric'].str.replace(':', '', regex=False)
+            
+            row_data = {'Model Name': item['model_name']}
+            row_data.update(dict(zip(df['Metric'], df['Value'])))
+            
+            data_rows.append(row_data)
+
+        final_table = pd.DataFrame(data_rows)
+
+    output_filename = f"Results/{result_file_name}"
+    final_table.to_csv(output_filename, index=False)

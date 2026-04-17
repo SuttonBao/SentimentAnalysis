@@ -4,9 +4,9 @@ from Lexicon.NRC import NRC
 from Lexicon.VADER import VADER
 from Models.bert_model import BertModel, BertLoraModel, BertDairAIModel, BertDairAIPretrainedModel
 from Models.roberta_model import RobertaModel, RobertaLoraModel, RobertaDairAIModel, RobertaDairAIPretrainedModel
-from constants import DATASET_NAME_DAIR_AI, DATASET_NAME_SST2
+from constants import DATASET_NAME_DAIR_AI, DATASET_NAME_SST2, DAIR_AI_Metrics, STT2_Metrics
 from dataset import Dataset
-from shared_functions import report_metrics, report_prediction
+from shared_functions import generate_comparison_table, report_metrics, report_prediction
 
 def baseline(dair_ai_dataset: Dataset, sst2_dataset: Dataset):
     baseline_da = Baseline(dair_ai_dataset, Baseline_Model_Name.DAIR_AI)
@@ -90,12 +90,13 @@ def main():
     dair_ai_dataset = Dataset.download_dataset(DATASET_NAME_DAIR_AI)
     sst2_dataset = Dataset.download_sst2_dataset(DATASET_NAME_SST2)
 
-    # baseline(dair_ai_dataset, sst2_dataset)
-    # lexicon_analysis(dair_ai_dataset, sst2_dataset)
+    baseline(dair_ai_dataset, sst2_dataset)
+    lexicon_analysis(dair_ai_dataset, sst2_dataset)
     # sst2_models(sst2_dataset)
-    dair_ai_pretrained_models(dair_ai_dataset)
-    dair_ai_models(dair_ai_dataset)
-
+    # dair_ai_pretrained_models(dair_ai_dataset)
+    # dair_ai_models(dair_ai_dataset)
+    generate_comparison_table(STT2_Metrics, "SST2_Comparison_Table.csv")
+    generate_comparison_table(DAIR_AI_Metrics, "DairAI_Comparison_Table.csv")
     return 0
 
 if __name__ == "__main__":
