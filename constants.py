@@ -14,7 +14,7 @@ RESULTS_DIR.mkdir(parents=True, exist_ok=True)
 STT2_Metrics = [
     {
         'model_name': 'Lexicon',
-        'file_name':"lexicon_NRC_metrics.csv"
+        'file_name':"lexicon_VADER_metrics.csv"
     },
     {
         'model_name': 'Baseline',
