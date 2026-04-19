@@ -279,14 +279,26 @@ if __name__ == "__main__":
             output_file = predict_file(str(input_path))
             print(f"\nPredictions written to: {output_file}")
         else:
+            # preload all models first
+            for model_name in baseline_model_names:
+                load_baseline_model(model_name)
+
+            for model_name in lexicon_model_names:
+                load_lexicon_model(model_name)
+
+            for repo_id in HR_REPOs:
+                load_model(repo_id)
+
+            print()
+
             for model_name in baseline_model_names:
                 label = predict_label(user_input, model_name)
                 print(f"{model_name}: {label}")
-            
+
             for model_name in lexicon_model_names:
                 label = predict_label(user_input, model_name)
                 print(f"{model_name}: {label}")
-            
+
             for repo_id in HR_REPOs:
                 model_name = repo_id.split("/")[-1]
                 label = predict_label(user_input, repo_id)
