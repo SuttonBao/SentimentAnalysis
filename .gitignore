@@ -25,3 +25,7 @@ Models/roberta_dairai_pretrained_checkpoints
 HF_Models/
 input.txt
 input_predictions.txt
+Models/bert_base_sst2
+Models/bert_lora_sst2_checkpoints/
+Models/roberta_base_sst2
+Models/roberta_lora_sst2_checkpoints/

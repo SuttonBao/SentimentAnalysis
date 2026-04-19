@@ -21,15 +21,38 @@ lexicon_model_names = [
     "nrc",
 ]
 
+DISPLAY_NAME_MAP = {
+    "sst2_baseline": "SST-2_Baseline",
+    "dair-ai_baseline": "Dair-AI_Baseline",
+    "vader": "SST-2_VADER_Lexicon",
+    "nrc": "Dair-AI_NRC_Lexicon",
+    "TonnyWu/bert_sst2_best": "SST-2_BERT_Fine-tuned_Best",
+    "TonnyWu/bert_lora_sst2_best": "SST-2_BERT_LoRA_Best",
+    "TonnyWu/roberta_sst2_best": "SST-2_RoBERTa_Fine-tuned_Best",
+    "TonnyWu/roberta_lora_sst2_best": "SST-2_RoBERTa_LoRA_Best",
+    "TonnyWu/bert_dairai_pretrained_best": "Dair-AI_BERT_Pre-trained_Best",
+    "TonnyWu/bert_dairai_best": "Dair-AI_BERT_Fine-tuned_Best",
+    "TonnyWu/roberta_dairai_pretrained_best": "Dair-AI_RoBERTa_Pre-trained_Best",
+    "TonnyWu/roberta_dairai_best": "Dair-AI_RoBERTa_Fine-tuned_Best",
+}
+
+DISPLAY_NAME_WIDTH = 34
+
+def get_display_name(name: str) -> str:
+    """Return a user-friendly display name for a model."""
+    return DISPLAY_NAME_MAP.get(name, name)
+
 HR_REPOs = [
+    # "TonnyWu/bert_base_sst2",
     "TonnyWu/bert_sst2_best",
-    # "TonnyWu/bert_lora_sst2_best",
+    "TonnyWu/bert_lora_sst2_best",
+    # "TonnyWu/roberta_base_sst2",
     "TonnyWu/roberta_sst2_best",
-    # "TonnyWu/roberta_lora_sst2_best",
-    "TonnyWu/roberta_dairai_pretrained_best",
-    "TonnyWu/roberta_dairai_best",
+    "TonnyWu/roberta_lora_sst2_best",
     "TonnyWu/bert_dairai_pretrained_best",
     "TonnyWu/bert_dairai_best",
+    "TonnyWu/roberta_dairai_pretrained_best",
+    "TonnyWu/roberta_dairai_best",
 ]
 
 HF_MODELS_DIR = Path("./HF_Models")
@@ -245,22 +268,39 @@ def predict_file(input_path: str) -> Path:
 
             print(f"\nPredicting: {sentence}")
             fout.write(f"{sentence}\n")
-            for model_name in baseline_model_names:
-                label = predict_label(sentence, model_name)
-                print(f"{model_name}: {label}")
-                fout.write(f"{model_name}: {label}\n")
 
-            for model_name in lexicon_model_names:
-                label = predict_label(sentence, model_name)
-                print(f"{model_name}: {label}")
-                fout.write(f"{model_name}: {label}\n")
+            sst2_items = [
+                "sst2_baseline",
+                "vader",
+                "TonnyWu/bert_sst2_best",
+                "TonnyWu/bert_lora_sst2_best",
+                "TonnyWu/roberta_sst2_best",
+                "TonnyWu/roberta_lora_sst2_best",
+            ]
 
-            for repo_id in HR_REPOs:
-                label = predict_label(sentence, repo_id)
-                model_name = repo_id.split("/")[-1]
-                print(f"{model_name}: {label}")
-                fout.write(f"{model_name}: {label}\n")
+            dairai_items = [
+                "dair-ai_baseline",
+                "nrc",
+                "TonnyWu/bert_dairai_pretrained_best",
+                "TonnyWu/bert_dairai_best",
+                "TonnyWu/roberta_dairai_pretrained_best",
+                "TonnyWu/roberta_dairai_best",
+            ]
+
+            for model_name in sst2_items:
+                label = predict_label(sentence, model_name)
+                display_name = get_display_name(model_name)
+                print(f"{display_name:<{DISPLAY_NAME_WIDTH}}: {label}")
+                fout.write(f"{display_name:<{DISPLAY_NAME_WIDTH}}: {label}\n")
+
+            print()
             fout.write("\n")
+
+            for model_name in dairai_items:
+                label = predict_label(sentence, model_name)
+                display_name = get_display_name(model_name)
+                print(f"{display_name:<{DISPLAY_NAME_WIDTH}}: {label}")
+                fout.write(f"{display_name:<{DISPLAY_NAME_WIDTH}}: {label}\n")
 
     return output_file
 
@@ -286,23 +326,41 @@ if __name__ == "__main__":
             for model_name in lexicon_model_names:
                 load_lexicon_model(model_name)
 
+
             for repo_id in HR_REPOs:
                 load_model(repo_id)
 
             print()
 
-            for model_name in baseline_model_names:
-                label = predict_label(user_input, model_name)
-                print(f"{model_name}: {label}")
+            sst2_items = [
+                "sst2_baseline",
+                "vader",
+                "TonnyWu/bert_sst2_best",
+                "TonnyWu/bert_lora_sst2_best",
+                "TonnyWu/roberta_sst2_best",
+                "TonnyWu/roberta_lora_sst2_best",
+            ]
 
-            for model_name in lexicon_model_names:
-                label = predict_label(user_input, model_name)
-                print(f"{model_name}: {label}")
+            dairai_items = [
+                "dair-ai_baseline",
+                "nrc",
+                "TonnyWu/bert_dairai_pretrained_best",
+                "TonnyWu/bert_dairai_best",
+                "TonnyWu/roberta_dairai_pretrained_best",
+                "TonnyWu/roberta_dairai_best",
+            ]
 
-            for repo_id in HR_REPOs:
-                model_name = repo_id.split("/")[-1]
-                label = predict_label(user_input, repo_id)
-                print(f"{model_name}: {label}")
+            for model_name in sst2_items:
+                label = predict_label(user_input, model_name)
+                display_name = get_display_name(model_name)
+                print(f"{display_name:<{DISPLAY_NAME_WIDTH}}: {label}")
+
+            print()
+
+            for model_name in dairai_items:
+                label = predict_label(user_input, model_name)
+                display_name = get_display_name(model_name)
+                print(f"{display_name:<{DISPLAY_NAME_WIDTH}}: {label}")
     except Exception as e:
         print("Failed to run prediction.")
         print(type(e).__name__, e)

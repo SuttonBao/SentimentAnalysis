@@ -40,7 +40,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 50940,"as one of the cleverest , most deceptively amusing comedies of the year ",1,1,True
 16879,", like i already mentioned ... it 's robert duvall ! ",1,1,True
 13054,"life affirming and heartbreaking , sweet without the decay factor , ",1,1,True
-43678,gaping enough to pilot ,1,0,False
+43678,gaping enough to pilot ,1,1,True
 21756,that he is an imaginative filmmaker who can see the forest for the trees ,1,1,True
 162,"there seems to be no clear path as to where the story 's going , or how long it 's going to take to get there . ",0,0,True
 29129,elegant and ,1,1,True
@@ -56,7 +56,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 748,"hashiguchi covers this territory with wit and originality , suggesting that with his fourth feature -- the first to be released in the u.s. -- a major director is emerging in world cinema . ",1,1,True
 26508,"tense , terrific , sweaty-palmed fun . ",1,1,True
 13639,"offers copious hints along the way -- myriad signs , if you will -- that beneath the familiar , funny surface is a far bigger , far more meaningful story than one in which little green men come to earth for harvesting purposes ",1,1,True
-18263,it 's a wonderful life marathons and bored ,0,1,False
+18263,it 's a wonderful life marathons and bored ,0,0,True
 38207,ongoing - and unprecedented - ,1,1,True
 48547,"` martin lawrence live ' is so self-pitying , i almost expected there to be a collection taken for the comedian at the end of the show . ",0,0,True
 9529,the film 's vision of sport as a secular religion is a bit cloying ,0,0,True
@@ -74,7 +74,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 52210,idling in neutral ,0,0,True
 17650,"scherfig , the writer-director , has made a film so unabashedly hopeful that it actually makes the heart soar . ",1,1,True
 32220,"whenever you think you 've seen the end of the movie , we cut to a new scene , which also appears to be the end . ",0,0,True
-692,"sustains its dreamlike glide through a succession of cheesy coincidences and voluptuous cheap effects , not the least of which is rebecca romijn-stamos . ",0,0,True
+692,"sustains its dreamlike glide through a succession of cheesy coincidences and voluptuous cheap effects , not the least of which is rebecca romijn-stamos . ",0,1,False
 43350,frames ) profound ethical and philosophical questions in the form of dazzling pop entertainment ,1,1,True
 22672,i become very involved in the proceedings ; to me ,1,1,True
 11500,"george clooney , in his first directorial effort , presents this utterly ridiculous shaggy dog story as one of the most creative , energetic and original comedies to hit the screen in years . ",1,1,True
@@ -153,7 +153,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 40511,walk to remember '' ,1,1,True
 55075,crowd-pleasing goals ,1,1,True
 55539,"the people who live in them , who have carved their own comfortable niche in the world and have been kind enough to share it ",1,1,True
-20969,like whether compromise is the death of self ... this orgasm ( wo n't be an ) exceedingly memorable one for most people ,0,0,True
+20969,like whether compromise is the death of self ... this orgasm ( wo n't be an ) exceedingly memorable one for most people ,0,1,False
 2370,"a non-britney person might survive a screening with little harm done , except maybe for the last 15 minutes , which are as maudlin as any after-school special you can imagine . ",0,0,True
 1613,sure mainstream audiences will be baffled ,0,0,True
 62940,` how can you charge money for this ? ' ,0,0,True
@@ -221,7 +221,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 26728,some real vitality ,1,1,True
 66554,"brings a beguiling freshness to a coming-of-age story with such a buoyant , expressive flow of images that it emerges as another key contribution to the flowering of the south korean cinema ",1,1,True
 58129,is without a doubt a memorable directorial debut from king hunk . ,1,1,True
-13693,this sappy ethnic sleeper proves that not only blockbusters pollute the summer movie pool . ,0,0,True
+13693,this sappy ethnic sleeper proves that not only blockbusters pollute the summer movie pool . ,0,1,False
 57754,it 's funny . ,1,1,True
 57790,wondrously creative ,1,1,True
 30133,modestly surprising movie ,1,1,True
@@ -300,7 +300,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 26183,forget its absurdity ,0,0,True
 12692,the most oddly honest hollywood document of all ,1,1,True
 12250,the adjective ` gentle ' applies ,1,1,True
-48998,"occasionally loud and offensive , but more often , it simply lulls you into a gentle waking coma . ",0,0,True
+48998,"occasionally loud and offensive , but more often , it simply lulls you into a gentle waking coma . ",0,1,False
 27995,big fat liar is a real charmer ,1,1,True
 24395,leguizamo and jones are both excellent and the rest of the cast is uniformly superb . ,1,1,True
 21405,the sequel ,1,1,True
@@ -338,7 +338,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 32126,refused to gel ,0,0,True
 59708,"a deeply humanistic artist who , in spite of all that he 's witnessed , remains surprisingly idealistic ",1,1,True
 61495,furiously ,0,1,False
-26581,to the tongue-in-cheek attitude of the screenplay ,1,0,False
+26581,to the tongue-in-cheek attitude of the screenplay ,1,1,True
 14420,"is moody , oozing , chilling and heart-warming all at once ... ",1,1,True
 53934,"uncompromising , difficult and ",0,0,True
 5575,"this is n't exactly profound cinema , but it 's good-natured and sometimes quite funny ",1,1,True
@@ -379,7 +379,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 16539,on intimate relationships ,1,1,True
 19614,a sultry evening or a beer-fueled afternoon in the sun can inspire even the most retiring heart to venture forth ,1,1,True
 41691,it recycles every cliché about gays in what is essentially an extended soap opera . ,0,0,True
-32703,will make you wish you were at home watching that movie instead of in the theater watching this one ,0,0,True
+32703,will make you wish you were at home watching that movie instead of in the theater watching this one ,0,1,False
 28121,a terrifically entertaining specimen ,1,1,True
 27693,has an infectious enthusiasm ,1,1,True
 11706,a meditation on the deep deceptions of innocence ,1,1,True
@@ -403,7 +403,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 43180,"that 's not scary , not smart and not engaging ",0,0,True
 65453,evelyn comes from the heart . ,1,1,True
 12200,phenomenal performances ,1,1,True
-58934,"if you are willing to do this , then you so crazy ! ",0,1,False
+58934,"if you are willing to do this , then you so crazy ! ",0,0,True
 40192,doltish ,0,0,True
 60046,felt emotions can draw people together across the walls that might otherwise separate them ,1,1,True
 33730,this is classic nowheresville in every sense ,0,1,False
@@ -419,7 +419,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 2910,"watching this film , one is left with the inescapable conclusion that hitchens ' obsession with kissinger is , at bottom , a sophisticated flower child 's desire to purge the world of the tooth and claw of human power . ",1,0,False
 56469,like a film so cold and dead ,0,0,True
 34830,"jaw-dropping action sequences , striking villains , a gorgeous color palette , astounding technology ",1,1,True
-24242,white 's dry wit ,1,1,True
+24242,white 's dry wit ,1,0,False
 46613,can only be described as sci-fi generic ,0,0,True
 5550,spiced with the intrigue of academic skullduggery and politics ,1,1,True
 15115,forces you to watch people doing unpleasant things to each other and themselves ,0,0,True
@@ -473,7 +473,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 61648,harsh conceptual exercise ,0,0,True
 12623,could possibly be more contemptuous of the single female population ,0,0,True
 63057,j.k. rowling 's marvelous series ,1,1,True
-35316,all the complexity and ,1,0,False
+35316,all the complexity and ,1,1,True
 45066,the film 's ill-considered notion ,0,0,True
 62619,mopes through a dreary tract of virtually plotless meanderings ,0,0,True
 65022,like a 10-course banquet ,1,0,False
@@ -500,7 +500,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 7215,hilarious and sad ,1,1,True
 10132,you have left the theater ,0,0,True
 39612,"does not proclaim the truth about two love-struck somebodies , but permits them time and space to convince us of that all on their own . ",1,1,True
-23347,"the film is an earnest try at beachcombing verismo , but it would be even more indistinct than it is were it not for the striking , quietly vulnerable personality of ms. ambrose ",1,0,False
+23347,"the film is an earnest try at beachcombing verismo , but it would be even more indistinct than it is were it not for the striking , quietly vulnerable personality of ms. ambrose ",1,1,True
 66305,sleek ,1,1,True
 63477,"a hugely rewarding experience that 's every bit as enlightening , insightful and entertaining as grant 's two best films -- four weddings and a funeral and bridget jones 's diary . ",1,1,True
 8248,this engaging mix ,1,1,True
@@ -528,7 +528,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 23651,fans of the modern day hong kong action film finally have the worthy successor to a better tomorrow and the killer which they have been patiently waiting for . ,1,1,True
 55505,"confusion is one of my least favorite emotions , especially when i have to put up with 146 minutes of it . ",0,0,True
 39167,is raised a few notches above kiddie fantasy pablum by allen 's astringent wit ,1,1,True
-14226,"of paint-by-number american blockbusters like pearl harbor , at least ",0,0,True
+14226,"of paint-by-number american blockbusters like pearl harbor , at least ",0,1,False
 2767,also has humor and heart and very talented young actors ,1,1,True
 61623,"dark , gritty , sometimes funny ",1,1,True
 63939,cattaneo reworks the formula that made the full monty a smashing success ... but neglects to add the magic that made it all work . ,0,0,True
@@ -539,10 +539,10 @@ idx,sentence,label,predicted_label,is_correct_prediction
 19027,creepy-crawly bug things that live only in the darkness ,0,0,True
 38307,"while it is welcome to see a chinese film depict a homosexual relationship in a mature and frank fashion , lan yu never catches dramatic fire . ",0,1,False
 48836,been a confusing and horrifying vision into an intense and engrossing head-trip ,1,1,True
-61562,you hate to tear your eyes away from the images long enough to read the subtitles ,1,1,True
+61562,you hate to tear your eyes away from the images long enough to read the subtitles ,1,0,False
 66028,insight and humor ,1,1,True
 40902,where one 's imagination will lead when given the opportunity ,1,1,True
-238,"an occasionally funny , but overall limp , fish-out-of-water story . ",0,0,True
+238,"an occasionally funny , but overall limp , fish-out-of-water story . ",0,1,False
 65,is pretty damned funny . ,1,1,True
 26403,"whose crisp framing , edgy camera work , and wholesale ineptitude ",0,0,True
 11866,to direct-to-video irrelevancy ,0,0,True
@@ -587,7 +587,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 27205,disastrous ending ,0,0,True
 45388,fatal ,0,0,True
 50239,a remarkable film by bernard rose ,1,1,True
-32696,they may be as history ,0,1,False
+32696,they may be as history ,0,0,True
 18058,"kids do n't mind crappy movies as much as adults , provided there 's lots of cute animals and clumsy people . ",0,1,False
 23697,"the unfulfilling , incongruous , ",0,0,True
 63170,a story worth caring about ,1,1,True
@@ -623,7 +623,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 42504,to die for ,1,1,True
 44645,makes an amazing breakthrough ,1,1,True
 28718,are cast adrift in various new york city locations with no unifying rhythm or visual style ,0,0,True
-21443,"is funny , not actually exploiting it yourself ",1,0,False
+21443,"is funny , not actually exploiting it yourself ",1,1,True
 39237,"several cliched movie structures : the road movie , the coming-of-age movie , ",0,0,True
 51211,santa gives gifts to grownups ,1,1,True
 25606,and good intentions ,1,1,True
@@ -643,7 +643,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 16141,"`` blue crush '' is the phenomenal , water-born cinematography by david hennings ",1,1,True
 20948,that it stinks ,0,0,True
 22902,too stagy ,0,0,True
-37009,dead gorgeous ,1,1,True
+37009,dead gorgeous ,1,0,False
 35519,inter-species ,1,1,True
 49663,"if any of them list this ` credit ' on their resumes in the future , that 'll be much funnier than anything in the film ... ",0,1,False
 9798,energetic and ,1,1,True
@@ -660,7 +660,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 56979,some of the more overtly silly dialogue ,0,0,True
 8709,seems suited neither to kids or adults . ,0,0,True
 53055,fast-moving ,1,1,True
-66696,overflowing ,1,0,False
+66696,overflowing ,1,1,True
 59992,impressionistic ,1,1,True
 33774,the precious trappings ,1,1,True
 6403,you will enjoy seeing how both evolve ,1,1,True
@@ -715,7 +715,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 26435,bouncing bravado ,1,1,True
 43884,"this time , the hype is quieter , and while the movie is slightly less successful than the first , it 's still a rollicking good time for the most part . ",1,1,True
 48696,dreary expanse ,0,0,True
-53365,rush ,0,0,True
+53365,rush ,0,1,False
 40932,"though intrepid in exploring an attraction that crosses sexual identity , ozpetek falls short in showing us antonia 's true emotions ... ",1,0,False
 43759,the characters are paper thin ,0,0,True
 23329,a can of 2-day old coke ,0,0,True
@@ -733,7 +733,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 44704,imax cinema ,1,1,True
 36796,its almost too-spectacular coastal setting distracts slightly from an eccentric and good-naturedly aimless story . ,1,0,False
 49839,as the film lacks momentum and its position remains mostly undeterminable ,0,0,True
-53078,was ushered in by the full monty and is still straining to produce another smash ,0,0,True
+53078,was ushered in by the full monty and is still straining to produce another smash ,0,1,False
 59913,once called ` the gift of tears ,1,1,True
 45050,refreshing to see a movie that embraces its old-fashioned themes and in the process comes out looking like something wholly original ,1,1,True
 9265,i 'm guessing the director is a magician . ,1,1,True
@@ -766,7 +766,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 59713,the actors are humanly engaged ,1,1,True
 49929,captures both the beauty of the land and the people . ,1,1,True
 2986,if oscar had a category called best bad film you thought was going to be really awful but was n't ,1,0,False
-48542,on the high seas that works better the less the brain is engaged ,0,0,True
+48542,on the high seas that works better the less the brain is engaged ,0,1,False
 26607,a half dozen other trouble-in-the-ghetto flicks ,0,0,True
 64278,heartwarming scene the impressively discreet filmmakers may have expected to record with their mini dv ,1,1,True
 10958,mess . ,0,0,True
@@ -812,7 +812,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 51419,important ,1,1,True
 29702,a movie so bad that it quickly enters the pantheon of wreckage that includes battlefield earth and showgirls . ,0,0,True
 55911,a remarkable piece ,1,1,True
-14266,is better-focused than the incomprehensible anne rice novel it 's based upon ,1,0,False
+14266,is better-focused than the incomprehensible anne rice novel it 's based upon ,1,1,True
 290,"that uses a sensational , real-life 19th-century crime as a metaphor for ",1,1,True
 55308,and sumptuous stream ,1,1,True
 8794,is oppressively heavy . ,0,0,True
@@ -854,7 +854,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 37208,"i 'm not sure which half of dragonfly is worse : the part where nothing 's happening , or the part where something 's happening , ",0,0,True
 59516,as emotionally grand ,1,1,True
 51528,"become a major-league leading lady , ( but ) ",1,1,True
-26652,the ups and downs of friendships ,1,0,False
+26652,the ups and downs of friendships ,1,1,True
 52034,unless you 're an absolute raving star wars junkie ,0,0,True
 22942,"the picture uses humor and a heartfelt conviction to tell a story about discovering your destination in life , but ",1,1,True
 41497,'s the funniest american comedy since graffiti bridge . ,1,1,True
@@ -928,7 +928,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 1767,well-done film ,1,1,True
 55562,by a script that assumes you are n't very bright ,0,0,True
 65529,audience award ,1,1,True
-411,"i do n't mind having my heartstrings pulled , but do n't treat me like a fool . ",0,1,False
+411,"i do n't mind having my heartstrings pulled , but do n't treat me like a fool . ",0,0,True
 6141,works on some levels ,1,1,True
 23647,"the overcooked , ham-fisted direction , ",0,0,True
 4747,like a bunch of talented thesps slumming it ,0,0,True
@@ -992,7 +992,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 56913,refreshed ,1,1,True
 38397,adult world ,1,1,True
 10416,"offbeat humor , amusing characters , ",1,1,True
-20224,more interested in entertaining itself ,0,0,True
+20224,more interested in entertaining itself ,0,1,False
 16522,it 's propelled by the acting ,1,1,True
 4927,"( russell ) makes good b movies ( the mask , the blob ) , and the scorpion king more than ably meets those standards ",1,1,True
 16271,determination and the human spirit ,1,1,True
@@ -1012,7 +1012,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 56034,reflect that its visual imagination is breathtaking ,1,1,True
 57715,a good noir ,1,1,True
 20609,like a wet burlap sack of gloom ,0,0,True
-62300,"'s as comprehensible as any dummies guide , something ",0,0,True
+62300,"'s as comprehensible as any dummies guide , something ",0,1,False
 8616,performances of exceptional honesty ,1,1,True
 46825,most disappointing woody allen movie ,0,0,True
 59750,"with its many out-sized , out of character and logically porous action set ",0,0,True
@@ -1077,7 +1077,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 8649,worth the look ,1,1,True
 62212,"amused and entertained by the unfolding of bielinsky 's cleverly constructed scenario , and ",1,1,True
 47760,uncharted depths ,1,1,True
-10234,"gets too cloying thanks to the actors ' perfect comic timing and sweet , genuine chemistry . ",1,0,False
+10234,"gets too cloying thanks to the actors ' perfect comic timing and sweet , genuine chemistry . ",1,1,True
 13599,recommended as an engrossing story about a horrifying historical event and the elements which contributed to it ,1,1,True
 11957,rock-solid ,1,1,True
 19581,wise and powerful tale ,1,1,True
@@ -1138,7 +1138,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 44425,the surest bet ,1,1,True
 65407,tragedy ,0,0,True
 44579,lulls you into a gentle waking coma ,0,1,False
-25954,ai n't - she-cute baggage into her lead role as a troubled and determined homicide cop to quite pull off the heavy stuff ,0,1,False
+25954,ai n't - she-cute baggage into her lead role as a troubled and determined homicide cop to quite pull off the heavy stuff ,0,0,True
 17638,from seeing former nymphette juliette lewis playing a salt-of-the-earth mommy named minnie and watching slim travel incognito in a ridiculous wig no respectable halloween costume shop would ever try to sell ,0,0,True
 39058,most intelligent viewers ,1,1,True
 47280,is your film . ,1,1,True
@@ -1154,7 +1154,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 14042,"overlong and not well-acted , but credit writer-producer-director ",0,0,True
 11733,the grieving process ,0,1,False
 66910,the film is way too full of itself ; ,0,0,True
-37283,"a cellophane-pop remake of the punk classic ladies and gentlemen , the fabulous stains ... ",0,1,False
+37283,"a cellophane-pop remake of the punk classic ladies and gentlemen , the fabulous stains ... ",0,0,True
 54253,pulling the plug on the conspirators and averting an american-russian armageddon ,1,1,True
 57411,"this is rote spookiness , with nary an original idea ( or role , or edit , or score , or anything , really ) in sight , ",0,0,True
 45157,successfully blended satire ,1,1,True
@@ -1249,7 +1249,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 51496,"inhabit that special annex of hell where adults behave like kids , ",0,0,True
 30880,a silly comedy ,0,0,True
 34723,many definitions of ` time waster ' ,0,0,True
-45857,wait to see it then ,0,1,False
+45857,wait to see it then ,0,0,True
 48933,"as part of mr. dong 's continuing exploration of homosexuality in america , family fundamentals is an earnest study in despair . ",1,1,True
 17961,"most of the information has already appeared in one forum or another and , no matter how broomfield dresses it up , it tends to speculation , conspiracy theories or , at best , circumstantial evidence . ",0,0,True
 13426,dysfunctional ,0,0,True
@@ -1495,7 +1495,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 27283,with very little story or character ,0,0,True
 26147,"we do n't get williams ' usual tear and a smile , just sneers and bile , and ",0,0,True
 25533,i pledge allegiance to cagney and lacey . ,1,1,True
-53543,powder blues ,1,0,False
+53543,powder blues ,1,1,True
 14171,that 's something i would rather live in denial about ,0,0,True
 56092,succeeds . ,1,1,True
 62832,broomfield has compelling new material ,1,1,True
@@ -1593,7 +1593,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 28164,could restage the whole thing in your bathtub . ,0,0,True
 15114,worthless ,0,0,True
 31278,petty thievery like this that puts flimsy flicks like this behind bars ,0,0,True
-34201,"it never quite makes it to the boiling point , but manages to sustain a good simmer for most of its running time . ",1,0,False
+34201,"it never quite makes it to the boiling point , but manages to sustain a good simmer for most of its running time . ",1,1,True
 29854,build in the mind of the viewer and take on extreme urgency . ,1,1,True
 35669,with passionate enthusiasms like martin scorsese ,1,1,True
 50821,too bad . ,0,0,True
@@ -1673,7 +1673,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 64916,so badly ,0,0,True
 34631,is wickedly fun ,1,1,True
 11958,"not everyone will welcome or accept the trials of henry kissinger as faithful portraiture , but few can argue that the debate it joins is a necessary and timely one . ",1,1,True
-9133,b-movie category ,0,0,True
+9133,b-movie category ,0,1,False
 26585,something is rotten in the state of california ,0,0,True
 32927,", intimate and intelligent ",1,1,True
 26454,had a wonderful account to work from ,1,1,True
@@ -1685,7 +1685,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 48213,mishandled ,0,0,True
 13812,"well-acted , well-directed and , for all its moodiness , not too ",1,1,True
 37606,best about ,1,1,True
-63552,nail the spirit-crushing ennui of denuded urban living without giving in to it ,1,1,True
+63552,nail the spirit-crushing ennui of denuded urban living without giving in to it ,1,0,False
 20373,"but if the essence of magic is its make-believe promise of life that soars above the material realm , this is the opposite of a truly magical movie . ",0,1,False
 30992,"of fun and funny in the middle , though somewhat less hard-hitting ",1,1,True
 20445,"i 'm sure the filmmaker would disagree , but , honestly , i do n't see the point . ",0,0,True
@@ -1693,7 +1693,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 60348,"fail to generate any interest in an unsympathetic hero caught up in an intricate plot that while cleverly worked out , can not overcome blah characters ",0,0,True
 37701,it 's hard to stop watching ,1,1,True
 29466,is just another unoriginal run of the mill sci-fi film with a flimsy ending and lots of hype . ,0,0,True
-15135,"could have turned this into an argentine retread of `` iris '' or `` american beauty , '' but instead pulls a little from each film and creates something more beautiful than either of those films . ",1,0,False
+15135,"could have turned this into an argentine retread of `` iris '' or `` american beauty , '' but instead pulls a little from each film and creates something more beautiful than either of those films . ",1,1,True
 34421,adorably ditsy but heartfelt performances ,1,1,True
 57540,the potential success ,1,1,True
 59307,"barely makes sense , with its unbelievable naïveté and arbitrary flashbacks . ",0,0,True
@@ -1767,16 +1767,16 @@ idx,sentence,label,predicted_label,is_correct_prediction
 57699,too simple ,0,0,True
 64931,stand as intellectual masterpieces next to the scorpion king . ,1,1,True
 37584,chillingly effective ,1,1,True
-299,in her most charmless ,0,1,False
+299,in her most charmless ,0,0,True
 63796,enough vices to merit its 103-minute length ,1,1,True
 37869,will be following after it ,1,1,True
 34442,get the same love story and ,1,1,True
 34176,"takes a slightly dark look at relationships , ",1,0,False
-39670,there 's a part of us that can not help be entertained by the sight of someone getting away with something . ,1,1,True
+39670,there 's a part of us that can not help be entertained by the sight of someone getting away with something . ,1,0,False
 21941,as the tiresome rant of an aging filmmaker still thumbing his nose at convention ,0,0,True
 970,down the reality drain ,0,0,True
 62598,clunky tv-movie ,0,0,True
-39668,gives new meaning to the phrase ` fatal script error . ' ,0,0,True
+39668,gives new meaning to the phrase ` fatal script error . ' ,0,1,False
 6980,"flawed , ",0,0,True
 15037,"ache with sadness ( the way chekhov is funny ) , profound without ever being self-important ",1,1,True
 66294,shows all the signs of rich detail condensed into a few evocative images and striking character traits . ,1,1,True
@@ -1816,8 +1816,8 @@ idx,sentence,label,predicted_label,is_correct_prediction
 22552,iconic hero ,1,1,True
 27224,pompous references ,0,0,True
 58948,"when they need it to sell us on this twisted love story , but who can also negotiate the movie 's darker turns ",1,1,True
-50023,the line between sappy and sanguine ,1,0,False
-54158,more than she can handle ,0,0,True
+50023,the line between sappy and sanguine ,1,1,True
+54158,more than she can handle ,0,1,False
 39417,perfectly executed and wonderfully sympathetic characters ,1,1,True
 10520,'s only in fairy tales that princesses that are married for political reason live happily ever after ,0,1,False
 62119,"going to recommend secretary , based on the wonderful acting clinic put on by spader and gyllenhaal ",1,1,True
@@ -1868,11 +1868,11 @@ idx,sentence,label,predicted_label,is_correct_prediction
 10479,real women have curves wears its empowerment on its sleeve ,1,1,True
 19866,impressively ,1,1,True
 62620,it may rate as the most magical and most fun family fare of this or any recent holiday season . ,1,1,True
-2722,", uncompromising ",0,1,False
+2722,", uncompromising ",0,0,True
 28466,"freshness , imagination and insight ",1,1,True
 1172,'s that painful ,0,0,True
 20805,an adorably whimsical comedy that deserves more than a passing twinkle . ,1,1,True
-58299,despite the surface attractions -- conrad l. hall 's cinematography will likely be nominated for an oscar next year -- there 's something impressive and yet lacking about everything . ,1,1,True
+58299,despite the surface attractions -- conrad l. hall 's cinematography will likely be nominated for an oscar next year -- there 's something impressive and yet lacking about everything . ,1,0,False
 24136,"a wild , endearing , masterful documentary . ",1,1,True
 26646,is well-made ,1,1,True
 13157,a sentimental mess that never ,0,0,True
@@ -1937,7 +1937,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 60788,dogs ,1,1,True
 17732,kills every sense of believability ,0,0,True
 66005,exhilarating ,1,1,True
-64,"the script kicks in , and mr. hartley 's distended pace and foot-dragging rhythms follow . ",0,1,False
+64,"the script kicks in , and mr. hartley 's distended pace and foot-dragging rhythms follow . ",0,0,True
 47277,"is much too conventional -- lots of boring talking heads , etc. -- to do the subject matter justice ",0,0,True
 27661,heavyweight film ,1,1,True
 63859,fest of self-congratulation between actor and director that leaves scant place for the viewer ,0,0,True
@@ -1947,7 +1947,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 14169,trouble ,0,0,True
 34447,generate a lot of energy ,1,1,True
 54040,the courage of its convictions ,1,1,True
-17232,"restoring the luster of the national lampoon film franchise , too long reduced to direct-to-video irrelevancy ",1,1,True
+17232,"restoring the luster of the national lampoon film franchise , too long reduced to direct-to-video irrelevancy ",1,0,False
 61162,he allows his cast members to make creative contributions to the story and dialogue . ,1,1,True
 13327,"vera has created a provocative , absorbing drama that reveals the curse of a self-hatred instilled by rigid social mores . ",1,1,True
 53653,gags to break the tedium ,0,0,True
@@ -1961,7 +1961,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 46958,insightful enough to be fondly remembered in the endlessly challenging maze of moviegoing ,1,1,True
 52104,", dong stakes out the emotional heart of happy . ",1,1,True
 55857,i like about men with brooms and what is kind of special ,1,1,True
-36014,stretched out to feature ,0,1,False
+36014,stretched out to feature ,0,0,True
 63255,dreary ,0,0,True
 65038,totally disorientated ,0,0,True
 29963,as moronic as some campus gross-out films ,0,0,True
@@ -1972,7 +1972,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 28894,"and con , for adults ",0,1,False
 13343,its face ,1,1,True
 40595,may have many agendas ,1,1,True
-33426,walked out on a movie ,0,1,False
+33426,walked out on a movie ,0,0,True
 21818,mr. audiard 's direction is fluid and quick . ,1,1,True
 22656,"is solid , satisfying fare for adults ",1,1,True
 19250,find millions of eager fans ,1,1,True
@@ -1991,7 +1991,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 22087,a spark of new inspiration in it ,1,1,True
 67041,take longer to heal : the welt on johnny knoxville 's stomach from a riot-control projectile or my own tortured psyche ,0,0,True
 30576,the thrills pop up frequently ,1,1,True
-39869,a tragic dimension ,0,1,False
+39869,a tragic dimension ,0,0,True
 52059,the inherent limitations of using a video game as the source material movie ,0,0,True
 58700,malcolm d. lee ,1,1,True
 19881,and uninspired . ,0,0,True
@@ -2089,7 +2089,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 56518,would quickly change the channel ,0,0,True
 50632,squanders chan 's uniqueness ,0,0,True
 17878,"in his chilling , unnerving film ",1,1,True
-31686,adults behave like kids ,0,1,False
+31686,adults behave like kids ,0,0,True
 18713,stop watching ,0,0,True
 30615,"a cast of competent performers from movies , television and the theater are cast adrift in various new york city locations with no unifying rhythm or visual style . ",0,0,True
 30052,must have been lost in the mail ,0,0,True
@@ -2101,7 +2101,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 23947,-- being real -- ,1,1,True
 41943,unexpectedly sweet ,1,1,True
 45980,takes a simple premise and carries it to unexpected heights . ,1,1,True
-3464,of these tragic deaths ,0,0,True
+3464,of these tragic deaths ,0,1,False
 32588,"is a non-stop funny feast of warmth , color and cringe . ",1,1,True
 35649,is that rare animal known as ' a perfect family film ,1,1,True
 54966,worst movie ,0,0,True
@@ -2126,7 +2126,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 6700,full of teenagers fixating on its body humor and reinforcement of stereotypes ,0,0,True
 26340,in director randall wallace 's flag-waving war flick with a core of decency ,1,1,True
 30722,is impossible not to be awed by the power and grace of one of the greatest natural sportsmen of modern times ,1,1,True
-34958,`` nicholas nickleby '' is a perfect family film to take everyone to since there 's no new `` a christmas carol '' out in the theaters this year . ,1,0,False
+34958,`` nicholas nickleby '' is a perfect family film to take everyone to since there 's no new `` a christmas carol '' out in the theaters this year . ,1,1,True
 4711,that extra little something that makes it worth checking out at theaters ,1,1,True
 52624,"stroked , luridly colored , uni-dimensional nonsense machine that strokes the eyeballs while it evaporates like so much crypt mist in the brain ",0,0,True
 19719,snobbery ,0,0,True
@@ -2157,7 +2157,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 29397,vibrant and intoxicating fashion ,1,1,True
 54737,greg kinnear gives a mesmerizing performance as a full-fledged sex addict who is in complete denial about his obsessive behavior . ,1,1,True
 28101,feels limited by its short running time ,0,0,True
-58072,dwells ,1,1,True
+58072,dwells ,1,0,False
 271,no new plot conceptions ,0,0,True
 64768,"it sees those relationships , including that between the son and his wife , and the wife and the father , and between the two brothers , with incredible subtlety and acumen . ",1,1,True
 52108,like time fillers between surf shots ,0,0,True
@@ -2186,7 +2186,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 11715,of a film that are still looking for a common through-line ,0,0,True
 56315,makes your least favorite james bond movie seem as cleverly plotted as the usual suspects ,0,1,False
 49083,a cellophane-pop remake of the punk ,0,0,True
-31920,workmanlike in the extreme ,1,0,False
+31920,workmanlike in the extreme ,1,1,True
 29894,a sane and breathtakingly creative film ,1,1,True
 50061,unless there are zoning ordinances to protect your community from the dullest science fiction ,0,0,True
 33049,an overall sense of brusqueness ,0,1,False
@@ -2353,7 +2353,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 45534,is funny and looks professional ,1,1,True
 60888,", i 'll buy the soundtrack . ",1,1,True
 45662,is not real ,0,0,True
-8885,to the serbs themselves but also to a network of american right-wing extremists ,0,0,True
+8885,to the serbs themselves but also to a network of american right-wing extremists ,0,1,False
 46699,first-rate performance ,1,1,True
 13739,this unique and entertaining twist ,1,1,True
 2019,exactly endearing ,1,1,True
@@ -2417,7 +2417,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 44594,not scary ,0,1,False
 41363,satisfyingly odd and intriguing ,1,1,True
 36438,"is a disaster , with cloying messages and irksome characters ",0,0,True
-36472,`` extreme ops '' exceeds expectations . ,1,0,False
+36472,`` extreme ops '' exceeds expectations . ,1,1,True
 25601,less as a documentary and more as a found relic ,1,0,False
 52086,dishonest and ,0,0,True
 55342,", the humor has point ",1,1,True
@@ -2481,7 +2481,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 21973,for a great film noir ,1,1,True
 10668,"long on the irrelevant as on the engaging , which gradually turns what time ",0,0,True
 25021,the cast is spot on and the mood is laid back . ,1,1,True
-29567,"'ve got to love a disney pic with as little cleavage as this one has , and a heroine as feisty and principled as jane . ",1,0,False
+29567,"'ve got to love a disney pic with as little cleavage as this one has , and a heroine as feisty and principled as jane . ",1,1,True
 6265,an action film disguised as a war tribute is disgusting to begin with ,0,0,True
 15765,"is phenomenal , especially the women ",1,1,True
 65477,majidi 's direction has never been smoother or more confident . ,1,1,True
@@ -2520,7 +2520,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 65582,cold-fish ,0,0,True
 53567,than either of those films ,0,0,True
 45609,optimistic ,1,1,True
-66010,movie gauge ,1,0,False
+66010,movie gauge ,1,1,True
 44447,a story that 's shapeless and uninflected ,0,0,True
 62943,create some episodes that rival vintage looney tunes for the most creative mayhem in a brief amount of time . ,1,1,True
 9867,five screenwriters are credited with the cliché-laden screenplay ; it seems as if each watered down the version of the one before . ,0,0,True
@@ -2539,7 +2539,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 26785,"the redeeming feature of chan 's films has always been the action , ",1,1,True
 24778,meager weight ,0,0,True
 61500,who staggered from the theater and blacked out in the lobby ,0,0,True
-16781,is the point of emotional and moral departure for protagonist alice ,0,0,True
+16781,is the point of emotional and moral departure for protagonist alice ,0,1,False
 5042,"shot in rich , shadowy black-and-white , devils chronicles ",1,1,True
 38914,greatest star wattage ,1,1,True
 3721,"its recycled aspects , ",0,0,True
@@ -2589,7 +2589,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 25750,"lead actress gaï , she of the impossibly long limbs and sweetly conspiratorial smile , is a towering siren . ",1,1,True
 21055,"sour , bloody and mean ",0,0,True
 51929,genuinely moving and ,1,1,True
-36680,rather unbelievable ,0,1,False
+36680,rather unbelievable ,0,0,True
 66204,'re gon na like this movie ,1,0,False
 12207,comfortable niche ,1,1,True
 66994,talented enough and ,1,1,True
@@ -2603,7 +2603,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 12460,has merit ,1,1,True
 48863,"a wishy-washy melodramatic movie that shows us plenty of sturm und drung , but explains its characters ' decisions only unsatisfactorily . ",0,0,True
 41753,"the plot grows thin soon , and you find yourself praying for a quick resolution ",0,0,True
-5506,metaphysical claptrap ,0,1,False
+5506,metaphysical claptrap ,0,0,True
 17279,liked it just enough . ,1,1,True
 58034,of the most slyly exquisite anti-adult movies ,1,1,True
 64887,"the best didacticism is one carried by a strong sense of humanism , ",1,1,True
@@ -2686,7 +2686,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 14274,unoriginal ,0,0,True
 532,"for anyone unfamiliar with pentacostal practices in general and theatrical phenomenon of hell houses in particular , it 's an eye-opener . ",1,1,True
 40556,tacky and ,0,0,True
-28789,a slice of counterculture that might be best forgotten ,0,1,False
+28789,a slice of counterculture that might be best forgotten ,0,0,True
 28128,its mind ,1,1,True
 7872,a feast ,1,1,True
 21542,shines through every frame ,1,1,True
@@ -2758,7 +2758,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 22623,looks more like a travel-agency video targeted at people who like to ride bikes topless and roll in the mud than a worthwhile glimpse of independent-community guiding lights . ,0,0,True
 34444,resurrecting performers who rarely work in movies now ... ,1,0,False
 34055,land beyond time ,1,1,True
-56514,"this humbling little film , fueled by the light comedic work of zhao benshan and the delicate ways of dong jie , ",1,0,False
+56514,"this humbling little film , fueled by the light comedic work of zhao benshan and the delicate ways of dong jie , ",1,1,True
 57712,"this is a movie that starts out like heathers , then becomes bring it on , then becomes unwatchable . ",0,0,True
 12400,inimitable scenes ,1,1,True
 27446,"is , truly and thankfully , a one-of-a-kind work . ",1,1,True
@@ -2884,7 +2884,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 52569,the funniest moments in this oddly sweet comedy about jokester highway patrolmen ,1,1,True
 54589,"that between the son and his wife , and the wife and the father , and between the two brothers , ",1,1,True
 4468,career - kids = misery ) ,0,0,True
-32446,comes across as shallow and glib though not mean-spirited ,0,0,True
+32446,comes across as shallow and glib though not mean-spirited ,0,1,False
 34911,... and excellent use of music by india 's popular gulzar and jagjit singh ,1,1,True
 43005,"actually finding the characters in slackers or their antics amusing , let alone funny ",0,1,False
 45286,"the overall effect is awe and affection -- and a strange urge to get on a board and , uh , shred , dude . ",1,1,True
@@ -2957,7 +2957,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 45641,lazy tearjerker ,0,0,True
 24733,but uninvolving ,0,0,True
 403,the package in which this fascinating -- and timely -- content comes wrapped is disappointingly generic . ,0,0,True
-24741,"it 's mildly amusing , but i certainly ca n't recommend it . ",0,0,True
+24741,"it 's mildly amusing , but i certainly ca n't recommend it . ",0,1,False
 34218,'m actually having a hard time believing people were paid to make it ,0,0,True
 1828,a dazzling dream of a documentary ,1,1,True
 51649,all too familiar ,0,0,True
@@ -3062,7 +3062,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 9757,macabre and ,0,0,True
 780,"england 's roger mitchell , who handily makes the move from pleasing ",1,1,True
 29246,into the complexities of the middle east struggle and ,1,1,True
-34063,"lyne 's latest , the erotic thriller unfaithful , further demonstrates just how far his storytelling skills have eroded . ",0,0,True
+34063,"lyne 's latest , the erotic thriller unfaithful , further demonstrates just how far his storytelling skills have eroded . ",0,1,False
 47895,"nothing compared to the movie 's contrived , lame screenplay and listless direction ",0,0,True
 401,"the film may appear naked in its narrative form ... but it goes deeper than that , to fundamental choices that include the complexity of the catholic doctrine ",1,1,True
 27883,adroit ,1,1,True
@@ -3130,7 +3130,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 52542,solidly entertaining and moving family drama ,1,1,True
 57023,a stately sense ,1,1,True
 66914,all this emotional misery ,0,0,True
-37568,a brief amount of time ,1,1,True
+37568,a brief amount of time ,1,0,False
 52478,"maintains a surprisingly buoyant tone throughout , ",1,1,True
 1562,"has a dashing and resourceful hero ; a lisping , reptilian villain ; big fights ; big hair ; lavish period scenery ; and a story just complicated enough to let you bask in your own cleverness as you figure it out . ",1,1,True
 19426,has a monopoly on mindless action ,0,0,True
@@ -3171,7 +3171,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 33962,if it were subtler ... or if it had a sense of humor ,0,1,False
 49420,no disguising this as one of the worst films of the summer ,0,0,True
 9909,so devoid ,0,0,True
-47060,to match the ordeal of sitting through it ,0,1,False
+47060,to match the ordeal of sitting through it ,0,0,True
 45525,"'s a hellish , numbing experience to watch ",0,0,True
 66765,historic scandal ,0,0,True
 39283,chalk it up as the worst kind of hubristic folly . ,0,0,True
@@ -3203,7 +3203,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 66372,success ,1,1,True
 58435,acted ... but ,0,0,True
 62487,precocious smarter-than-thou wayward teen ,1,1,True
-33684,"comes along only occasionally , one so unconventional ",1,1,True
+33684,"comes along only occasionally , one so unconventional ",1,0,False
 34848,desperate for work and food ,0,0,True
 58895,"it felt like to be a new yorker -- or , really , to be a human being -- in the weeks after 9/11 ",1,1,True
 14324,"the movie 's messages are quite admirable , but the story is just too clichéd and too often strains credulity ",0,0,True
@@ -3213,7 +3213,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 47968,like a student film ,0,0,True
 23648,mesmerizing music ,1,1,True
 12974,run out of clever ideas and visual gags ,0,0,True
-52438,snow-and-stuntwork extravaganza ,1,0,False
+52438,snow-and-stuntwork extravaganza ,1,1,True
 44412,comedy fare ,1,1,True
 60172,"lacks the visual panache , the comic touch , and perhaps the budget of sommers 's title-bout features ",0,0,True
 39390,mr. wollter and ms. seldhal give strong and convincing performances ,1,1,True
@@ -3244,7 +3244,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 21201,almost wildly alive ,1,1,True
 36944,enjoyed it just as much ! ,1,1,True
 34577,should bolster director and co-writer ,1,1,True
-61779,achieves the near-impossible ,1,1,True
+61779,achieves the near-impossible ,1,0,False
 51371,from an eccentric and good-naturedly aimless story ,1,0,False
 2500,"good action , good acting , good dialogue , good pace , good cinematography ",1,1,True
 22145,lower-wit ,0,0,True
@@ -3276,7 +3276,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 42966,", what 's with the unexplained baboon cameo ? ",0,0,True
 67222,a stereotype ,0,0,True
 55133,an equally assured narrative coinage ,1,1,True
-348,you find yourself rooting for gai 's character to avoid the fate that has befallen every other carmen before her ,1,0,False
+348,you find yourself rooting for gai 's character to avoid the fate that has befallen every other carmen before her ,1,1,True
 37161,"filmmakers david weissman and bill weber benefit enormously from the cockettes ' camera craziness -- not only did they film performances , but they did the same at home . ",1,1,True
 40051,", more time appears to have gone into recruiting the right bands for the playlist and the costuming of the stars than into the script , which has a handful of smart jokes and not much else . ",0,0,True
 49015,"in its place a sweetness , clarity and emotional openness that recalls the classics of early italian neorealism ",1,1,True
@@ -3368,7 +3368,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 15024,peppered with false starts and populated by characters who are nearly impossible to care about ,0,0,True
 57045,"one man 's downfall , brought about by his lack of self-awareness ",0,0,True
 42884,"meyjes 's movie , like max rothman 's future , does not work . ",0,0,True
-35660,just for sitting through it ,0,1,False
+35660,just for sitting through it ,0,0,True
 12950,has a few nice twists in a standard plot and the charisma of hugh grant and sandra bullock . ,1,1,True
 55718,", brimming with coltish , neurotic energy , holds the screen like a true star . ",1,1,True
 50150,thoroughly engrossing and ,1,1,True
@@ -3475,7 +3475,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 17813,", warm water may well be the year 's best and most unpredictable comedy . ",1,1,True
 40410,there is n't much there here . ,0,0,True
 61985,"all the pieces fall together without much surprise , but little moments give it a boost . ",1,1,True
-48470,any of them list this ` credit ' on their resumes in the future ,0,0,True
+48470,any of them list this ` credit ' on their resumes in the future ,0,1,False
 41804,none of the happily-ever ,0,0,True
 15328,"their super-powers , their super-simple animation and their super-dooper-adorability intact ",1,1,True
 12294,embellished by editing ,1,1,True
@@ -3526,7 +3526,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 23212,heartwarming and gently comic even as the film breaks your heart ,1,1,True
 63233,is to frighten and disturb ,0,0,True
 36833,the enjoyable undercover brother ,1,1,True
-49900,"keep upping the ante on each other , ",1,1,True
+49900,"keep upping the ante on each other , ",1,0,False
 32153,this is an undeniably intriguing film from an adventurous young talent who finds his inspiration on the fringes of the american underground . ,1,1,True
 42596,"'m convinced i could keep a family of five blind , crippled , amish people alive in this situation better than these british soldiers do at keeping themselves kicking ",0,0,True
 52603,provides a strong itch to explore more . ,1,1,True
@@ -3655,7 +3655,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 632,just embarrassment and a vague sense of shame . ,0,0,True
 17354,"director chris wedge and screenwriters michael berg , michael j. wilson and peter ackerman create some episodes that rival vintage looney tunes for the most creative mayhem in a brief amount of time . ",1,1,True
 53251,made watchable by a bravura performance ,1,1,True
-55321,though its rather routine script is loaded with familiar situations ,0,0,True
+55321,though its rather routine script is loaded with familiar situations ,0,1,False
 13015,brings a tragic dimension and savage full-bodied wit and cunning to the aging sandeman ,1,1,True
 49192,of an underdone potato ,0,0,True
 3700,that should appeal to anyone willing to succumb to it ,1,1,True
@@ -3700,7 +3700,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 44214,its appeal ,1,1,True
 37228,"is pleasingly emphatic in this properly intense , claustrophobic tale of obsessive love . ",1,1,True
 46326,a compelling story of musical passion ,1,1,True
-17379,out on video before month 's end ,0,0,True
+17379,out on video before month 's end ,0,1,False
 49287,rate as the most magical and most fun family fare of this or any recent holiday season ,1,1,True
 56089,oozes craft . ,1,1,True
 10283,on cotton candy ,1,0,False
@@ -3768,7 +3768,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 54625,a spectator ,1,1,True
 25094,"daringly perceptive , taut , piercing and feisty ",1,1,True
 53261,'s a real shame ,0,0,True
-53889,its indulgent two-hour-and-fifteen-minute length ,0,0,True
+53889,its indulgent two-hour-and-fifteen-minute length ,0,1,False
 58340,bombs ,0,0,True
 33350,"she is a lioness , protecting her cub , and he a reluctant villain ",1,1,True
 60234,the good-time shenanigans in welcome perspective ,1,1,True
@@ -3780,7 +3780,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 55146,a clichéd and shallow cautionary tale about the hard-partying ,0,0,True
 54476,at blockbuster ,1,1,True
 1692,nifty ,1,1,True
-8682,"sitting in the third row of the imax cinema at sydney 's darling harbour , but i sometimes felt as though i was in the tiny two seater plane that carried the giant camera around australia , sweeping and gliding , banking and hovering over some of the most not ",1,1,True
+8682,"sitting in the third row of the imax cinema at sydney 's darling harbour , but i sometimes felt as though i was in the tiny two seater plane that carried the giant camera around australia , sweeping and gliding , banking and hovering over some of the most not ",1,0,False
 25761,baffling mixed platter ,0,0,True
 38264,enlightening ,1,1,True
 22891,us to forget most of the film 's problems ,0,1,False
@@ -3789,7 +3789,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 10565,whirlwind ,1,0,False
 22812,evocative imagery ,1,1,True
 44328,are laughs aplenty ,1,1,True
-2944,"be exploring the idea of why human beings long for what they do n't have , and how this gets us in trouble ",1,0,False
+2944,"be exploring the idea of why human beings long for what they do n't have , and how this gets us in trouble ",1,1,True
 34227,is moving ,1,1,True
 60780,of janice beard ( eileen walsh ) when her real-life persona is so charmless and vacant ,0,0,True
 19089,tv cop show cliches ,0,0,True
@@ -3877,7 +3877,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 30174,an elegant and sly deadpan ,1,1,True
 21972,of great monster/science fiction flicks ,1,1,True
 31477,messing ,0,0,True
-9894,holds up in an era in which computer-generated images are the norm ,1,1,True
+9894,holds up in an era in which computer-generated images are the norm ,1,0,False
 6288,this kind of hands-on storytelling ,1,1,True
 49621,underlines even the dullest tangents ,0,0,True
 41546,half past dead -- or for seagal ,0,0,True
@@ -4055,7 +4055,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 18614,"about dealing with regret and , ultimately , finding redemption ",1,1,True
 33086,plunging deeper ,1,1,True
 9556,idol 's ,1,1,True
-30948,"super - violent , ",0,1,False
+30948,"super - violent , ",0,0,True
 19748,letdown . ,0,0,True
 64961,a movie where the most notable observation is how long you 've been sitting still ,0,0,True
 32298,has nurtured his metaphors at the expense of his narrative ,0,1,False
@@ -4080,7 +4080,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 61053,"the dialogue is cumbersome , ",0,0,True
 67216,is so resolutely ,1,1,True
 60558,grinds itself ,0,0,True
-22480,"all that memorable , but as downtown saturday matinee brain ",1,0,False
+22480,"all that memorable , but as downtown saturday matinee brain ",1,1,True
 34276,a hilarious ode to middle america and ,1,1,True
 50514,"birthday girl lucks out with chaplin and kidman , who are capable of anteing up some movie star charisma when they need it to sell us on this twisted love story , but who can also negotiate the movie 's darker turns . ",1,1,True
 51873,"an authentically vague , but ultimately purposeless , study in total ",0,0,True
@@ -4161,7 +4161,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 65074,have absolutely no idea who the main characters are until the film is well under way -- and yet it 's hard to stop watching . ,1,0,False
 64234,watch the movie ,1,1,True
 25847,sensitive and astute ,1,1,True
-44274,to escape from director mark romanek 's self-conscious scrutiny ,0,0,True
+44274,to escape from director mark romanek 's self-conscious scrutiny ,0,1,False
 19995,brightly optimistic ,1,1,True
 11742,"we 've seen ( eddie ) murphy do the genial-rogue shtick to death , but because the plot is equally hackneyed ",0,0,True
 27583,"second helpings of love , romance , tragedy , false dawns , real dawns , comic relief , two separate crises during marriage ceremonies , ",1,1,True
@@ -4317,7 +4317,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 60600,has a cinematic fluidity and sense of intelligence that makes it work more than it probably should ,1,1,True
 8144,to be truly prurient ,0,1,False
 15887,surprisingly similar ,0,1,False
-17445,to a few rather than dozens ,0,0,True
+17445,to a few rather than dozens ,0,1,False
 31747,"'s now , more than ever , choosing his roles with the precision of the insurance actuary ",1,1,True
 65915,"one of mr. chabrol 's subtlest works , ",1,1,True
 26167,"... the cast portrays their cartoon counterparts well ... but quite frankly , scoob and shag do n't eat enough during the film . ' ",0,0,True
@@ -4326,7 +4326,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 3851,"a knowing look at female friendship , spiked with raw urban humor . ",1,1,True
 2905,extraordinary access ,1,1,True
 8261,may have been a good film in `` trouble every day ,0,0,True
-43301,ca n't wait to see end . ,1,0,False
+43301,ca n't wait to see end . ,1,1,True
 55216,its seas of sand to the fierce grandeur of its sweeping battle scenes ,1,1,True
 12164,the action is stilted and the tabloid energy embalmed ,0,0,True
 44423,perfectly captures the wonders and worries of childhood ,1,1,True
@@ -4373,7 +4373,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 22911,teeth-gnashing actorliness ,0,0,True
 16863,full of life and small delights ,1,1,True
 7032,"an intelligent , multi-layered and profoundly humanist ( not to mention gently political ) meditation on the values of knowledge , education , and the ",1,1,True
-60538,is n't just ,0,1,False
+60538,is n't just ,0,0,True
 29760,"sloppy , made-for-movie ",0,0,True
 62162,a period story about a catholic boy who tries to help a jewish friend get into heaven by sending the audience straight to hell . ,0,1,False
 32322,mr. scorsese 's bravery and integrity in advancing this vision can hardly be underestimated . ,1,1,True
@@ -4384,7 +4384,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 9498,made-for-tv ,0,1,False
 51769,nervy and ,1,1,True
 18586,'s definitely worth ,1,1,True
-59883,the way a good noir should ,1,0,False
+59883,the way a good noir should ,1,1,True
 26362,", it 's pretty stupid . ",0,0,True
 12757,"and yet , it still works . ",1,1,True
 16012,", swimming gets the details right , from its promenade of barely clad bodies in myrtle beach , s.c. , to the adrenaline jolt of a sudden lunch rush at the diner . ",1,1,True
@@ -4457,7 +4457,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 50704,too sappy ,0,0,True
 44050,while the frequent allusions to gurus and doshas will strike some westerners as verging on mumbo-jumbo ... broad streaks of common sense emerge with unimpeachable clarity . ,1,0,False
 15171,gentle film ,1,1,True
-735,the experience of going to a film festival is a rewarding one ; the experiencing of sampling one through this movie is not . ,0,1,False
+735,the experience of going to a film festival is a rewarding one ; the experiencing of sampling one through this movie is not . ,0,0,True
 21375,in formal settings with motionless characters ,0,0,True
 20968,leave feeling like you 've endured a long workout without your pulse ever racing ,1,0,False
 42499,"what 's most offensive is n't the waste of a good cast , ",0,0,True
@@ -4543,7 +4543,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 211,an extremely unpleasant film . ,0,0,True
 56674,"of pretension about the film , which very simply sets out to entertain and ends up delivering in good measure ",1,1,True
 19124,in the worst way ,0,0,True
-40612,without stickiness ,1,0,False
+40612,without stickiness ,1,1,True
 65532,"an inuit masterpiece that will give you goosebumps as its uncanny tale of love , communal discord , and justice unfolds . ",1,1,True
 58200,is in need of a scented bath . ,0,0,True
 50445,"has some of the funniest jokes of any movie this year , including those intended for adults ",1,1,True
@@ -4601,7 +4601,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 67085,"caffeinated , sloppy ",0,0,True
 55720,spend $ 9 on the same stuff you can get for a buck or so in that greasy little vidgame pit in the theater lobby ,0,0,True
 29370,rather routine ,0,0,True
-34756,with a chase to end all chases ,1,1,True
+34756,with a chase to end all chases ,1,0,False
 6626,you 'll feel like you ate a reeses without the peanut butter ... ' ,0,0,True
 37734,1995 's forget paris ,1,0,False
 43538,prove that ` zany ' does n't necessarily mean ` funny ,0,0,True
@@ -4700,7 +4700,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 5386,will still come away with a sense of his reserved but existential poignancy . ,1,1,True
 17226,"a bittersweet film , ",1,1,True
 1720,loose ,0,1,False
-18247,saddled ,0,0,True
+18247,saddled ,0,1,False
 64103,puts on airs of a hal hartley wannabe film -- without the vital comic ingredient of the hilarious writer-director himself . ,0,0,True
 12332,i felt trapped and with no obvious escape for the entire 100 minutes . ,0,0,True
 16519,"we do n't get williams ' usual tear and a smile , just sneers and bile , ",0,0,True
@@ -4738,7 +4738,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 38009,a delightful little film that revels in its own simplicity ,1,1,True
 10057,ironically killer soundtrack ,1,1,True
 10863,if ms. sugarman followed through on her defiance of the saccharine ,0,0,True
-65384,"seldom hammy , ",1,0,False
+65384,"seldom hammy , ",1,1,True
 63359,delicately crafted film ,1,1,True
 9593,matches the page-turning frenzy that clancy creates . ,1,1,True
 46050,"need n't be steeped in '50s sociology , pop culture or movie lore to appreciate the emotional depth of haynes ' work ",1,1,True
@@ -4796,7 +4796,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 51546,supremely good ,1,1,True
 7711,"it 's definitely an improvement on the first blade , since it does n't take itself so deadly seriously . ",1,1,True
 11502,ridiculous ,0,0,True
-33272,saccharine as ,0,0,True
+33272,saccharine as ,0,1,False
 14860,the rest of us will be lulled into a coma . ,0,0,True
 61018,not enough fizz ,0,0,True
 12595,a flawed but engrossing thriller . ,1,1,True
@@ -4842,7 +4842,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 9637,'s always fun to watch ,1,1,True
 38672,are as maudlin as any after-school special you can imagine ,0,0,True
 53565,the magic ,1,1,True
-1247,rumblings ,0,1,False
+1247,rumblings ,0,0,True
 160,"caruso sometimes descends into sub-tarantino cuteness ... but for the most part he makes sure the salton sea works the way a good noir should , keeping it tight and nasty . ",1,1,True
 1986,a laughable -- or rather ,0,0,True
 56076,imaginable ,1,1,True
@@ -4873,7 +4873,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 17844,happens when something goes bump in the night and nobody cares ? ,0,0,True
 28515,madonna 's ,0,1,False
 6187,it finds a nice rhythm . ,1,1,True
-15799,that never catches fire ,0,0,True
+15799,that never catches fire ,0,1,False
 6806,"a scary , action-packed chiller ",1,1,True
 47868,"'s a powerful though flawed movie , guaranteed to put a lump in your throat while reaffirming washington as possibly the best actor working in movies today ",1,1,True
 40003,like a can of 2-day old coke ,0,0,True
@@ -4994,7 +4994,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 48411,savaged the lives and liberties of the poor and the dispossessed ,0,0,True
 25755,"one well-timed explosion in a movie can be a knockout , but a hundred of them can be numbing ",0,0,True
 45413,phenomenon ,1,1,True
-46625,it says far less about the horrifying historical reality than about the filmmaker 's characteristic style ,0,0,True
+46625,it says far less about the horrifying historical reality than about the filmmaker 's characteristic style ,0,1,False
 15506,of why the dv revolution has cheapened the artistry of making a film ,0,0,True
 39198,spy is still fun and enjoyable and so aggressively silly that it 's more than a worthwhile effort . ,1,1,True
 64847,enriched ,1,1,True
@@ -5059,7 +5059,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 3525,sad but ,0,0,True
 49375,'m giving it thumbs down due to the endlessly repetitive scenes of embarrassment ,0,0,True
 18967,that the new film is a lame kiddie flick and that carvey 's considerable talents are wasted in it ,0,0,True
-44740,an old-fashioned drama of substance about a teacher 's slide down the slippery slope of dishonesty after an encounter with the rich and the powerful who have nothing but disdain for virtue . ,1,1,True
+44740,an old-fashioned drama of substance about a teacher 's slide down the slippery slope of dishonesty after an encounter with the rich and the powerful who have nothing but disdain for virtue . ,1,0,False
 30425,potentially interesting ,1,1,True
 17855,unspeakable ,0,0,True
 8517,all its fusty squareness ,0,0,True
@@ -5149,7 +5149,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 38530,had to sit through it again ,0,0,True
 35612,above run-of-the-filth gangster flicks ,1,0,False
 35643,"a relentless , bombastic and ultimately empty world war ii action flick . ",0,0,True
-66699,has all the scenic appeal of a cesspool ,0,1,False
+66699,has all the scenic appeal of a cesspool ,0,0,True
 25638,"is life affirming and heartbreaking , sweet without the decay factor , funny and sad . ",1,1,True
 41930,splashy and entertainingly nasty ,1,1,True
 8533,incredibly captivating and ,1,1,True
@@ -5158,7 +5158,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 53387,"creates a portrait of two strong men in conflict , inextricably entwined through family history , each seeing himself in the other , neither liking what he sees ",1,1,True
 43880,"a negligible work of manipulation , an exploitation piece doing its usual worst to guilt-trip parents ",0,0,True
 31559,kooky which should appeal to women ,1,1,True
-18070,of watching this film with an audience full of teenagers fixating on its body humor and reinforcement of stereotypes ,0,0,True
+18070,of watching this film with an audience full of teenagers fixating on its body humor and reinforcement of stereotypes ,0,1,False
 28500,embarrassment . ,0,0,True
 12881,has that rare quality of being able to creep the living hell out of you ,1,1,True
 62294,portrays their cartoon counterparts well ,1,1,True
@@ -5191,7 +5191,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 2987,fine idea ,1,1,True
 10114,drowned out by director jon purdy 's sledgehammer sap ,0,0,True
 63782,give a backbone to the company ,1,1,True
-39002,bucked the odds ,1,1,True
+39002,bucked the odds ,1,0,False
 26925,"as a director , eastwood is off his game -- there 's no real sense of suspense , and none of the plot ` surprises ' are really surprising ",0,0,True
 1718,sappiness ,0,0,True
 44522,"an exhausted , desiccated talent who ca n't get out of his own way ",0,0,True
@@ -5276,7 +5276,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 13084,merchandised-to-the-max ,0,1,False
 61502,originality of plot ,1,1,True
 51027,"is duly impressive in imax dimensions , as are shots of the astronauts floating in their cabins . ",1,1,True
-8972,die-hard french film connoisseurs ,1,0,False
+8972,die-hard french film connoisseurs ,1,1,True
 64331,a personal low ,0,0,True
 18958,black hawk down with more heart ,1,1,True
 51680,'s an excellent 90-minute film ,1,1,True
@@ -5330,7 +5330,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 4641,"shows a level of young , black manhood that is funny , touching , smart and complicated ",1,1,True
 4023,woozy ,0,0,True
 29113,entertaining and moving ,1,1,True
-19462,proves that not only blockbusters pollute the summer movie pool ,0,1,False
+19462,proves that not only blockbusters pollute the summer movie pool ,0,0,True
 42228,an average b-movie with no aspirations ,0,0,True
 61482,"offers a fair amount of trashy , kinky fun ",1,1,True
 42824,self-amused trash ,0,0,True
@@ -5338,7 +5338,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 57234,"to the edge of your seat , tense with suspense ",1,1,True
 29966,"the film has the high-buffed gloss and high-octane jolts you expect of de palma , but what makes it transporting is that it 's also one of the smartest ",1,1,True
 30678,bad improvisation exercise ,0,0,True
-17752,bowser ,1,1,True
+17752,bowser ,1,0,False
 41224,has the perfect face to play a handsome blank yearning to find himself ,1,1,True
 65159,is that there is never any question of how things will turn out ,0,1,False
 66784,"repetitive arguments , schemes and treachery ",0,0,True
@@ -5360,7 +5360,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 53783,truth ,1,1,True
 65483,( a ) painfully flat gross-out comedy ... ,0,0,True
 8985,'s definitely a step in the right direction ,1,1,True
-61503,"there is plenty of room for editing , ",0,0,True
+61503,"there is plenty of room for editing , ",0,1,False
 50345,adventurous young talent ,1,1,True
 4209,you do n't care who fires the winning shot ,0,0,True
 62840,"from the opening strains of the average white band 's `` pick up the pieces '' , you can feel the love . ",1,1,True
@@ -5481,7 +5481,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 65371,hindered ,0,0,True
 15195,numbing ,0,0,True
 54367,to have been made by people to whom the idea of narrative logic or cohesion is an entirely foreign concept ,0,0,True
-46179,"follow the same blueprint from hundreds of other films , sell it to the highest bidder and ",0,0,True
+46179,"follow the same blueprint from hundreds of other films , sell it to the highest bidder and ",0,1,False
 24711,"buoyant , expressive flow ",1,1,True
 33030,"a pleasant and engaging enough sit , but ",1,1,True
 51407,arteta directs one of the best ensemble casts of the year ,1,1,True
@@ -5522,11 +5522,11 @@ idx,sentence,label,predicted_label,is_correct_prediction
 19224,"moving in many directions as it searches ( vainly , i think ) for something fresh to say ",1,0,False
 53186,"that kate is n't very bright , but ",0,0,True
 37818,"some of the characters die and others do n't , and the film pretends that those living have learned some sort of lesson , and ",0,0,True
-28607,plays like one of those conversations that comic book guy on `` the simpsons '' has . ,0,0,True
+28607,plays like one of those conversations that comic book guy on `` the simpsons '' has . ,0,1,False
 49367,"cold , gray , antiseptic and ",0,0,True
 23414,improved upon the first and ,1,1,True
 61768,"that keep this nicely wound clock not just ticking , but humming ",1,1,True
-63378,"the film would have been more enjoyable had the balance shifted in favor of water-bound action over the land-based ` drama , ",0,1,False
+63378,"the film would have been more enjoyable had the balance shifted in favor of water-bound action over the land-based ` drama , ",0,0,True
 48286,powerful sequel ,1,1,True
 7346,its shortcomings ,0,0,True
 715,"there 's too much falseness to the second half , and what began as an intriguing look at youth fizzles into a dull , ridiculous attempt at heart-tugging . ",0,0,True
@@ -5579,8 +5579,8 @@ idx,sentence,label,predicted_label,is_correct_prediction
 27042,is hardly journalism at all ,0,0,True
 15353,have rarely seen ,1,0,False
 56466,one of the finest films of the year ,1,1,True
-16942,could have -- should have ,0,0,True
-62159,hits all the verbal marks it should ,1,1,True
+16942,could have -- should have ,0,1,False
+62159,hits all the verbal marks it should ,1,0,False
 16199,but only among those who are drying out from spring break ,0,0,True
 35511,may not add up to the sum of its parts ,0,0,True
 48300,a wildly inventive mixture ,1,1,True
@@ -5614,7 +5614,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 61229,"it will warm your heart , ",1,1,True
 25015,entertainment opportunism at its most glaring ,0,0,True
 12494,shining performance ,1,1,True
-23223,incurably romantic ,1,0,False
+23223,incurably romantic ,1,1,True
 57244,"the visuals , even erotically frank ones , become dullingly repetitive ",0,0,True
 63808,that keeps you guessing at almost every turn ,1,1,True
 48785,hollywood frightfest ,0,0,True
@@ -5637,7 +5637,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 49847,the hood ,1,0,False
 47833,the director explores all three sides of his story with a sensitivity and an inquisitiveness reminiscent of truffaut . ,1,1,True
 30973,"a bit exploitative but also nicely done , morally alert and street-smart ",1,1,True
-24171,sacrificed for the sake of spectacle ,0,0,True
+24171,sacrificed for the sake of spectacle ,0,1,False
 54851,which is nothing to sneeze at these days ,1,0,False
 56389,crack a smile ,1,1,True
 44969,playing a role of almost bergmanesque intensity ... bisset is both convincing and radiant ,1,1,True
@@ -5648,7 +5648,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 15985,"a droll , bitchy frolic which pokes fun at the price of popularity and small-town pretension in the lone star state . ",0,0,True
 21075,real characters and compelling plots ,1,1,True
 33218,the divine calling ,1,1,True
-1136,ends with a story that is so far-fetched it would be impossible to believe if it were n't true ,0,0,True
+1136,ends with a story that is so far-fetched it would be impossible to believe if it were n't true ,0,1,False
 37629,is a rancorous curiosity : a movie without an apparent audience . ,0,0,True
 42191,mutates into a gross-out monster movie with effects that are more silly than scary . ,0,0,True
 20944,"a brilliant , absurd collection of vignettes that , in their own idiosyncratic way , sum up the strange horror of life in the new millennium . ",1,1,True
@@ -5659,7 +5659,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 11472,here lacks considerable brio . ,0,0,True
 25390,what is kind of special ,1,1,True
 45035,is a beautiful film for people who like their romances to have that french realism ,1,1,True
-16143,plus the script by working girl scribe kevin wade is workmanlike in the extreme . ,0,0,True
+16143,plus the script by working girl scribe kevin wade is workmanlike in the extreme . ,0,1,False
 40263,"as immaculate as stuart little 2 is , it could be a lot better if it were , well , more adventurous . ",1,1,True
 25375,knucklehead swill ,0,0,True
 12334,"escapes the precious trappings of most romantic comedies , infusing into the story very real , complicated emotions . ",1,1,True
@@ -5705,7 +5705,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 45334,adam sandler 's 8 crazy nights is 75 wasted minutes of sandler as the voice-over hero in columbia pictures ' perverse idea of an animated holiday movie . ,0,0,True
 5278,"brimming with coltish , neurotic energy , holds the screen like a true star . ",1,1,True
 308,an intriguing cinematic omnibus and round-robin that occasionally is more interesting in concept than in execution . ,1,1,True
-20339,the sentimental cliches mar an otherwise excellent film . ,1,0,False
+20339,the sentimental cliches mar an otherwise excellent film . ,1,1,True
 5338,"to shyamalan 's gifts , which are such that we 'll keep watching the skies for his next project ",1,1,True
 38676,who do n't know how to tell a story for more than four minutes ,0,0,True
 18196,"some of the characters die and others do n't , and the film pretends that those living have learned some sort of lesson , ",0,0,True
@@ -5771,13 +5771,13 @@ idx,sentence,label,predicted_label,is_correct_prediction
 59620,"has the screen presence to become a major-league leading lady , ( but ) ",1,1,True
 53757,not once in the rush to save the day did i become very involved in the proceedings ; to me ,0,1,False
 6086,does a solid job ,1,1,True
-42067,pay reparations to viewers ,0,0,True
+42067,pay reparations to viewers ,0,1,False
 67197,that old adage about women being unknowable ,1,0,False
 22418,is so warm and fuzzy you might be able to forgive its mean-spirited second half ,1,1,True
 1468,despicable characters ,0,0,True
 45713,undermining the story 's emotional thrust ,1,0,False
 58347,diaz wears out her welcome in her most charmless performance ,0,0,True
-43256,is the first film in a long time that made me want to bolt the theater in the first 10 minutes . ,0,0,True
+43256,is the first film in a long time that made me want to bolt the theater in the first 10 minutes . ,0,1,False
 27581,of the world 's most fascinating stories ,1,1,True
 45096,wafer-thin ,0,0,True
 31092,intelligence ,1,1,True
@@ -5830,7 +5830,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 59132,possible for the viewer to doze off for a few minutes or make several runs to the concession stand and/or restroom and not feel as if he or she has missed anything ,0,0,True
 12743,'s all the stronger because of it ,1,1,True
 66308,just do n't really care too much about this love story . ,0,0,True
-53355,unembarrassing but unmemorable ,0,0,True
+53355,unembarrassing but unmemorable ,0,1,False
 2969,bearing the unmistakable stamp of authority ,1,1,True
 9992,why this project was undertaken ,0,0,True
 29970,cannibal ,0,0,True
@@ -6007,7 +6007,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 5248,something that really matters ,1,1,True
 26834,ignite sparks ,1,1,True
 11493,want to slap it ,0,0,True
-11381,do no wrong with jason x. ,1,0,False
+11381,do no wrong with jason x. ,1,1,True
 53724,'s so muddled and derivative that few will bother thinking it all through ,0,0,True
 8548,is as generic as its title ,0,0,True
 35825,be something really good ,1,1,True
@@ -6024,7 +6024,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 21625,"it should be interesting , it should be poignant , it turns out to be affected and boring . ",0,0,True
 61630,short of wonderful with its ten-year-old female protagonist and its steadfast refusal to set up a dualistic battle between good and evil . ,1,0,False
 15611,interest onscreen ,1,1,True
-14323,spinoff of last summer 's bloated effects fest the mummy returns ,0,1,False
+14323,spinoff of last summer 's bloated effects fest the mummy returns ,0,0,True
 6787,changing lanes tries for more . ,1,0,False
 48260,nasty comedy ,0,0,True
 4543,car chase ,1,0,False
@@ -6134,7 +6134,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 41479,who does n't understand the difference between dumb fun and just plain dumb ,0,0,True
 2585,"why , you may ask , why should you buy the movie milk when the tv cow is free ? ",0,0,True
 4279,that it churns up not one but two flagrantly fake thunderstorms to underscore the action ,0,0,True
-54387,to the edge of their seats ,1,0,False
+54387,to the edge of their seats ,1,1,True
 25150,"another iteration of what 's become one of the movies ' creepiest conventions , in which the developmentally disabled are portrayed with almost supernatural powers to humble , teach and ultimately redeem their mentally `` superior '' friends , family ... ",0,1,False
 67292,finds amusing juxtapositions that justify his exercise . ,1,1,True
 49977,2-day old coke ,0,0,True
@@ -6311,7 +6311,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 14485,no entertainment value ,0,0,True
 33596,people have lost the ability to think ,0,0,True
 39096,a flimsy excuse ,0,0,True
-66677,"say that it does n't follow the stale , standard , connect-the-dots storyline which has become commonplace in movies that explore the seamy underbelly of the criminal world ",1,1,True
+66677,"say that it does n't follow the stale , standard , connect-the-dots storyline which has become commonplace in movies that explore the seamy underbelly of the criminal world ",1,0,False
 62066,nothing more than an hour-and-a-half-long commercial for britney 's latest album ,0,0,True
 8988,refreshes the mind and spirit along with the body ,1,1,True
 64894,a loquacious and dreary piece ,0,0,True
@@ -6362,14 +6362,14 @@ idx,sentence,label,predicted_label,is_correct_prediction
 55783,lovefest ,1,1,True
 29019,"the actors are simply too good , and the story too intriguing ",1,0,False
 14913,", groan and hiss ",0,0,True
-39887,"love a disney pic with as little cleavage as this one has , and ",1,0,False
+39887,"love a disney pic with as little cleavage as this one has , and ",1,1,True
 5284,that should be used to burn every print of the film ,0,0,True
 52602,"'s fun , splashy and entertainingly nasty . ",1,1,True
 27231,"remain interested , or at least conscious ",0,1,False
 34220,"plays as more of a poetic than a strict reality , creating an intriguing species of artifice that gives the lady and the duke something of a theatrical air . ",1,1,True
 3421,is a seriously intended movie that is not easily forgotten . ,1,1,True
 706,placed in the pantheon of the best of the swashbucklers ,1,1,True
-10287,lyne 's stolid remake ,1,0,False
+10287,lyne 's stolid remake ,1,1,True
 44948,torn apart by a legacy of abuse ,0,0,True
 7281,jazzy score ,1,1,True
 45656,"stupid , infantile , redundant , sloppy ",0,0,True
@@ -6586,7 +6586,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 6878,ian holm conquers france as an earthy napoleon ,1,1,True
 54655,status ,1,1,True
 6142,"reveals itself slowly , intelligently , ",1,1,True
-28073,you 're not deeply touched by this movie ,0,0,True
+28073,you 're not deeply touched by this movie ,0,1,False
 609,taps into the primal fears of young people trying to cope with the mysterious and brutal nature of adults ,1,1,True
 53345,it may be the most oddly honest hollywood document of all ,1,1,True
 66936,"exists , and does so with an artistry that also smacks of revelation ",1,1,True
@@ -6621,7 +6621,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 56312,boasting some of the most poorly staged and lit action in memory ,0,0,True
 12591,is still worth ,1,1,True
 8304,) ,1,1,True
-21579,the movie knew what to do with him ,1,0,False
+21579,the movie knew what to do with him ,1,1,True
 64398,"thrill you , touch you and make you ",1,1,True
 67215,is a winning comedy that excites the imagination and tickles the funny bone ,1,1,True
 38994,convinced that this mean machine was a decent tv outing that just does n't have big screen magic ,0,0,True
@@ -6662,14 +6662,14 @@ idx,sentence,label,predicted_label,is_correct_prediction
 57781,could have looked into my future and saw how bad this movie was ,0,0,True
 921,embracing than monty ,1,1,True
 54267,upon layer of action man cliché atop wooden dialogue and a shifting tone that falls far short of the peculiarly moral amorality of ( woo 's ) best work ,0,0,True
-33768,much more ordinary ,1,1,True
+33768,much more ordinary ,1,0,False
 46441,`` soon-to-be-forgettable '' section ,0,0,True
 29642,no cliche escapes the perfervid treatment of gang warfare called ces wild . ,0,0,True
 33237,words and ,1,1,True
 28745,a comedic context ,1,1,True
 31215,"strolls through this mess with a smug grin , ",0,1,False
 608,"highbrow self-appointed guardians of culture need not apply , but those who loved cool as ice have at last found a worthy follow-up . ",1,1,True
-60410,to a t. ,1,0,False
+60410,to a t. ,1,1,True
 37993,'s neither as funny nor as charming as it thinks it is ,0,0,True
 19253,for this sensuous and spirited tale of a prim widow who finds an unlikely release in belly-dancing clubs ,1,1,True
 29732,"a poster movie , a mediocre tribute to films like them ",0,0,True
@@ -6687,7 +6687,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 32604,inadvertent ,0,0,True
 27156,is delicately ,1,1,True
 16852,", sets the tone for a summer of good stuff ",1,1,True
-65112,a pressure cooker of horrified awe ,0,0,True
+65112,a pressure cooker of horrified awe ,0,1,False
 13699,"if solondz had two ideas for two movies , could n't really figure out how to flesh either out ",0,0,True
 66106,if the predictability of bland comfort food appeals to you ,0,0,True
 28653,trumpet blast that there may be a new mexican cinema a-bornin ' . ,1,1,True
@@ -6706,7 +6706,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 56890,be fondly remembered in the endlessly challenging maze of moviegoing ,1,1,True
 20709,that any art-house moviegoer is likely to find compelling ,1,1,True
 59180,", hartley created a monster but did n't know how to handle it . ",0,0,True
-399,"if director michael dowse only superficially understands his characters , he does n't hold them in contempt . ",0,0,True
+399,"if director michael dowse only superficially understands his characters , he does n't hold them in contempt . ",0,1,False
 53694,so many red herrings ,0,0,True
 48614,"with cheapo animation ( like saturday morning tv in the '60s ) , a complex sword-and-sorcery plot and characters who all have big round eyes and japanese names . ",0,0,True
 11517,forced to reflect that its visual imagination is breathtaking ,1,1,True
@@ -6742,7 +6742,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 64659,is the way it skirts around any scenes that might have required genuine acting from ms. spears . ,0,0,True
 24673,"another phone call warning you that if the video is n't back at blockbuster before midnight , you 're going to face frightening late fees ",0,0,True
 17973,where something 's happening ,1,1,True
-3287,paul cox needed to show it . ,0,1,False
+3287,paul cox needed to show it . ,0,0,True
 19694,find it diverting ,0,1,False
 23121,will wish there had been more of the `` queen '' and less of the `` damned . '' ,0,0,True
 29149,overblown ,0,0,True
@@ -6776,14 +6776,14 @@ idx,sentence,label,predicted_label,is_correct_prediction
 19661,"i 'm sure mainstream audiences will be baffled , ",0,0,True
 19779,hopelessly ,0,0,True
 56225,feels less like bad cinema than like being stuck in a dark pit having a nightmare about bad cinema ,0,0,True
-14833,"wewannour money back , actually ",0,1,False
+14833,"wewannour money back , actually ",0,0,True
 23231,scores a direct hit . ,1,1,True
 46640,"as pure over-the-top trash , any john waters movie has it beat by a country mile . ",0,0,True
 50486,does n't work ,0,0,True
 28621,provocative piece ,1,1,True
 13411,an insane comic undertaking that ultimately coheres into a sane and breathtakingly creative film ,1,1,True
 29157,is such that the movie does not do them justice ,0,0,True
-55324,"is good , except its timing ",1,1,True
+55324,"is good , except its timing ",1,0,False
 51062,"lazy , miserable and smug . ",0,0,True
 27461,goes for sick and demented humor simply ,0,0,True
 26903,smart and dark - hallelujah for small favors ,1,1,True
@@ -6818,7 +6818,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 32820,"elegant , witty and beneath a prim exterior ",1,1,True
 33686,a properly spooky film about the power of spirits to influence us whether we believe in them or not ,1,1,True
 276,"hugh grant , who has a good line in charm ",1,1,True
-648,"further proof that the epicenter of cool , beautiful , thought-provoking foreign cinema is smack-dab in the middle of dubya 's axis of evil . ",1,0,False
+648,"further proof that the epicenter of cool , beautiful , thought-provoking foreign cinema is smack-dab in the middle of dubya 's axis of evil . ",1,1,True
 33084,'s exactly what these two people need to find each other ,1,1,True
 3310,"the film starts promisingly , but the ending is all too predictable and far too cliched to really work ",0,0,True
 61884,for laughs ,1,1,True
@@ -6844,7 +6844,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 37421,this version does justice both to stevenson and to the sci-fi genre . ,1,1,True
 3531,labute 's careful handling makes the material seem genuine rather than pandering . ,1,1,True
 465,of dishonesty ,0,0,True
-36006,is so rich with period minutiae it 's like dying and going to celluloid heaven ,1,0,False
+36006,is so rich with period minutiae it 's like dying and going to celluloid heaven ,1,1,True
 12759,"an act of spiritual faith -- an eloquent , deeply felt meditation on the nature of compassion ",1,1,True
 62688,humbuggery ... ,0,0,True
 23611,"drag two-thirds through , ",0,0,True
@@ -6872,7 +6872,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 65709,maintains suspense on different levels throughout a film that is both gripping and compelling ,1,1,True
 18066,bon appétit ! ,1,1,True
 47007,is a fascinating little tale ,1,1,True
-1405,"a completely spooky piece of business that gets under your skin and , some plot blips aside , ",1,0,False
+1405,"a completely spooky piece of business that gets under your skin and , some plot blips aside , ",1,1,True
 49030,that is actually funny with the material ,1,1,True
 50809,works - mostly due to its superior cast of characters ,1,1,True
 45759,"in all fairness , i must report that the children of varying ages in my audience never coughed , fidgeted or romped up and down the aisles for bathroom breaks . ",1,1,True
@@ -6900,7 +6900,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 13829,an engaging ,1,1,True
 9286,"with guns , expensive cars , lots of naked women and rocawear clothing ",1,1,True
 10331,"gets around to its real emotional business , striking deep chords of sadness ",1,1,True
-29480,sure to ultimately disappoint the action fans who will be moved to the edge of their seats by the dynamic first act ,0,0,True
+29480,sure to ultimately disappoint the action fans who will be moved to the edge of their seats by the dynamic first act ,0,1,False
 42001,to the point of distraction ,0,0,True
 46552,"... in trying to capture the novel 's deeper intimate resonances , the film has -- ironically - distanced us from the characters . ",0,0,True
 19248,clear and reliable an authority ,1,1,True
@@ -6940,12 +6940,12 @@ idx,sentence,label,predicted_label,is_correct_prediction
 45581,uncommonly sincere ,1,1,True
 49191,a suspenseful spin ,1,1,True
 2738,morgen and nanette burstein ,1,1,True
-35050,lazier ,0,0,True
+35050,lazier ,0,1,False
 49702,does n't disappoint . ,1,1,True
 50473,intolerable ,0,0,True
 20845,", inflammatory film ",0,0,True
 31414,throws in too many conflicts to keep the story compelling ,0,0,True
-18912,carried out ,1,1,True
+18912,carried out ,1,0,False
 7144,the movie is hardly a masterpiece ,0,0,True
 66044,we do n't even like their characters . ,0,0,True
 4693,"it 's just weirdness for the sake of weirdness , and where human nature should be ingratiating , it 's just grating ",0,0,True
@@ -7016,7 +7016,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 32129,if the film is well-crafted and this one is ,1,1,True
 3125,those gimmicks ,0,0,True
 57308,have given it a one-star rating ,0,1,False
-46345,uninvolving storytelling ,0,0,True
+46345,uninvolving storytelling ,0,1,False
 20616,", pointless meditation on losers in a gone-to-seed hotel . ",0,0,True
 44886,often awkwardly directed and suffers from the addition of a wholly unnecessary pre-credit sequence designed to give some of the characters a ` back story ,0,0,True
 51507,"a thoughtful and surprisingly affecting portrait of a screwed-up man who dared to mess with some powerful people , seen through the eyes of the idealistic kid who chooses to champion his ultimately losing cause ",1,1,True
@@ -7087,7 +7087,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 12821,succeed in producing that most frightening of all movies -- a mediocre horror film too bad to be good and too good to be bad ,1,0,False
 11131,pleasant but not ,1,0,False
 49280,one ca n't shake the feeling that crossroads is nothing more than an hour-and-a-half-long commercial for britney 's latest album . ,0,0,True
-56414,"a teenybopper ed wood film , ",1,0,False
+56414,"a teenybopper ed wood film , ",1,1,True
 40019,"with his brawny frame and cool , composed delivery ",1,1,True
 65120,to bother pleasuring its audience ,0,0,True
 19295,punchier ,1,1,True
@@ -7138,7 +7138,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 59251,reporting on the number of tumbleweeds blowing through the empty theaters ,0,0,True
 31118,naipaul fans may be disappointed . ,0,0,True
 23102,i was entranced . ,1,1,True
-56704,something of a stiff -- ,0,1,False
+56704,something of a stiff -- ,0,0,True
 55961,to enjoy the perfectly pitched web of tension that chabrol spins ,1,1,True
 16718,pretty unbelievable ,0,1,False
 3714,"loose , poorly structured film ",0,0,True
@@ -7265,7 +7265,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 66590,with actors you 're most likely to find on the next inevitable incarnation of the love boat ,0,0,True
 38702,"projects onto the screen -- loud , violent and mindless ",0,0,True
 65025,darling ,1,1,True
-34677,as lively an account as seinfeld is deadpan . ,0,0,True
+34677,as lively an account as seinfeld is deadpan . ,0,1,False
 22803,that shows the promise of digital filmmaking ,1,1,True
 240,to spare wildlife ,1,0,False
 10738,"the film is n't nearly as downbeat as it sounds , but strikes a tone that 's alternately melancholic , hopeful and strangely funny . ",1,1,True
@@ -7275,7 +7275,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 58600,a very good film sits in the place where a masterpiece should be . ,1,1,True
 60163,maintains an appealing veneer without becoming too cute about it . ,1,1,True
 22817,"a lot of talent is wasted in this crass , low-wattage endeavor . ",0,0,True
-5577,that defies classification and is as thought-provoking as it ,1,0,False
+5577,that defies classification and is as thought-provoking as it ,1,1,True
 31466,the best sports movie i 've ever seen . ,1,1,True
 25347,to arrest development in a dead-end existence ,0,0,True
 63449,sufficient ,1,1,True
@@ -7323,7 +7323,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 29581,a man in drag is not in and of himself funny ,0,0,True
 27958,` life affirming ' ,1,1,True
 8667,it the most ,1,1,True
-16019,corporate circus ,0,1,False
+16019,corporate circus ,0,0,True
 52067,get this thing over with ,0,0,True
 661,"it 's another video movie photographed like a film , with the bad lighting that 's often written off as indie film naturalism . ",0,0,True
 61069,hollywood horror ,0,0,True
@@ -7335,7 +7335,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 46429,"the obnoxious special effects , the obligatory outbursts of flatulence and the incessant , so-five-minutes-ago pop music on the soundtrack ",0,0,True
 27327,"unfortunately , there is almost nothing in this flat effort that will amuse or entertain them , either . ",0,0,True
 36288,"aimless , ",0,0,True
-41093,metaphor ,1,1,True
+41093,metaphor ,1,0,False
 57933,keep parents away ,0,1,False
 8746,that frenetic spectacle ( on the tv show ) has usually been leavened by a charm that 's conspicuously missing from the girls ' big-screen blowout . ,0,0,True
 34672,"bears a grievous but obscure complaint against fathers , and circles it obsessively , without making contact ",0,0,True
@@ -7345,7 +7345,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 9501,reserved but existential ,1,1,True
 32509,gushing ,1,1,True
 30943,will find it more than capable of rewarding them . ,1,1,True
-26442,so often end up on cinema screens ,1,0,False
+26442,so often end up on cinema screens ,1,1,True
 29230,", ivan is a prince of a fellow ",1,1,True
 58318,an engaging mystery ,1,1,True
 23763,to crush depth ,0,0,True
@@ -7359,7 +7359,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 1363,is god ,1,1,True
 10689,grenade ,0,0,True
 40138,'d take ( its ) earnest errors and hard-won rewards over the bombastic self-glorification of other feel-good fiascos like antwone fisher or the emperor 's club any time . ,1,0,False
-63275,moved to the edge of their seats ,1,1,True
+63275,moved to the edge of their seats ,1,0,False
 20483,filmmakers david weissman and bill weber ,1,1,True
 10585,recreates both the physical setting and emotional tensions of the papin sisters ,1,1,True
 783,the movie does a good job of laying out some of the major issues that we encounter as we journey through life . ,1,1,True
@@ -7380,7 +7380,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 25192,it 's not half-bad ,1,1,True
 54863,brave and sweetly rendered love story . ,1,1,True
 59787,creepy turn ,0,0,True
-22136,"it 's excessively quirky and a little underconfident in its delivery , but otherwise this is the best ` old neighborhood ' project since christopher walken kinda romanced cyndi lauper in the opportunists ",1,0,False
+22136,"it 's excessively quirky and a little underconfident in its delivery , but otherwise this is the best ` old neighborhood ' project since christopher walken kinda romanced cyndi lauper in the opportunists ",1,1,True
 5368,sweetest thing ,1,1,True
 55566,does sustain an enjoyable level of ridiculousness ,1,1,True
 36270,breathtakingly ,1,1,True
@@ -7406,7 +7406,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 34634,repeated ,0,0,True
 51374,is every bit as fascinating ,1,1,True
 11212,"after one gets the feeling that the typical hollywood disregard for historical truth and realism is at work here , it 's a matter of finding entertainment in the experiences of zishe and the fiery presence of hanussen . ",1,1,True
-64908,del ,1,0,False
+64908,del ,1,1,True
 5743,gives his best screen ,1,1,True
 51073,lost in the translation ... another routine hollywood frightfest in which the slack execution italicizes the absurdity of the premise ,0,0,True
 3725,dark to be decipherable ,0,0,True
@@ -7417,7 +7417,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 48402,"suffers a severe case of oversimplification , superficiality and silliness . ",0,0,True
 31195,one moment ,1,1,True
 66262,it is more likely to induce sleep than fright . ,0,0,True
-39195,the only fun part of the movie ,0,0,True
+39195,the only fun part of the movie ,0,1,False
 51877,interesting slice ,1,1,True
 34029,can depress you about life itself ,0,0,True
 25072,"comes from its soul 's - eye view of how well-meaning patronizing masked a social injustice , at least as represented by this case ",1,1,True
@@ -7563,7 +7563,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 6707,"a more credible script , though ",1,1,True
 28995,a cruel story ,0,0,True
 4712,serious movie-goers embarking upon this journey will find that the road to perdition leads to a satisfying destination . ,1,1,True
-9155,israeli/palestinian conflict as ,1,0,False
+9155,israeli/palestinian conflict as ,1,1,True
 16697,a summer ,1,1,True
 16235,understands the workings of its spirit ,1,1,True
 21148,compassionately ,1,1,True
@@ -7582,7 +7582,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 28708,action confined to slo-mo gun firing and random glass-shattering ,0,0,True
 12222,trash cinema ,0,0,True
 23861,and unabashed sweetness ,1,1,True
-51338,", notorious c.h.o. hits all the verbal marks it should . ",1,1,True
+51338,", notorious c.h.o. hits all the verbal marks it should . ",1,0,False
 526,it 's a bit disappointing that it only manages to be decent instead of dead brilliant . ,0,0,True
 66391,layer of action man cliché atop wooden dialogue ,0,0,True
 34342,makes an unusual but pleasantly haunting debut behind the camera ,1,1,True
@@ -7593,7 +7593,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 52191,all the comic possibilities of its situation ,1,1,True
 5069,"is one big , dumb action movie . ",0,0,True
 60427,cardboard characters and performers ,0,0,True
-35673,on it 's a wonderful life marathons and bored ,0,1,False
+35673,on it 's a wonderful life marathons and bored ,0,0,True
 47742,very distinctive ,1,1,True
 21215,overstays its natural running time ,0,0,True
 39321,"'s hard to imagine any recent film , independent or otherwise , that makes as much of a mess as this one ",0,0,True
@@ -7623,7 +7623,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 62589,"a comedy that is warm , inviting , and surprising . ",1,1,True
 48313,the cartoonish clichés and sneering humor of the genre as it provides a fresh view of an old type ,1,1,True
 58038,"looks like an episode of the tv show blind date , only less technically proficient and without the pop-up comments ",0,0,True
-35599,opportunists ,1,0,False
+35599,opportunists ,1,1,True
 64152,a little too much resonance with real world events ,0,0,True
 563,it 's too loud to shout insults at the screen ,0,0,True
 33028,"need n't be steeped in '50s sociology , pop culture or movie lore to appreciate the emotional depth of haynes ' work . ",1,1,True
@@ -7678,7 +7678,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 43353,cliche-ridden film ,0,0,True
 3610,a thriller with an edge ,1,1,True
 60099,oddly fascinating ,1,1,True
-17587,gushing -- ,1,0,False
+17587,gushing -- ,1,1,True
 42778,true-to-life characters ,1,1,True
 61308,to speak about other than the fact that it is relatively short ,0,0,True
 19982,over his head ,0,0,True
@@ -7688,7 +7688,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 14389,"y tu mamá también is hilariously , gloriously alive , and quite often hotter than georgia asphalt . ",1,1,True
 13419,peevish and gimmicky ,0,0,True
 13032,curiosity factors ,1,1,True
-64549,overrides ,0,0,True
+64549,overrides ,0,1,False
 25776,", your senses are as mushy as peas ",0,0,True
 43531,makes it look like a masterpiece ,1,1,True
 44721,this 20th anniversary edition of the film ,1,1,True
@@ -7697,7 +7697,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 24786,a documentary that works ,1,1,True
 27340,positive ( if tragic ) ,1,1,True
 16565,"with terrific computer graphics , inventive action sequences and a droll sense of humor ",1,1,True
-52495,"while this film has an ` a ' list cast and some strong supporting players , the tale -- like its central figure , vivi -- is just a little bit hard to love . ",0,1,False
+52495,"while this film has an ` a ' list cast and some strong supporting players , the tale -- like its central figure , vivi -- is just a little bit hard to love . ",0,0,True
 14920,what a film can be ,1,1,True
 17291,also captures moments of spontaneous creativity and authentic co-operative interaction ,1,1,True
 9490,a triumph of pure craft and passionate heart ,1,1,True
@@ -7723,7 +7723,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 17864,so heartwarmingly ,1,1,True
 49877,hugely accomplished ,1,1,True
 51010,"bounds along with the rat-a-tat energy of `` his girl friday , '' maintaining a light touch while tackling serious themes ",1,1,True
-39018,search of something different ,1,0,False
+39018,search of something different ,1,1,True
 14383,bliss ,1,1,True
 4891,"a sensitive , modest comic tragedy that works as both character study and symbolic examination ",1,1,True
 6329,a coma ,0,0,True
@@ -7743,7 +7743,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 41012,the sense of fierce competition ,1,1,True
 2074,so many distracting special effects and visual party tricks ,0,0,True
 354,"the film is quiet , threatening and unforgettable . ",1,0,False
-47960,are more involving than this mess ,0,0,True
+47960,are more involving than this mess ,0,1,False
 8600,"a retread story , bad writing , and ",0,0,True
 52672,evokes the style and flash of the double-cross that made mamet 's `` house of games '' and last fall 's `` heist '' so much fun . ,1,1,True
 42051,the station looking for a return ticket to realism ,0,0,True
@@ -7964,7 +7964,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 47881,a funny yet dark and seedy clash of cultures and generations ,1,1,True
 44606,profoundly devastating events ,0,1,False
 6741,road ,0,1,False
-55628,find yourself rooting for gai 's character to avoid the fate that has befallen every other carmen before her ,1,0,False
+55628,find yourself rooting for gai 's character to avoid the fate that has befallen every other carmen before her ,1,1,True
 1257,a powerful sequel and one of the best films of the year . ,1,1,True
 7567,an in-depth portrait ,1,1,True
 8813,is long on narrative and ( too ) short on action . ,0,0,True
@@ -7982,7 +7982,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 36040,"into a rustic , realistic , and altogether creepy tale of hidden invasion ",1,1,True
 17958,pissed off ,0,0,True
 60520,is extremely funny ,1,1,True
-30351,a delightfully dour ,1,0,False
+30351,a delightfully dour ,1,1,True
 37340,"though overall an overwhelmingly positive portrayal , the film does n't ignore the more problematic aspects of brown 's life . ",1,1,True
 50692,discomfort and embarrassment ,0,0,True
 15407,this is the best ` old neighborhood ' project since christopher walken kinda romanced cyndi lauper in the opportunists ,1,1,True
@@ -7990,7 +7990,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 13463,"a movie that will thrill you , touch you and make you ",1,1,True
 67122,still could have been room for the war scenes ,0,0,True
 28345,"is left with the inescapable conclusion that hitchens ' obsession with kissinger is , at bottom , a sophisticated flower child 's desire to purge the world of the tooth and claw of human power ",1,0,False
-19659,untalented artistes who enjoy moaning about their cruel fate ,0,0,True
+19659,untalented artistes who enjoy moaning about their cruel fate ,0,1,False
 35263,sven wollter as the stricken composer and viveka seldahl as his desperate violinist wife ,1,0,False
 48389,you leave feeling like you 've endured a long workout without your pulse ever racing . ,0,0,True
 41362,fast-paced contemporary society ,1,1,True
@@ -8058,7 +8058,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 27667,of his passe ' chopsocky glory ,0,1,False
 13695,the intrigue of academic skullduggery and politics ,1,1,True
 29086,a failure ,0,0,True
-50772,jaw-droppingly ,1,1,True
+50772,jaw-droppingly ,1,0,False
 62236,a mediocre collection of cookie-cutter action scenes ,0,0,True
 23716,dullingly repetitive ,0,0,True
 9486,"spinning a web of dazzling entertainment may be overstating it , but `` spider-man '' certainly delivers the goods ",1,1,True
@@ -8093,7 +8093,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 26587,grab us ,1,1,True
 19390,living harmoniously ,1,1,True
 52074,irritating display ,0,0,True
-56917,echoes ,1,0,False
+56917,echoes ,1,1,True
 3963,the feel of poetic tragedy ,0,1,False
 19415,"the reason to go see `` blue crush '' is the phenomenal , water-born cinematography by david hennings ",1,1,True
 58311,narcissism ,0,0,True
@@ -8140,7 +8140,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 56835,like a rejected x-files episode than a credible account of a puzzling real-life happening ,0,0,True
 3374,the film seem like something to endure instead of enjoy ,0,0,True
 34771,uses the last act to reel in the audience since its poignancy hooks us completely ,1,1,True
-56275,"is n't a disaster , exactly , but a very handsomely produced let-down . ",0,0,True
+56275,"is n't a disaster , exactly , but a very handsomely produced let-down . ",0,1,False
 7675,is why anthony hopkins is in it . ,0,1,False
 24469,an impressive roster ,1,1,True
 20434,"as in aimless , arduous , and arbitrary ",0,0,True
@@ -8155,7 +8155,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 2139,"even when it drags , we are forced to reflect that its visual imagination is breathtaking ",1,1,True
 27443,"no french people were harmed during the making of this movie , but they were insulted and the audience was put through torture for an hour and a half . ",0,0,True
 1839,"many went to see the attraction for the sole reason that it was hot outside and there was air conditioning inside , and ",0,1,False
-31161,sitcomishly ,0,0,True
+31161,sitcomishly ,0,1,False
 49005,padded ,0,0,True
 43355,that the bulk of the movie centers on the wrong character ,0,0,True
 34474,"you would n't want to live waydowntown , but it is a hilarious place to visit ",1,1,True
@@ -8331,7 +8331,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 42699,the better film 's ,1,1,True
 34705,"attempts , in vain , to prove that movie-star intensity can overcome bad hair design ",0,0,True
 47497,its extraordinary intelligence and originality ,1,1,True
-24638,"anyone who suffers through this film deserves , at the very least , a big box of consolation candy . ",0,0,True
+24638,"anyone who suffers through this film deserves , at the very least , a big box of consolation candy . ",0,1,False
 11815,"to and wai ka fai are ) sure to find an enthusiastic audience among american action-adventure buffs , but the film 's interests ",0,1,False
 56204,pleasant tale ,1,1,True
 22903,we 've liked klein 's other work but rollerball left us cold . ,0,0,True
@@ -8362,7 +8362,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 56954,daring and beautifully made . ,1,1,True
 13146,"adults , other than the parents ... will be hard pressed to succumb to the call of the wild . ",0,0,True
 11394,"it 's never laugh-out-loud funny , but it is frequently amusing ",1,1,True
-33967,"no excuse for following up a delightful , well-crafted family film with a computer-generated cold fish ",0,0,True
+33967,"no excuse for following up a delightful , well-crafted family film with a computer-generated cold fish ",0,1,False
 25845,"releasing a film with the word ` dog ' in its title in january lends itself to easy jokes and insults , and ",0,0,True
 26694,than most of jaglom 's self-conscious and gratingly irritating films ,0,0,True
 53870,who uses the damage of war -- far more often than the warfare itself -- to create the kind of art shots that fill gallery shows ,1,1,True
@@ -8413,7 +8413,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 49105,a straight-ahead thriller that never rises above superficiality . ,0,1,False
 47406,a thoughtful movie ,1,1,True
 51369,"the narrator and the other characters try to convince us that acting transfigures esther , but she 's never seen speaking on stage ",0,0,True
-494,"it showcases carvey 's talent for voices , but not nearly enough and not without taxing every drop of one 's patience to get to the good stuff . ",0,1,False
+494,"it showcases carvey 's talent for voices , but not nearly enough and not without taxing every drop of one 's patience to get to the good stuff . ",0,0,True
 56659,is that the movie has no idea of it is serious or not . ,0,0,True
 61734,cliche-ridden ,0,0,True
 44565,fantastic ,1,1,True
@@ -8488,7 +8488,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 8060,some savvy producer saw the potential success inherent in the mixture of bullock bubble and hugh goo ,1,1,True
 53932,"a movie just for friday fans , critics be damned . ",1,0,False
 44057,"dry of humor , verve and fun ",0,1,False
-56784,care for its decrepit freaks beyond the promise of a reprieve from their incessant whining ,0,1,False
+56784,care for its decrepit freaks beyond the promise of a reprieve from their incessant whining ,0,0,True
 54185,than most third-rate horror sequels ,0,0,True
 50131,makes its message resonate ,1,1,True
 23239,"fill the hot chick , the latest gimmick from this unimaginative comedian ",0,0,True
@@ -8505,7 +8505,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 4404,while remaining one of the most savagely hilarious social critics this side of jonathan swift ,1,1,True
 205,falls neatly into the category of good stupid fun . ,1,0,False
 29215,the movie is silly beyond comprehension ,0,0,True
-22546,a cut above the rest ,1,1,True
+22546,a cut above the rest ,1,0,False
 807,be so stupid ,0,0,True
 52178,"disjointed , flaws that have to be laid squarely on taylor 's doorstep ",0,0,True
 28836,"lies considerable skill and determination , backed by sheer nerve ",1,1,True
@@ -8541,7 +8541,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 6185,was the best the contest received ,1,1,True
 27707,"penetrating , ",1,1,True
 1201,shoddy male hip hop fantasy ,0,0,True
-17982,"even before it builds up to its insanely staged ballroom scene , in which 3000 actors appear in full regalia , it 's waltzed itself into the art film pantheon . ",1,1,True
+17982,"even before it builds up to its insanely staged ballroom scene , in which 3000 actors appear in full regalia , it 's waltzed itself into the art film pantheon . ",1,0,False
 5471,it 's not very good either . ,0,0,True
 18953,riveting documentary . ,1,1,True
 31980,the rotting underbelly of middle america ,0,0,True
@@ -8568,7 +8568,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 12254,is disposable ,0,0,True
 3153,great scares and ,1,1,True
 43295,spent the duration of the film 's shooting schedule waiting to scream : `` got aids yet ,0,0,True
-293,ultra-cheesy dialogue ,0,0,True
+293,ultra-cheesy dialogue ,0,1,False
 3252,"is to catch the pitch of his poetics , savor the pleasure of his sounds and images , and ponder the historical , philosophical , and ethical issues that intersect with them . ",1,1,True
 38864,predictable plotting and ,0,0,True
 19396,engaged ,1,1,True
@@ -8763,7 +8763,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 55697,of all hollywood fantasies ,1,1,True
 19344,"a first-class road movie that proves you can run away from home , but your ego and all your problems go with you . ",1,1,True
 59663,of women torn apart by a legacy of abuse ,0,0,True
-8344,"to sort the bad guys from the good , which is its essential problem ",0,0,True
+8344,"to sort the bad guys from the good , which is its essential problem ",0,1,False
 37919,spy-savvy siblings ,1,1,True
 5376,quite vapid ,0,0,True
 20276,has it beat by a country mile ,0,1,False
@@ -8794,7 +8794,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 53895,intellectual masterpieces ,1,1,True
 8528,"like sitting in a downtown café , overhearing a bunch of typical late-twenty-somethings natter on about nothing , and desperately wishing you could change tables ",0,0,True
 33713,"their lofty perch , that finally makes sex with strangers , which opens today in the new york metropolitan area , so distasteful ",0,0,True
-31868,"makes sense , with its unbelievable naïveté and arbitrary flashbacks ",0,0,True
+31868,"makes sense , with its unbelievable naïveté and arbitrary flashbacks ",0,1,False
 23205,character to avoid the fate that has befallen every other carmen before her ,1,1,True
 32753,'' is never lethargic ,1,1,True
 15072,"too much meandering , norton has to recite bland police procedural details , fiennes wanders around in an attempt to seem weird and distanced , hopkins looks like a drag queen ",0,0,True
@@ -8817,7 +8817,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 60094,such fury ,1,1,True
 56244,unrelated ,0,0,True
 26552,have absolutely no idea who the main characters are until the film is well under way -- and yet it 's hard to stop watching ,1,0,False
-40808,in the title pokémon 4ever is terrifying ,0,0,True
+40808,in the title pokémon 4ever is terrifying ,0,1,False
 62547,'s never a dull moment in the giant spider invasion comic chiller ,1,1,True
 41889,mediterranean sparkles ,1,1,True
 47610,"derivative elements into something that is often quite rich and exciting , and ",1,1,True
@@ -8897,7 +8897,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 40210,"got some good , organic character work , lots of obvious political insights and little room for engaging , imaginative filmmaking in its nearly 2 1/2 - hour , dissipated length . ",1,0,False
 967,"it all unfolds predictably , and the adventures that happen along the way seem repetitive and designed to fill time , providing no real sense of suspense . ",0,0,True
 3198,courageous scottish lady ,1,1,True
-39170,robin williams has thankfully ditched the saccharine sentimentality of bicentennial man in favor of an altogether darker side . ,1,1,True
+39170,robin williams has thankfully ditched the saccharine sentimentality of bicentennial man in favor of an altogether darker side . ,1,0,False
 1721,looking and stylish ,1,1,True
 11794,has some special qualities and the soulful gravity of crudup 's anchoring performance . ,1,1,True
 3397,"how many more times will indie filmmakers subject us to boring , self-important stories of how horrible we are to ourselves and each other ? ",0,0,True
@@ -8963,7 +8963,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 5436,should please fans of chris fuhrman 's posthumously published cult novel ,1,1,True
 35213,generic scripts that seek to remake sleepless in seattle again and again ,0,0,True
 58706,a bit too eager to please ,0,0,True
-3041,rejigger fatal attraction into a high school setting ,0,1,False
+3041,rejigger fatal attraction into a high school setting ,0,0,True
 25188,of our respect ,1,1,True
 39509,arteta paints a picture of lives lived in a state of quiet desperation . ,1,1,True
 5860,", city by the sea swings from one approach to the other , but in the end , it stays in formula -- which is a waste of de niro , mcdormand and the other good actors in the cast . ",0,0,True
@@ -8982,7 +8982,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 6777,flowery ,1,1,True
 1742,dodge this one ,0,0,True
 21876,the speculative effort is hampered by taylor 's cartoonish performance and the film 's ill-considered notion that hitler 's destiny was shaped by the most random of chances ,0,0,True
-21859,very good ( but not great ) ,1,1,True
+21859,very good ( but not great ) ,1,0,False
 756,moonlight mile should strike a nerve in many . ,1,1,True
 66931,", everett remains a perfect wildean actor , and a relaxed firth displays impeccable comic skill . ",1,1,True
 62705,"witty , wistful new film ",1,1,True
@@ -9002,7 +9002,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 15531,as often imaginative ,1,1,True
 38464,made the full monty a smashing success ... but ,1,1,True
 63090,"sensual , ",1,1,True
-30145,than a stylish exercise in revisionism whose point ,0,1,False
+30145,than a stylish exercise in revisionism whose point ,0,0,True
 35926,contemptuous of the single female population ,0,0,True
 4267,interesting and ,1,1,True
 28063,the result is more puzzling than unsettling ,0,0,True
@@ -9107,7 +9107,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 20226,a slice of american pie hijinks ,1,1,True
 7842,real narrative logic ,1,1,True
 59015,too much like an infomercial for ram dass 's latest book aimed at the boomer ,0,0,True
-37609,dogged ,0,1,False
+37609,dogged ,0,0,True
 14466,"the hot chick , the latest gimmick from this unimaginative comedian ",0,0,True
 46615,that same option to slap her creators because they 're clueless and inept ,0,0,True
 43327,'ll wait in vain for a movie to happen . ,0,0,True
@@ -9131,7 +9131,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 57854,in treading the line between sappy and sanguine ,0,1,False
 13764,while remaining true to his principles ,1,1,True
 29796,"samira makhmalbaf as a very distinctive sensibility , working to develop her own film language with conspicuous success ",1,1,True
-49651,is plenty of room for editing ,0,0,True
+49651,is plenty of room for editing ,0,1,False
 55261,developed characters so much ,1,1,True
 12146,the silly and crude storyline ,0,0,True
 15381,its director 's most substantial feature for some time . ,1,1,True
@@ -9161,8 +9161,8 @@ idx,sentence,label,predicted_label,is_correct_prediction
 26005,"a smart , nuanced look at de sade ",1,1,True
 44090,is like scorsese 's mean streets redone by someone who ignored it in favor of old ` juvenile delinquent ' paperbacks with titles like leather warriors and switchblade sexpot . ,0,0,True
 49652,thriller with enough unexpected twists ,1,1,True
-6297,literally ,1,1,True
-8734,abbass 's understated ,1,0,False
+6297,literally ,1,0,False
+8734,abbass 's understated ,1,1,True
 55496,aspired ,1,1,True
 65919,of persistence that is sure to win viewers ' hearts ,1,1,True
 25728,"though it 's equally solipsistic in tone , the movie has enough vitality to justify the notion of creating a screen adaptation of evans ' saga of hollywood excess . ",1,1,True
@@ -9249,13 +9249,13 @@ idx,sentence,label,predicted_label,is_correct_prediction
 34134,like an overcooked soufflé ,0,0,True
 35819,see a movie that takes such a speedy swan dive from `` promising '' to `` interesting '' to `` familiar '' ,0,1,False
 54026,"there 's an admirable rigor to jimmy 's relentless anger , and to the script 's refusal of a happy ending , ",0,1,False
-49715,"a jarring , new-agey tone ",1,1,True
+49715,"a jarring , new-agey tone ",1,0,False
 34659,agreeably ,1,1,True
 11941,"sordid of human behavior on the screen , ",0,0,True
 8704,the best little `` horror '' movie i 've seen in years ,1,1,True
 49369,its own ,1,1,True
 49340,the metaphors are provocative ,1,1,True
-8037,a family-oriented non-disney film ,1,0,False
+8037,a family-oriented non-disney film ,1,1,True
 32950,a caricature -- not even with that radioactive hair ,1,0,False
 23048,a disney pic ,1,1,True
 60802,", ugly and destructive little **** ",0,0,True
@@ -9296,7 +9296,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 21729,the lack of naturalness makes everything seem self-consciously poetic and forced ... it 's a pity that ( nelson 's ) achievement does n't match his ambition . ,0,0,True
 110,"it 's too harsh to work as a piece of storytelling , ",0,0,True
 47890,", heartwarming yarn ",1,1,True
-58097,"above easy , cynical potshots at morally bankrupt characters ",0,1,False
+58097,"above easy , cynical potshots at morally bankrupt characters ",0,0,True
 46674,"smart , sassy interpretation of the oscar wilde play ",1,1,True
 28586,go see this delightful comedy ,1,1,True
 41715,run-of-the-mill singles blender ,0,0,True
@@ -9424,7 +9424,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 53272,"a majestic achievement , an epic of astonishing grandeur and surprising emotional depth ",1,1,True
 56874,"the full ticket price to see `` simone , '' and consider a dvd rental instead ",0,0,True
 2505,impressive talent ,1,1,True
-49978,"conventional , ",0,1,False
+49978,"conventional , ",0,0,True
 12432,"it 's something of the ultimate scorsese film , with all the stomach-turning violence , colorful new york gang lore and other hallmarks of his personal cinema painted on their largest-ever historical canvas . ",1,1,True
 66257,that has something to say ,1,1,True
 51991,follow the same blueprint from hundreds of other films ,0,0,True
@@ -9481,12 +9481,12 @@ idx,sentence,label,predicted_label,is_correct_prediction
 22792,visual poetry ,1,1,True
 59640,so distant you might as well be watching it through a telescope ,0,0,True
 31420,brought me uncomfortably close to losing my lunch ,0,0,True
-57333,"hoary dialogue , ",0,1,False
+57333,"hoary dialogue , ",0,0,True
 32226,"winning , heartwarming yarn ",1,1,True
 17557,interesting as a character study is the fact that the story is told from paul 's perspective ,1,1,True
 30292,more sophisticated and ,1,1,True
 60235,a man in pain ,0,0,True
-28581,it is entertaining on an inferior level . ,0,1,False
+28581,it is entertaining on an inferior level . ,0,0,True
 36553,holocaust literature ,0,1,False
 44499,excellent performances from jacqueline bisset and martha plimpton ,1,1,True
 25744,scuzzy underbelly ,0,0,True
@@ -9501,7 +9501,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 56838,is what we call the ` wow ' factor . ,1,1,True
 52741,to the script 's refusal of a happy ending ,0,0,True
 20265,"very compelling , sensitive ",1,1,True
-55174,unsalvageability ,0,0,True
+55174,unsalvageability ,0,1,False
 51397,one of the most incoherent features in recent memory . ,0,0,True
 58361,smashing success ,1,1,True
 50026,realize your mind is being blown ,1,0,False
@@ -9514,7 +9514,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 1641,welcome with audiences ,1,1,True
 40552,idiotic ,0,0,True
 3608,"formulaic , its plot and pacing typical hollywood war-movie stuff ",0,0,True
-36979,by storm ,1,0,False
+36979,by storm ,1,1,True
 61557,( tries ) to parody ,0,0,True
 54463,"for their acting chops , but for their looks ",0,1,False
 38574,"at female friendship , spiked with raw urban humor ",1,1,True
@@ -9775,7 +9775,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 39205,"imagine kevin smith , the blasphemous bad boy of suburban jersey , if he were stripped of most of his budget and all of his sense of humor . ",0,0,True
 3214,too much syrup ,0,0,True
 30260,forget about it ,0,0,True
-23071,the edge of your seat ,1,0,False
+23071,the edge of your seat ,1,1,True
 24003,the way to striking a blow for artistic integrity ,1,1,True
 7628,lies in the ease with which it integrates thoughtfulness and pasta-fagioli comedy ,1,1,True
 48839,is his best film yet ,1,1,True
@@ -9787,7 +9787,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 65029,touching and tender ,1,1,True
 18889,leaden ,0,0,True
 39024,working from a surprisingly sensitive script co-written by gianni romoli ... ,1,1,True
-52964,"our reality tv obsession , and even ",0,0,True
+52964,"our reality tv obsession , and even ",0,1,False
 5759,"a kind , unapologetic , sweetheart ",1,1,True
 66726,is that it 's actually watchable ,1,1,True
 60938,is tuned in to its community . ,1,1,True
@@ -9813,7 +9813,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 60633,the characters are so generic and ,0,0,True
 44362,"induces a kind of abstract guilt , ",0,0,True
 10722,excels as the enigmatic mika and anna mouglalis is a stunning new young talent in one of chabrol 's most intense psychological mysteries ,1,1,True
-7626,men in black ii achieves ultimate insignificance -- ,0,1,False
+7626,men in black ii achieves ultimate insignificance -- ,0,0,True
 51382,boring man ,0,0,True
 9312,tickled ,1,1,True
 8065,", it suffers from the awkwardness that results from adhering to the messiness of true stories . ",0,0,True
@@ -9978,7 +9978,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 61314,heroes the way julia roberts hands out awards -- with phony humility barely camouflaging grotesque narcissism ,0,0,True
 24901,entertainment ,1,1,True
 919,aims for poetry and ends up sounding like satire ,0,0,True
-52391,"the chateau belongs to rudd , whose portrait of a therapy-dependent flakeball spouting french malapropisms ... ",0,0,True
+52391,"the chateau belongs to rudd , whose portrait of a therapy-dependent flakeball spouting french malapropisms ... ",0,1,False
 7998,", self-important stories ",0,1,False
 6514,"have potential as a cult film , ",1,1,True
 55234,it the darling of many a kids-and-family-oriented cable channel ,1,1,True
@@ -10023,7 +10023,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 16523,"your interest , your imagination , your empathy ",1,1,True
 48254,20th anniversary edition ,1,1,True
 1290,"violent , vulgar and forgettably entertaining . ",0,0,True
-21742,nails sy 's queasy infatuation and overall strangeness ,0,0,True
+21742,nails sy 's queasy infatuation and overall strangeness ,0,1,False
 41543,its lack of poetic frissons ,0,0,True
 59726,classic theater piece ,1,1,True
 3703,'s nothing wrong with that ,1,0,False
@@ -10041,7 +10041,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 16524,is a former film editor ,1,1,True
 20937,lying if i said my ribcage did n't ache by the end of kung pow ,1,0,False
 27807,"manipulative claptrap , a period-piece movie-of-the-week , plain old blarney ... ",0,0,True
-19723,take on loss and loneliness ,0,1,False
+19723,take on loss and loneliness ,0,0,True
 62272,vivid personality ,1,1,True
 46042,"gives ample opportunity for large-scale action and suspense , which director shekhar kapur supplies with tremendous skill . ",1,1,True
 13915,incredibly flexible ,1,1,True
@@ -10066,7 +10066,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 36313,should be thrown back in the river ,0,0,True
 44495,entertain all ages ,1,1,True
 33,"if the movie succeeds in instilling a wary sense of ` there but for the grace of god , ' it is far too self-conscious to draw you deeply into its world . ",0,0,True
-59147,strenuous ,0,1,False
+59147,strenuous ,0,0,True
 46754,the genuinely funny jokes ,1,1,True
 22061,been better than the fiction ,1,1,True
 6057,the triumph ,1,1,True
@@ -10160,7 +10160,7 @@ idx,sentence,label,predicted_label,is_correct_prediction
 51780,make an excellent companion piece ,1,1,True
 30200,to behold in its sparkling beauty ,1,1,True
 27376,a dreadful day ,0,0,True
-15738,", you wo n't feel like it 's wasted yours ",1,1,True
+15738,", you wo n't feel like it 's wasted yours ",1,0,False
 54544,", relaxed in its perfect quiet pace and proud in its message . ",1,1,True
 50598,gorgeous to look at but insufferably tedious and turgid ... a curiously constricted epic . ,0,0,True
 24947,its first-time feature director ,1,1,True
