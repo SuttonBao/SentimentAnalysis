@@ -43,10 +43,10 @@ def get_display_name(name: str) -> str:
     return DISPLAY_NAME_MAP.get(name, name)
 
 HR_REPOs = [
-    # "TonnyWu/bert_base_sst2",
+    "TonnyWu/bert_base_sst2",
     "TonnyWu/bert_sst2_best",
     "TonnyWu/bert_lora_sst2_best",
-    # "TonnyWu/roberta_base_sst2",
+    "TonnyWu/roberta_base_sst2",
     "TonnyWu/roberta_sst2_best",
     "TonnyWu/roberta_lora_sst2_best",
     "TonnyWu/bert_dairai_pretrained_best",
