@@ -43,10 +43,10 @@ def get_display_name(name: str) -> str:
     return DISPLAY_NAME_MAP.get(name, name)
 
 HR_REPOs = [
-    # "TonnyWu/bert_base_sst2",
+    "TonnyWu/bert_base_sst2",
     "TonnyWu/bert_sst2_best",
     "TonnyWu/bert_lora_sst2_best",
-    # "TonnyWu/roberta_base_sst2",
+    "TonnyWu/roberta_base_sst2",
     "TonnyWu/roberta_sst2_best",
     "TonnyWu/roberta_lora_sst2_best",
     "TonnyWu/bert_dairai_pretrained_best",
@@ -306,26 +306,30 @@ def predict_file(input_path: str) -> Path:
 
 
 if __name__ == "__main__":
-    if len(sys.argv) < 2:
-        print("Usage: python predict.py <sentence_or_file_path>")
+    if len(sys.argv) < 3:
+        print("Usage: python predict.py --text <sentence> | python predict.py --file <input_file>")
         sys.exit(1)
 
-    user_input = sys.argv[1]
+    mode = sys.argv[1]
+    user_input = sys.argv[2]
 
     try:
-        input_path = Path(user_input)
+        if mode == "--file":
+            input_path = Path(user_input)
+            if input_path.exists() and input_path.is_file():
+                output_file = predict_file(str(input_path))
+                print(f"\nPredictions written to: {output_file}")
+            else:
+                print(f"File not found: {user_input}")
+                sys.exit(1)
 
-        if input_path.exists() and input_path.is_file():
-            output_file = predict_file(str(input_path))
-            print(f"\nPredictions written to: {output_file}")
-        else:
+        elif mode == "--text":
             # preload all models first
             for model_name in baseline_model_names:
                 load_baseline_model(model_name)
 
             for model_name in lexicon_model_names:
                 load_lexicon_model(model_name)
-
 
             for repo_id in HR_REPOs:
                 load_model(repo_id)
@@ -361,6 +365,11 @@ if __name__ == "__main__":
                 label = predict_label(user_input, model_name)
                 display_name = get_display_name(model_name)
                 print(f"{display_name:<{DISPLAY_NAME_WIDTH}}: {label}")
+
+        else:
+            print("Usage: python predict.py --text <sentence> | python predict.py --file <input_file>")
+            sys.exit(1)
+
     except Exception as e:
         print("Failed to run prediction.")
         print(type(e).__name__, e)
