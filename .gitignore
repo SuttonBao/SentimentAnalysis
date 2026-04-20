@@ -29,3 +29,11 @@ Models/bert_base_sst2
 Models/bert_lora_sst2_checkpoints/
 Models/roberta_base_sst2
 Models/roberta_lora_sst2_checkpoints/
+qe.*
+predict_sst2.py
+Results/dairai_qe_merged.csv
+Results/A_weak_wrong_strong_right.csv
+Results/B_all_models_wrong.csv
+Results/C_diverse_wrong_predictions.csv
+Results/D_top_confusion_rows.csv
+Results/D_top_confusion_summary.csv
