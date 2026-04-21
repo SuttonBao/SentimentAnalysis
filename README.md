@@ -1,5 +1,14 @@
 # COMP6713 NLP Project
 
+## Authors
+
+- z5512130 Sutton Zheng
+- z5517433 Tonny Wu
+- z5620437 Chi-Hsien Lin
+- z5637209 Duong Gia Tuan Au
+
+---
+
 ## Project Overview
 
 This project compares multiple NLP approaches on two text classification tasks:
@@ -107,10 +116,11 @@ comp6713/
 │   └── NRC.py               # NRC lexicon-based emotion classifier
 │
 ├── Models/
-│   ├── bert_model.py        # BERT / BERT+LoRA / Dair-AI BERT models
-│   └── roberta_model.py     # RoBERTa / RoBERTa+LoRA / Dair-AI RoBERTa models
+│   ├── bert_model.py        # SST-2 BERT / SST-2 BERT+LoRA / Dair-AI BERT models
+│   └── roberta_model.py     # SST-2 RoBERTa / SST-2 RoBERTa+LoRA / Dair-AI RoBERTa models
 │
-├── Results/
+├── Results/                 # Save the metrics and predictions csv files
+│
 ├── dataset.py               # Dataset download, split, and preprocessing
 ├── main.py                  # Main experiment runner
 ├── predict.py               # CLI prediction script for all saved models
@@ -176,13 +186,7 @@ Provides a command-line interface for running predictions using:
 Install the required packages before running the project.
 
 ```bash
-pip install datasets pandas scikit-learn torch transformers peft vaderSentiment nrclex huggingface_hub
-```
-
-Depending on your environment, you may also need:
-
-```bash
-pip install accelerate
+pip install -r requirements.txt
 ```
 
 ---
@@ -205,24 +209,6 @@ Inside `main.py`, you can choose which experiments to run by commenting/uncommen
 
 ---
 
-## Running Predictions
-
-### Predict a single sentence
-
-```bash
-python predict.py --text "I really enjoyed this movie."
-```
-
-### Predict from a file
-
-```bash
-python predict.py --file input.txt
-```
-
-This will generate predictions from all supported models and write the output to a file.
-
----
-
 ## Saved Models
 
 Trained models are saved in the `Models/` directory.
@@ -231,10 +217,6 @@ This includes:
 - baseline pickle files
 - transformer model directories
 - LoRA adapter directories
-
-The prediction script automatically loads saved models from:
-- `./Models`
-- or downloads them from Hugging Face if needed
 
 ---
 
@@ -258,16 +240,26 @@ Metrics and predictions are generated using helper functions in `shared_function
 
 ---
 
-## Authors
+## Running Command line testing
 
-Add your team member names and zIDs here.
+Models are required. The prediction script `predict.py` automatically loads saved models from:
+- `./Models`
+- or downloads them from Hugging Face if any model missing in `./Models`
+Or you can manually download them from [here](https://huggingface.co/TonnyWu).
 
-Example:
+### Predict a single sentence
 
-- Name 1
-- Name 2
-- Name 3
-- Name 4
+```bash
+python predict.py --text "I really enjoyed this movie."
+```
+
+### Predict from a file
+
+```bash
+python predict.py --file input.txt
+```
+
+This will generate predictions from all supported models and write the output to a file.
 
 ---
 
