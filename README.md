@@ -1,7 +1,14 @@
 # COMP6713 NLP Project
 
-## Authors
+## Information
 
+#### Team name
+HD_Group
+
+#### Project title
+Sentiment Analysis
+
+#### Team members
 - z5512130 Sutton Zheng
 - z5517433 Tonny Wu
 - z5620437 Chi-Hsien Lin
