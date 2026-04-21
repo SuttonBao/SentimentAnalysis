@@ -13,8 +13,8 @@
 
 This project compares multiple NLP approaches on two text classification tasks:
 
-- **[SST-2](https://huggingface.co/datasets/stanfordnlp/sst2)**: binary sentiment classification (`negative` / `positive`)
-- **[Dair-AI](https://huggingface.co/datasets/dair-ai/emotion) Emotion**: 6-class emotion classification (`sadness`, `joy`, `love`, `anger`, `fear`, `surprise`)
+- **SST-2**: binary sentiment classification (`negative` / `positive`)
+- **Dair-AI Emotion**: 6-class emotion classification (`sadness`, `joy`, `love`, `anger`, `fear`, `surprise`)
 
 We implement and evaluate methods from three main categories:
 
@@ -36,14 +36,14 @@ The goal of this project is to compare rule-based, statistical, and transformer 
 
 ## Datasets
 
-### 1. SST-2
+### 1. [SST-2](https://huggingface.co/datasets/stanfordnlp/sst2)
 - Task: Sentiment classification
 - Labels:
   - `0` = negative
   - `1` = positive
 - Text column: `sentence`
 
-### 2. Dair-AI Emotion
+### 2. [Dair-AI Emotion](https://huggingface.co/datasets/dair-ai/emotion)
 - Task: Emotion classification
 - Labels:
   - `0` = sadness
@@ -60,13 +60,13 @@ The goal of this project is to compare rule-based, statistical, and transformer 
 
 ### 1. Lexicon-based Methods
 
-#### VADER
+#### [VADER](https://github.com/cjhutto/vaderSentiment)
 Used for SST-2 sentiment classification.  
 VADER computes sentiment polarity scores for each sentence and predicts:
 - positive if compound score > 0
 - negative otherwise
 
-#### NRC
+#### [NRC](https://github.com/DemetersSon83/NRCLex)
 Used for Dair-AI emotion classification.  
 NRCLex is used to extract emotion-related scores from text, and a rule-based mapping is applied to predict one of the six emotion labels.
 
