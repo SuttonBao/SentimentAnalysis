@@ -13,25 +13,24 @@
 
 This project compares multiple NLP approaches on two text classification tasks:
 
-- **SST-2**: binary sentiment classification (`negative` / `positive`)
-- **Dair-AI Emotion**: 6-class emotion classification (`sadness`, `joy`, `love`, `anger`, `fear`, `surprise`)
+- **[SST-2](https://huggingface.co/datasets/stanfordnlp/sst2)**: binary sentiment classification (`negative` / `positive`)
+- **[Dair-AI](https://huggingface.co/datasets/dair-ai/emotion) Emotion**: 6-class emotion classification (`sadness`, `joy`, `love`, `anger`, `fear`, `surprise`)
 
 We implement and evaluate methods from three main categories:
 
-1. **Lexicon-based methods**
+1. **Lexicon-based (rule-based) methods**
    - VADER
    - NRC Lexicon
 
-2. **Classical machine learning baseline**
+2. **Classical machine learning (statistical) baseline**
    - TF-IDF + Logistic Regression
 
 3. **Transformer-based models**
-   - BERT
-   - RoBERTa
-   - LoRA-based fine-tuning
+   - BERT and RoBERTa fine-tuned models for SST-2
+   - LoRA-based fine-tuning models for SST-2
    - Pretrained/frozen backbone vs fully fine-tuned models for Dair-AI
 
-The goal of this project is to compare rule-based, statistical, and neural approaches across different NLP classification tasks and datasets.
+The goal of this project is to compare rule-based, statistical, and transformer approaches across different NLP classification tasks and datasets.
 
 ---
 
@@ -115,7 +114,7 @@ comp6713/
 │   ├── VADER.py             # VADER rule-based sentiment classifier
 │   └── NRC.py               # NRC lexicon-based emotion classifier
 │
-├── Models/
+├── Models/                  # Save the models after training
 │   ├── bert_model.py        # SST-2 BERT / SST-2 BERT+LoRA / Dair-AI BERT models
 │   └── roberta_model.py     # SST-2 RoBERTa / SST-2 RoBERTa+LoRA / Dair-AI RoBERTa models
 │
@@ -130,12 +129,12 @@ comp6713/
 
 ## How the Project Works
 
-The project follows this general workflow:
+The project follows this general workflow: run `main.py`
 
-1. Download and prepare the dataset
-2. Train a selected model
+1. Download and prepare the datasets
+2. Train selected models and save to `Models/`
 3. Evaluate on validation/test sets
-4. Save predictions and metrics
+4. Save predictions and metrics to `Results/`
 5. Load trained models for inference using `predict.py`
 
 ---
@@ -177,7 +176,8 @@ Contains:
 Provides a command-line interface for running predictions using:
 - saved baseline models
 - lexicon-based methods
-- trained Hugging Face transformer models
+- either saved transformer models
+- or trained Hugging Face transformer models
 
 ---
 
@@ -223,9 +223,9 @@ This includes:
 ## Output
 
 The project reports:
-- evaluation metrics
-- predicted labels
-- saved model files
+- evaluation metrics    `Results/*_metrics.csv`
+- predicted labels      `Results/*_predictions.csv`
+- saved model files     `Models/*_best`
 
 Metrics and predictions are generated using helper functions in `shared_functions.py`.
 
@@ -245,6 +245,7 @@ Metrics and predictions are generated using helper functions in `shared_function
 Models are required. The prediction script `predict.py` automatically loads saved models from:
 - `./Models`
 - or downloads them from Hugging Face if any model missing in `./Models`
+
 Or you can manually download them from [here](https://huggingface.co/TonnyWu).
 
 ### Predict a single sentence
