@@ -1,93 +1,282 @@
-# COMP6713
+# COMP6713 NLP Project
 
+## Information
 
+#### Team name
+HD_Group
 
-## Getting started
+#### Project title
+Sentiment Analysis
 
-To make it easy for you to get started with GitLab, here's a list of recommended next steps.
+#### Team members
+- z5512130 Sutton Zheng
+- z5517433 Tonny Wu
+- z5620437 Chi-Hsien Lin
+- z5637209 Duong Gia Tuan Au
 
-Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
+---
 
-## Add your files
+## Project Overview
 
-* [Create](https://docs.gitlab.com/user/project/repository/web_editor/#create-a-file) or [upload](https://docs.gitlab.com/user/project/repository/web_editor/#upload-a-file) files
-* [Add files using the command line](https://docs.gitlab.com/topics/git/add_files/#add-files-to-a-git-repository) or push an existing Git repository with the following command:
+This project compares multiple NLP approaches on two text classification tasks:
 
+- **SST-2**: binary sentiment classification (`negative` / `positive`)
+- **Dair-AI Emotion**: 6-class emotion classification (`sadness`, `joy`, `love`, `anger`, `fear`, `surprise`)
+
+We implement and evaluate methods from three main categories:
+
+1. **Lexicon-based (rule-based) methods**
+   - VADER
+   - NRC Lexicon
+
+2. **Classical machine learning (statistical) baseline**
+   - TF-IDF + Logistic Regression
+
+3. **Transformer-based models**
+   - BERT and RoBERTa fine-tuned models for SST-2
+   - LoRA-based fine-tuning models for SST-2
+   - Pretrained/frozen backbone vs fully fine-tuned models for Dair-AI
+
+The goal of this project is to compare rule-based, statistical, and transformer approaches across different NLP classification tasks and datasets.
+
+---
+
+## Datasets
+
+### 1. [SST-2](https://huggingface.co/datasets/stanfordnlp/sst2)
+- Task: Sentiment classification
+- Labels:
+  - `0` = negative
+  - `1` = positive
+- Text column: `sentence`
+
+### 2. [Dair-AI Emotion](https://huggingface.co/datasets/dair-ai/emotion)
+- Task: Emotion classification
+- Labels:
+  - `0` = sadness
+  - `1` = joy
+  - `2` = love
+  - `3` = anger
+  - `4` = fear
+  - `5` = surprise
+- Text column: `text`
+
+---
+
+## Methods Implemented
+
+### 1. Lexicon-based Methods
+
+#### [VADER](https://github.com/cjhutto/vaderSentiment)
+Used for SST-2 sentiment classification.  
+VADER computes sentiment polarity scores for each sentence and predicts:
+- positive if compound score > 0
+- negative otherwise
+
+#### [NRC](https://github.com/DemetersSon83/NRCLex)
+Used for Dair-AI emotion classification.  
+NRCLex is used to extract emotion-related scores from text, and a rule-based mapping is applied to predict one of the six emotion labels.
+
+---
+
+### 2. Baseline Model
+
+The baseline model uses:
+
+- **TF-IDF** for feature extraction
+- **Logistic Regression** for classification
+
+This baseline is implemented for both:
+- SST-2
+- Dair-AI
+
+---
+
+### 3. Transformer Models
+
+#### SST-2
+- BERT fine-tuned
+- RoBERTa fine-tuned
+- BERT + LoRA
+- RoBERTa + LoRA
+
+#### Dair-AI
+- BERT pretrained (frozen backbone)
+- RoBERTa pretrained (frozen backbone)
+- BERT fine-tuned
+- RoBERTa fine-tuned
+
+---
+
+## Project Structure
+
+```text
+comp6713/
+│
+├── Baseline/
+│   ├── baseline.py          # TF-IDF + Logistic Regression baseline
+│   └── vectorizer.py        # TF-IDF vectorizer wrapper
+│
+├── Lexicon/
+│   ├── VADER.py             # VADER rule-based sentiment classifier
+│   └── NRC.py               # NRC lexicon-based emotion classifier
+│
+├── Models/                  # Save the models after training
+│   ├── bert_model.py        # SST-2 BERT / SST-2 BERT+LoRA / Dair-AI BERT models
+│   └── roberta_model.py     # SST-2 RoBERTa / SST-2 RoBERTa+LoRA / Dair-AI RoBERTa models
+│
+├── Results/                 # Save the metrics and predictions csv files
+│
+├── dataset.py               # Dataset download, split, and preprocessing
+├── main.py                  # Main experiment runner
+├── predict.py               # CLI prediction script for all saved models
+├── constants.py             # Shared constants such as dataset names and random seed
+└── shared_functions.py      # Helper functions for reporting metrics and predictions
 ```
-cd existing_repo
-git remote add origin https://gitlab.cse.unsw.edu.au/z5637209/comp6713.git
-git branch -M main
-git push -uf origin main
-```
 
-## Integrate with your tools
+## How the Project Works
 
-* [Set up project integrations](https://gitlab.cse.unsw.edu.au/z5637209/comp6713/-/settings/integrations)
+The project follows this general workflow: run `main.py`
 
-## Collaborate with your team
+1. Download and prepare the datasets
+2. Train selected models and save to `Models/`
+3. Evaluate on validation/test sets
+4. Save predictions and metrics to `Results/`
+5. Load trained models for inference using `predict.py`
 
-* [Invite team members and collaborators](https://docs.gitlab.com/user/project/members/)
-* [Create a new merge request](https://docs.gitlab.com/user/project/merge_requests/creating_merge_requests/)
-* [Automatically close issues from merge requests](https://docs.gitlab.com/user/project/issues/managing_issues/#closing-issues-automatically)
-* [Enable merge request approvals](https://docs.gitlab.com/user/project/merge_requests/approvals/)
-* [Set auto-merge](https://docs.gitlab.com/user/project/merge_requests/auto_merge/)
+---
 
-## Test and Deploy
+## Main Components
 
-Use the built-in continuous integration in GitLab.
+### `dataset.py`
+Responsible for:
+- downloading datasets from Hugging Face
+- preparing train / validation / test splits
+- returning text and labels using a unified interface
 
-* [Get started with GitLab CI/CD](https://docs.gitlab.com/ci/quick_start/)
-* [Analyze your code for known vulnerabilities with Static Application Security Testing (SAST)](https://docs.gitlab.com/user/application_security/sast/)
-* [Deploy to Kubernetes, Amazon EC2, or Amazon ECS using Auto Deploy](https://docs.gitlab.com/topics/autodevops/requirements/)
-* [Use pull-based deployments for improved Kubernetes management](https://docs.gitlab.com/user/clusters/agent/)
-* [Set up protected environments](https://docs.gitlab.com/ci/environments/protected_environments/)
+### `Baseline/baseline.py`
+Implements the classical ML baseline:
+- TF-IDF feature extraction
+- Logistic Regression classifier
 
-***
+### `Lexicon/VADER.py`
+Implements a rule-based sentiment classifier for SST-2 using VADER.
 
-# Editing this README
+### `Lexicon/NRC.py`
+Implements a lexicon-based emotion classifier for Dair-AI using NRCLex.
 
-When you're ready to make this README your own, just edit this file and use the handy template below (or feel free to structure it however you want - this is just a starting point!). Thanks to [makeareadme.com](https://www.makeareadme.com/) for this template.
+### `Models/bert_model.py`
+Contains:
+- fine-tuned BERT for SST-2
+- BERT + LoRA for SST-2
+- pretrained/frozen BERT for Dair-AI
+- fully fine-tuned BERT for Dair-AI
 
-## Suggestions for a good README
+### `Models/roberta_model.py`
+Contains:
+- fine-tuned RoBERTa for SST-2
+- RoBERTa + LoRA for SST-2
+- pretrained/frozen RoBERTa for Dair-AI
+- fully fine-tuned RoBERTa for Dair-AI
 
-Every project is different, so consider which of these sections apply to yours. The sections used in the template are suggestions for most open source projects. Also keep in mind that while a README can be too long and detailed, too long is better than too short. If you think your README is too long, consider utilizing another form of documentation rather than cutting out information.
+### `predict.py`
+Provides a command-line interface for running predictions using:
+- saved baseline models
+- lexicon-based methods
+- either saved transformer models
+- or trained Hugging Face transformer models
 
-## Name
-Choose a self-explaining name for your project.
-
-## Description
-Let people know what your project can do specifically. Provide context and add a link to any reference visitors might be unfamiliar with. A list of Features or a Background subsection can also be added here. If there are alternatives to your project, this is a good place to list differentiating factors.
-
-## Badges
-On some READMEs, you may see small images that convey metadata, such as whether or not all the tests are passing for the project. You can use Shields to add some to your README. Many services also have instructions for adding a badge.
-
-## Visuals
-Depending on what you are making, it can be a good idea to include screenshots or even a video (you'll frequently see GIFs rather than actual videos). Tools like ttygif can help, but check out Asciinema for a more sophisticated method.
+---
 
 ## Installation
-Within a particular ecosystem, there may be a common way of installing things, such as using Yarn, NuGet, or Homebrew. However, consider the possibility that whoever is reading your README is a novice and would like more guidance. Listing specific steps helps remove ambiguity and gets people to using your project as quickly as possible. If it only runs in a specific context like a particular programming language version or operating system or has dependencies that have to be installed manually, also add a Requirements subsection.
 
-## Usage
-Use examples liberally, and show the expected output if you can. It's helpful to have inline the smallest example of usage that you can demonstrate, while providing links to more sophisticated examples if they are too long to reasonably include in the README.
+Install the required packages before running the project.
 
-## Support
-Tell people where they can go to for help. It can be any combination of an issue tracker, a chat room, an email address, etc.
+```bash
+pip install -r requirements.txt
+```
 
-## Roadmap
-If you have ideas for releases in the future, it is a good idea to list them in the README.
+---
 
-## Contributing
-State if you are open to contributions and what your requirements are for accepting them.
+## Running Experiments
 
-For people who want to make changes to your project, it's helpful to have some documentation on how to get started. Perhaps there is a script that they should run or some environment variables that they need to set. Make these steps explicit. These instructions could also be useful to your future self.
+### Run the main script
 
-You can also document commands to lint the code or run tests. These steps help to ensure high code quality and reduce the likelihood that the changes inadvertently break something. Having instructions for running tests is especially helpful if it requires external setup, such as starting a Selenium server for testing in a browser.
+```bash
+python main.py
+```
 
-## Authors and acknowledgment
-Show your appreciation to those who have contributed to the project.
+Inside `main.py`, you can choose which experiments to run by commenting/uncommenting the corresponding function calls:
 
-## License
-For open source projects, say how it is licensed.
+- `baseline(dair_ai_dataset, sst2_dataset)`
+- `lexicon_analysis(dair_ai_dataset, sst2_dataset)`
+- `sst2_models(sst2_dataset)`
+- `dair_ai_pretrained_models(dair_ai_dataset)`
+- `dair_ai_models(dair_ai_dataset)`
 
-## Project status
-If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
+---
+
+## Saved Models
+
+Trained models are saved in the `Models/` directory.
+
+This includes:
+- baseline pickle files
+- transformer model directories
+- LoRA adapter directories
+
+---
+
+## Output
+
+The project reports:
+- evaluation metrics    `Results/*_metrics.csv`
+- predicted labels      `Results/*_predictions.csv`
+- saved model files     `Models/*_best`
+
+Metrics and predictions are generated using helper functions in `shared_functions.py`.
+
+---
+
+## Notes
+
+- SST-2 uses the `sentence` column, while Dair-AI uses the `text` column.
+- The baseline model automatically handles this difference based on the dataset name.
+- SST-2 is treated as a binary sentiment classification task.
+- Dair-AI is treated as a 6-class emotion classification task.
+
+---
+
+## Running Command line testing
+
+Models are required. The prediction script `predict.py` automatically loads saved models from:
+- `./Models`
+- or downloads them from Hugging Face if any model missing in `./Models`
+
+Or you can manually download them from [here](https://huggingface.co/TonnyWu).
+
+### Predict a single sentence
+
+```bash
+python predict.py --text "I really enjoyed this movie."
+```
+
+### Predict from a file
+
+```bash
+python predict.py --file input.txt
+```
+
+This will generate predictions from all supported models and write the output to a file.
+
+---
+
+## Acknowledgements
+
+This project uses:
+- Hugging Face Datasets
+- Hugging Face Transformers
+- PEFT / LoRA
+- VADER Sentiment
+- NRCLex
+- Scikit-learn
