@@ -92,9 +92,9 @@ def main():
 
     baseline(dair_ai_dataset, sst2_dataset)
     lexicon_analysis(dair_ai_dataset, sst2_dataset)
-    # sst2_models(sst2_dataset)
-    # dair_ai_pretrained_models(dair_ai_dataset)
-    # dair_ai_models(dair_ai_dataset)
+    sst2_models(sst2_dataset)
+    dair_ai_pretrained_models(dair_ai_dataset)
+    dair_ai_models(dair_ai_dataset)
     generate_comparison_table(STT2_Metrics, "SST2_Comparison_Table.csv")
     generate_comparison_table(DAIR_AI_Metrics, "DairAI_Comparison_Table.csv")
     return 0
