@@ -181,7 +181,7 @@ Contains:
 
 ### `predict.py`
 Provides a command-line interface for running predictions using:
-- saved baseline models
+- saved baseline models (.pkl)
 - lexicon-based methods
 - either saved transformer models
 - or trained Hugging Face transformer models
@@ -253,7 +253,8 @@ Models are required. The prediction script `predict.py` automatically loads save
 - `./Models`
 - or downloads them from Hugging Face if any model missing in `./Models`
 
-Or you can manually download them from [here](https://huggingface.co/TonnyWu).
+Or you can manually download them (transformer-based models) from [here](https://huggingface.co/TonnyWu).
+**Notice** Baseline models (`sst_baseline.pkl` and `dair-ai_baseline.pkl`) must be train by `main.py` in advance.
 
 ### Predict a single sentence
 
