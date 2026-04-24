@@ -2,9 +2,9 @@ import sys
 from Baseline.baseline import Baseline, Baseline_Model_Name
 from Lexicon.NRC import NRC
 from Lexicon.VADER import VADER
-from Models.bert_model import BertPretrainedModel, BertModel, BertLoraModel
-from Models.roberta_model import RobertaPretrainedModel, RobertaModel, RobertaLoraModel
-from constants import DATASET_NAME_DAIR_AI, DATASET_NAME_SST2
+from Models.bert_model import BertModel, BertLoraModel, BertDairAIModel, BertDairAIPretrainedModel
+from Models.roberta_model import RobertaModel, RobertaLoraModel, RobertaDairAIModel, RobertaDairAIPretrainedModel
+from constants import DATASET_NAME_DAIR_AI, DATASET_NAME_SST2, DAIR_AI_Metrics, STT2_Metrics
 from dataset import Dataset
 from shared_functions import generate_comparison_table, report_metrics, report_prediction
 
@@ -37,16 +37,6 @@ def lexicon_analysis(dair_ai_dataset: Dataset, sst2_dataset: Dataset):
 
 
 def sst2_models(sst2_dataset: Dataset):
-    bert_pretrained = BertPretrainedModel(sst2_dataset)
-    bert_pretrained.train()
-    bert_pretrained.validation()
-    bert_pretrained.test()
-
-    roberta_pretrained = RobertaPretrainedModel(sst2_dataset)
-    roberta_pretrained.train()
-    roberta_pretrained.validation()
-    roberta_pretrained.test()
-
     bert = BertModel(sst2_dataset)
     bert.train()
     bert.validation()
